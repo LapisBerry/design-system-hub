@@ -1,0 +1,24 @@
+/* Photobooth personality: photo booths: four-frame strips, velvet curtains, flash. */
+
+[data-ds-theme="photobooth"] { background: var(--ds-color-bg); }
+@keyframes photobooth-flash { 0% { filter: brightness(2.2); } 100% { filter: none; } }
+
+[data-ds-theme="photobooth"] .ds-heading[data-size="6"],
+[data-ds-theme="photobooth"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); transform: skewX(-6deg); }
+
+[data-ds-theme="photobooth"] .ds-card[data-variant="elevated"] { border: 10px solid #ffffff; box-shadow: 0 0 0 1px var(--ds-color-border), var(--ds-shadow-md); border-radius: 6px; }
+[data-ds-theme="photobooth"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface) 88%, transparent) 0 0) 14px 14px / calc(100% - 28px) calc(100% - 28px) no-repeat, repeating-linear-gradient(90deg, #4a1d3f 0 6px, #6b2d5c 6px 14px, #8a3e78 14px 16px, #6b2d5c 16px 22px); }
+
+[data-ds-theme="photobooth"] .ds-avatar { border-radius: 2px; background: radial-gradient(ellipse 30% 26% at 50% 42%, #c9c3bd 96%, transparent), radial-gradient(ellipse 46% 36% at 50% 104%, #3a3634 96%, transparent), linear-gradient(#8a8480, #5a5552); color: #ffffff; font-family: var(--ds-font-display); filter: grayscale(1) contrast(1.1); box-shadow: 0 0 0 3px #ffffff, 0 1px 3px 3px rgba(0, 0, 0, 0.15); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+
+[data-ds-theme="photobooth"] .ds-button:active:not(:disabled) { animation: photobooth-flash 0.25s ease-out; }
+[data-ds-theme="photobooth"] .ds-button { font-family: var(--ds-font-display); font-weight: 400; letter-spacing: 0.06em; }
+
+[data-ds-theme="photobooth"] .ds-divider { border: 0; height: 14px; background: linear-gradient(90deg, #fbf7f0 0 5px, transparent 5px) 3px 3px / 10px 4px repeat-x, linear-gradient(90deg, #fbf7f0 0 5px, transparent 5px) 3px 9px / 10px 4px repeat-x, #221a1e; border-radius: 1px; }
+[data-ds-theme="photobooth"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); font-weight: 400; }
+[data-ds-theme="photobooth"] .ds-progress { height: 10px; border-radius: 0; background: #221a1e; }
+[data-ds-theme="photobooth"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, transparent 0 2px, var(--_tone) 2px) 0 0 / 25% 100%; }
+[data-ds-theme="photobooth"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--ds-color-accent); }
+[data-ds-theme="photobooth"] .ds-input,
+[data-ds-theme="photobooth"] .ds-select__control,
+[data-ds-theme="photobooth"] .ds-textarea { border-radius: 6px; }

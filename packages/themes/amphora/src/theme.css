@@ -1,0 +1,24 @@
+/* Amphora personality: black-figure vases: glaze bands, key borders, silhouettes. */
+
+[data-ds-theme="amphora"] { --am-key: linear-gradient(#1a1410 0 0) 0 0 / 20px 2px repeat-x, linear-gradient(#1a1410 0 0) 0 100% / 20px 2px repeat-x, linear-gradient(#1a1410 0 0) 0 0 / 2px 70% no-repeat, linear-gradient(90deg, #1a1410 0 2px, transparent 2px) 0 0 / 20px 70% repeat-x, linear-gradient(90deg, transparent 10px, #1a1410 10px 12px, transparent 12px) 0 100% / 20px 70% repeat-x, linear-gradient(90deg, transparent 2px, #1a1410 2px 10px, transparent 10px) 0 calc(70% - 1px) / 20px 2px repeat-x, linear-gradient(90deg, transparent 12px, #1a1410 12px 20px) 0 30% / 20px 2px repeat-x; background: var(--ds-color-bg); }
+
+[data-ds-theme="amphora"] .ds-heading { overflow-wrap: break-word; }
+[data-ds-theme="amphora"] .ds-heading[data-size="6"] { font-size: calc(var(--ds-text-6) * 0.88); }
+
+[data-ds-theme="amphora"] .ds-card[data-variant="elevated"] { border: 0; padding-top: calc(var(--ds-space-6) + 16px); padding-bottom: calc(var(--ds-space-6) + 16px); background: linear-gradient(#1a1410 0 12px, transparent 12px 13px, #1a1410 13px 15px, transparent 15px calc(100% - 15px), #1a1410 calc(100% - 15px) calc(100% - 13px), transparent calc(100% - 13px) calc(100% - 12px), #1a1410 calc(100% - 12px)), var(--ds-color-surface); box-shadow: var(--ds-shadow-md); }
+[data-ds-theme="amphora"] .ds-card[data-variant="filled"] { padding-top: calc(var(--ds-space-6) + 14px); background: radial-gradient(ellipse 45% 100% at 50% 0, #1a1410 96%, transparent) 0 0 / 16px 14px repeat-x, var(--ds-color-surface-alt); }
+[data-ds-theme="amphora"] .ds-card[data-variant="outline"] { border: 2px solid #1a1410; }
+
+[data-ds-theme="amphora"] .ds-avatar { background: #1a1410; color: #f2e1c4; font-family: var(--ds-font-display); box-shadow: inset 0 0 0 calc(var(--_s) * 0.08) #1a1410, inset 0 0 0 calc(var(--_s) * 0.09) #e3a46f; }
+
+[data-ds-theme="amphora"] .ds-badge { border-radius: 2px; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; font-size: 0.8em; }
+[data-ds-theme="amphora"] .ds-divider { border: 0; height: 14px; background: var(--am-key); }
+[data-ds-theme="amphora"] .ds-progress { height: 10px; border-radius: 0; background: var(--ds-color-surface-alt); box-shadow: inset 0 0 0 1px #1a1410; }
+[data-ds-theme="amphora"] .ds-progress__bar { border-radius: 0; }
+[data-ds-theme="amphora"] .ds-button { border-radius: 2px; letter-spacing: 0.06em; }
+[data-ds-theme="amphora"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 3px var(--_bg, #1a1410), inset 0 0 0 4px rgba(242, 225, 196, 0.55); }
+[data-ds-theme="amphora"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); }
+[data-ds-theme="amphora"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: #1a1410; }
+[data-ds-theme="amphora"] .ds-input,
+[data-ds-theme="amphora"] .ds-select__control,
+[data-ds-theme="amphora"] .ds-textarea { border-radius: 2px; background-color: #f4cfa4; }

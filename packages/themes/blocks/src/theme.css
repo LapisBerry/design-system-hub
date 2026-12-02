@@ -1,0 +1,29 @@
+/* Blocks personality: alphabet blocks: bevelled wood, painted letters, end grain. */
+
+[data-ds-theme="blocks"] { --bk-wood: #f3dcae; background: var(--ds-color-bg); }
+
+[data-ds-theme="blocks"] .ds-heading { overflow-wrap: break-word; }
+[data-ds-theme="blocks"] .ds-heading[data-size="6"] { color: var(--ds-color-primary); font-size: calc(var(--ds-text-6) * 0.85); }
+[data-ds-theme="blocks"] .ds-heading[data-size="5"] { color: var(--ds-color-accent); }
+
+[data-ds-theme="blocks"] .ds-card[data-variant="elevated"] { border: 0; border-radius: 12px; background: var(--ds-color-surface); box-shadow: inset 0 0 0 10px var(--bk-wood), inset 0 0 0 12px #c9a873, inset 3px 3px 0 0 #fff4dc, 0 6px 0 #b8925a, 0 16px 22px -10px rgba(42, 29, 16, 0.4); padding: calc(var(--ds-space-6) + 8px); }
+[data-ds-theme="blocks"] .ds-card[data-variant="filled"] { background: repeating-radial-gradient(circle at 12% 110%, #f0d6a2 0 6px, #e8c88c 6px 8px, #f0d6a2 8px 14px), var(--bk-wood); border: 2px solid #c9a873; }
+[data-ds-theme="blocks"] .ds-card[data-variant="outline"] { border: 3px solid #c9a873; border-radius: 12px; }
+
+[data-ds-theme="blocks"] .ds-avatar { border-radius: 8px; background: var(--bk-wood); box-shadow: inset 0 0 0 calc(var(--_s) * 0.08) #d62828, inset 0 0 0 calc(var(--_s) * 0.1) var(--bk-wood), 0 3px 0 #b8925a; color: #d62828; font-family: var(--ds-font-display); }
+[data-ds-theme="blocks"] .ds-avatar:nth-child(3n+2) { color: #1d70b8; box-shadow: inset 0 0 0 calc(var(--_s) * 0.08) #1d70b8, inset 0 0 0 calc(var(--_s) * 0.1) var(--bk-wood), 0 3px 0 #b8925a; }
+[data-ds-theme="blocks"] .ds-avatar:nth-child(3n) { color: #2b7a3d; box-shadow: inset 0 0 0 calc(var(--_s) * 0.08) #2b7a3d, inset 0 0 0 calc(var(--_s) * 0.1) var(--bk-wood), 0 3px 0 #b8925a; }
+
+[data-ds-theme="blocks"] .ds-badge { border-radius: 999px; font-weight: 800; box-shadow: 0 2px 0 rgba(42, 29, 16, 0.3); }
+[data-ds-theme="blocks"] .ds-divider { border: 0; height: 14px; background: linear-gradient(90deg, #d62828 0 14px, transparent 14px 18px, #1d70b8 18px 32px, transparent 32px 36px, #f2b800 36px 50px, transparent 50px 54px, #2b7a3d 54px 68px, transparent 68px 72px) 0 0 / 72px 14px repeat-x; border-radius: 3px; }
+[data-ds-theme="blocks"] .ds-progress { height: 14px; border-radius: 4px; background: var(--bk-wood); box-shadow: inset 0 2px 0 #c9a873; }
+[data-ds-theme="blocks"] .ds-progress__bar { border-radius: 4px; background: linear-gradient(90deg, transparent calc(100% - 3px), rgba(42, 29, 16, 0.25) 0) 0 0 / 18px 100%, var(--_tone); }
+[data-ds-theme="blocks"] .ds-button { border-radius: 8px; font-weight: 800; box-shadow: 0 4px 0 rgba(42, 29, 16, 0.35); transition: transform var(--ds-duration-fast), box-shadow var(--ds-duration-fast); }
+[data-ds-theme="blocks"] .ds-button:active { transform: translateY(3px); box-shadow: 0 1px 0 rgba(42, 29, 16, 0.35); }
+[data-ds-theme="blocks"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-weight: 800; }
+[data-ds-theme="blocks"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 5px; border-radius: 3px; background: var(--ds-color-primary); }
+[data-ds-theme="blocks"] .ds-switch__track { border-radius: 6px; }
+[data-ds-theme="blocks"] .ds-switch__thumb { border-radius: 4px; }
+[data-ds-theme="blocks"] .ds-input,
+[data-ds-theme="blocks"] .ds-select__control,
+[data-ds-theme="blocks"] .ds-textarea { border-radius: 8px; border-width: 2px; }

@@ -1,0 +1,27 @@
+/* Morpho personality: morpho butterflies: iridescent scales, wing borders. */
+
+[data-ds-theme="morpho"] {
+  --mp-iri: linear-gradient(120deg, #1f6fff, #5ec8ff 30%, #b98cff 60%, #3a4cff);
+  --mp-scale: radial-gradient(ellipse 60% 100% at 50% 0, rgba(255, 255, 255, 0.22) 50%, transparent 52%) 0 0 / 8px 6px, radial-gradient(ellipse 60% 100% at 50% 0, rgba(255, 255, 255, 0.22) 50%, transparent 52%) 4px 3px / 8px 6px;
+  background: radial-gradient(ellipse 60% 40% at 20% 10%, rgba(94, 200, 255, 0.14), transparent), radial-gradient(ellipse 50% 40% at 90% 80%, rgba(185, 140, 255, 0.12), transparent), var(--ds-color-bg);
+}
+
+[data-ds-theme="morpho"] .ds-heading[data-size="6"],
+[data-ds-theme="morpho"] .ds-heading[data-size="5"] { background: var(--mp-iri); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+[data-ds-theme="morpho"] .ds-avatar { background: var(--mp-scale), var(--mp-iri); color: #ffffff; font-family: var(--ds-font-display); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7); box-shadow: 0 0 12px -2px rgba(94, 200, 255, 0.6); }
+
+[data-ds-theme="morpho"] .ds-card[data-variant="elevated"] { position: relative; border: 6px solid #05070f; box-shadow: 0 0 0 1px rgba(94, 200, 255, 0.4), var(--ds-shadow-md); background: radial-gradient(circle 3px at 18px 50%, #ffffff 90%, transparent), radial-gradient(circle 2px at 18px 64%, #ffffff 90%, transparent), linear-gradient(135deg, rgba(94, 200, 255, 0.08), transparent 40%), var(--ds-color-surface); }
+[data-ds-theme="morpho"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 82%, transparent) 0 0), var(--mp-scale), var(--mp-iri); }
+
+[data-ds-theme="morpho"] .ds-divider { border: 0; height: 6px; border-radius: 3px; background: var(--mp-scale), var(--mp-iri); }
+[data-ds-theme="morpho"] .ds-progress { height: 6px; background: #070a16; }
+[data-ds-theme="morpho"] .ds-progress__bar { background: var(--mp-iri); box-shadow: 0 0 10px rgba(94, 200, 255, 0.6); }
+[data-ds-theme="morpho"] .ds-button { letter-spacing: 0.12em; }
+[data-ds-theme="morpho"] .ds-button[data-variant="solid"][data-tone="primary"] { background-image: var(--mp-iri); }
+[data-ds-theme="morpho"] .ds-badge[data-variant="solid"] { box-shadow: 0 0 8px -1px var(--_tone); }
+[data-ds-theme="morpho"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; background: var(--mp-iri); }
+[data-ds-theme="morpho"] .ds-switch__thumb { background: var(--mp-iri) !important; }
+[data-ds-theme="morpho"] .ds-input,
+[data-ds-theme="morpho"] .ds-select__control,
+[data-ds-theme="morpho"] .ds-textarea { background: #0a0e1c; }

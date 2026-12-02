@@ -1,0 +1,29 @@
+/* Rouge personality: cosmetics: powder compacts, lipstick bullets, swatches. */
+
+[data-ds-theme="rouge"] { --rg-gold: linear-gradient(135deg, #f3e1c6, #c9a27e 45%, #f7ead6 55%, #a9825e); }
+
+[data-ds-theme="rouge"] .ds-heading[data-size="6"],
+[data-ds-theme="rouge"] .ds-heading[data-size="5"] { font-weight: 400; letter-spacing: 0.02em; }
+
+[data-ds-theme="rouge"] .ds-avatar { background: radial-gradient(circle at 50% 50%, transparent 0 62%, rgba(0, 0, 0, 0.15) 63% 64%, transparent 65%), radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.7), transparent 40%), radial-gradient(circle, #e8a3a8 0 64%, transparent 65%), var(--rg-gold); color: #6a2236; font-family: var(--ds-font-display); box-shadow: 0 2px 6px rgba(158, 42, 74, 0.25); }
+[data-ds-theme="rouge"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.7), transparent 40%), radial-gradient(circle, #e9cfb4 0 64%, transparent 65%), var(--rg-gold); }
+
+[data-ds-theme="rouge"] .ds-button[data-variant="solid"] { background-image: linear-gradient(90deg, rgba(255, 255, 255, 0) 20%, rgba(255, 255, 255, 0.3) 35%, rgba(255, 255, 255, 0) 50%); border-radius: 999px 6px 6px 999px; clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 100%, 0 100%); padding-right: calc(var(--_px) + 10px); }
+[data-ds-theme="rouge"] .ds-button[data-variant="outline"] { border-color: #c9a27e; }
+
+[data-ds-theme="rouge"] .ds-card[data-variant="elevated"] { border: 1px solid transparent; background: linear-gradient(var(--ds-color-surface) 0 0) padding-box, var(--rg-gold) border-box; }
+[data-ds-theme="rouge"] .ds-card[data-variant="filled"] { background: radial-gradient(circle 0.8px, rgba(201, 162, 126, 0.45) 96%, transparent) 0 0 / 5px 5px, radial-gradient(ellipse at 30% 20%, rgba(232, 163, 168, 0.3), transparent 60%), var(--ds-color-surface-alt); }
+[data-ds-theme="rouge"] .ds-dialog__panel { border: 1px solid #c9a27e; }
+
+[data-ds-theme="rouge"] .ds-badge { border-radius: 2px 2px 10px 10px; }
+[data-ds-theme="rouge"] .ds-divider { border: 0; height: 8px; border-radius: 8px 2px 8px 2px; background: linear-gradient(90deg, transparent, var(--ds-color-primary) 15%, color-mix(in srgb, var(--ds-color-primary) 70%, white) 50%, var(--ds-color-primary) 85%, transparent); opacity: 0.8; transform: rotate(-0.6deg); }
+[data-ds-theme="rouge"] .ds-progress { height: 8px; }
+[data-ds-theme="rouge"] .ds-progress__bar { background: linear-gradient(90deg, color-mix(in srgb, var(--_tone) 30%, white), var(--_tone)); }
+[data-ds-theme="rouge"] .ds-switch__thumb { background: var(--rg-gold) !important; }
+[data-ds-theme="rouge"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 1px; background: #c9a27e; }
+[data-ds-theme="rouge"] .ds-tabs__tab { font-weight: 500; }
+[data-ds-theme="rouge"] .ds-input,
+[data-ds-theme="rouge"] .ds-select__control,
+[data-ds-theme="rouge"] .ds-textarea { border-radius: 999px; }
+[data-ds-theme="rouge"] .ds-textarea { border-radius: 20px; }
+[data-ds-theme="rouge"] .ds-tooltip__content { border-radius: 999px; padding: var(--ds-space-1) var(--ds-space-3); }

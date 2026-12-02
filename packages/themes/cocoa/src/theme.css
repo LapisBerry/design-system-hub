@@ -1,0 +1,22 @@
+/* Cocoa personality: chocolatiers: bonbons in fluted cups, scored bars, foil. */
+
+[data-ds-theme="cocoa"] { --cc-gold: linear-gradient(135deg, #a8802a, #f3dc9a 40%, #c49a3a 60%, #ecd28a); --cc-bar: linear-gradient(135deg, rgba(255, 255, 255, 0.12) 0 2px, transparent 2px calc(100% - 2px), rgba(0, 0, 0, 0.35) calc(100% - 2px)) 0 0 / 34px 34px, #4a2c1d; background: var(--ds-color-bg); }
+
+[data-ds-theme="cocoa"] .ds-heading[data-size="6"],
+[data-ds-theme="cocoa"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); font-style: italic; }
+
+[data-ds-theme="cocoa"] .ds-avatar { overflow: visible; position: relative; background: radial-gradient(ellipse 28% 18% at 38% 30%, rgba(255, 255, 255, 0.55), transparent), radial-gradient(circle at 50% 35%, #6b3e27, #3a2014 70%); color: #f3dc9a; font-family: var(--ds-font-display); font-weight: 700; box-shadow: 0 3px 0 -1px #f0e2cc, 0 0 0 3px #f0e2cc, 0 0 0 4px #d9c6aa; }
+[data-ds-theme="cocoa"] .ds-avatar:nth-child(2n) { background: radial-gradient(ellipse 28% 18% at 38% 30%, rgba(255, 255, 255, 0.55), transparent), radial-gradient(circle at 50% 35%, #e48aa6, #b5466a 70%); color: #fff4f7; }
+
+[data-ds-theme="cocoa"] .ds-card[data-variant="filled"] { background: linear-gradient(rgba(42, 24, 16, 0.55) 0 0), var(--cc-bar); color: #f6ede4; }
+[data-ds-theme="cocoa"] .ds-card[data-variant="elevated"] { border: 2px solid transparent; background: linear-gradient(var(--ds-color-surface) 0 0) padding-box, var(--cc-gold) border-box; }
+
+[data-ds-theme="cocoa"] .ds-divider { border: 0; height: 12px; background: radial-gradient(ellipse 6px 8px at 50% 0, #4a2c1d 90%, transparent) 0 0 / 34px 12px repeat-x, radial-gradient(ellipse 3px 10px at 50% 0, #4a2c1d 90%, transparent) 17px 0 / 34px 12px repeat-x, linear-gradient(#4a2c1d 0 0) 0 0 / 100% 3px no-repeat; }
+[data-ds-theme="cocoa"] .ds-progress { height: 14px; border-radius: 3px; background: #ecdccd; }
+[data-ds-theme="cocoa"] .ds-progress__bar { border-radius: 3px; background: linear-gradient(135deg, rgba(255, 255, 255, 0.18) 0 2px, transparent 2px calc(100% - 2px), rgba(0, 0, 0, 0.3) calc(100% - 2px)) 0 0 / 14px 14px, var(--_tone); }
+[data-ds-theme="cocoa"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="cocoa"] .ds-badge[data-variant="solid"][data-tone="accent"] { background: var(--cc-gold) !important; color: #2a1810 !important; }
+[data-ds-theme="cocoa"] .ds-button { letter-spacing: 0.12em; }
+[data-ds-theme="cocoa"] .ds-button[data-variant="solid"] { background-image: linear-gradient(rgba(255, 255, 255, 0.16), transparent 50%); }
+[data-ds-theme="cocoa"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; background: var(--cc-gold); }
+[data-ds-theme="cocoa"] .ds-switch__thumb { background: var(--cc-gold) !important; }

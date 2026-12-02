@@ -1,0 +1,22 @@
+/* Runway personality: airfields: runway centrelines, approach lights, taxi signs. */
+
+[data-ds-theme="runway"] { background: radial-gradient(circle 2px, rgba(51, 195, 255, 0.5) 90%, transparent) 0 0 / 60px 100%, linear-gradient(90deg, transparent 0 calc(50% - 1px), rgba(255, 255, 255, 0.04) 0 calc(50% + 1px), transparent 0), var(--ds-color-bg); background-repeat: repeat-x, no-repeat, no-repeat; }
+
+[data-ds-theme="runway"] .ds-heading { text-transform: uppercase; letter-spacing: 0.04em; }
+
+[data-ds-theme="runway"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-6) + 26px); border: 1px solid #2a333f; }
+[data-ds-theme="runway"] .ds-card[data-variant="elevated"]::before { content: "\2190 A3   B"; position: absolute; top: 0; left: 0; padding: 3px 10px; background: #ffd23f; color: #0d1117; font: 700 12px/1.4 var(--ds-font-display); letter-spacing: 0.1em; border: 2px solid #0d1117; outline: 1px solid #ffd23f; }
+[data-ds-theme="runway"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, transparent calc(50% - 1px), rgba(255, 210, 63, 0.35) 0 calc(50% + 1px), transparent 0), var(--ds-color-surface-alt); }
+
+[data-ds-theme="runway"] .ds-avatar { background: radial-gradient(circle, #0d1117 0 56%, #ffd23f 58% 66%, #0d1117 68%); color: #ffd23f; font-family: var(--ds-font-display); font-weight: 700; }
+
+[data-ds-theme="runway"] .ds-divider { border: 0; height: 14px; background: linear-gradient(90deg, #eef2f6 0 3px, transparent 3px 6px) 0 0 / 6px 100% no-repeat, linear-gradient(90deg, #eef2f6 0 3px, transparent 3px 6px) 8px 0 / 6px 100% no-repeat, linear-gradient(90deg, #eef2f6 0 20px, transparent 20px 36px) 24px 50% / 36px 3px repeat-x, #20262f; border-radius: 1px; }
+[data-ds-theme="runway"] .ds-progress { height: 10px; border-radius: 0; background: radial-gradient(circle 2px, #2a333f 90%, transparent) 0 50% / 12px 100%, #0a0e13; }
+[data-ds-theme="runway"] .ds-progress__bar { border-radius: 0; background: radial-gradient(circle 2.5px, #ffffff 40%, var(--_tone) 70%, transparent) 0 50% / 12px 100%; filter: drop-shadow(0 0 3px var(--_tone)); }
+[data-ds-theme="runway"] .ds-badge { border-radius: 1px; background: #0d1117 !important; color: #ffd23f !important; border: 1px solid #ffd23f !important; font-family: var(--ds-font-display); }
+[data-ds-theme="runway"] .ds-badge[data-variant="solid"] { background: #ffd23f !important; color: #0d1117 !important; }
+[data-ds-theme="runway"] .ds-button { text-transform: uppercase; letter-spacing: 0.1em; border-radius: 2px; font-family: var(--ds-font-display); font-weight: 500; }
+[data-ds-theme="runway"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: linear-gradient(90deg, #ffd23f 0 8px, transparent 8px 12px) 0 0 / 12px 3px; }
+[data-ds-theme="runway"] .ds-input,
+[data-ds-theme="runway"] .ds-select__control,
+[data-ds-theme="runway"] .ds-textarea { border-radius: 2px; background: #0a0e13; }

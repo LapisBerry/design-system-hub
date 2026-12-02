@@ -1,0 +1,42 @@
+/* Anatomy personality: engraved textbook plates: hatching, callouts, leader lines. */
+
+[data-ds-theme="anatomy"] {
+  --an-ink: color-mix(in srgb, var(--ds-color-text) 55%, transparent);
+  --an-hatch: repeating-linear-gradient(45deg, var(--an-ink) 0 0.6px, transparent 0.6px 4px), repeating-linear-gradient(-45deg, color-mix(in srgb, var(--ds-color-text) 30%, transparent) 0 0.6px, transparent 0.6px 4px);
+  background: var(--ds-color-bg);
+}
+
+[data-ds-theme="anatomy"] .ds-heading[data-size="6"],
+[data-ds-theme="anatomy"] .ds-heading[data-size="5"],
+[data-ds-theme="anatomy"] .ds-heading[data-size="4"] { font-variant: small-caps; letter-spacing: 0.04em; }
+
+[data-ds-theme="anatomy"] .ds-card[data-variant="elevated"] { border: 1px solid var(--ds-color-text); box-shadow: inset 0 0 0 3px var(--ds-color-surface), inset 0 0 0 4px var(--an-ink), var(--ds-shadow-md); }
+[data-ds-theme="anatomy"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 82%, transparent) 0 0), var(--an-hatch); }
+
+[data-ds-theme="anatomy"] .ds-avatar { background: radial-gradient(ellipse at 50% 38%, var(--ds-color-surface) 0 30%, transparent 58%), var(--an-hatch), var(--ds-color-surface); color: var(--ds-color-text); border: 1px solid var(--ds-color-text); font-family: var(--ds-font-display); font-style: italic; font-size: calc(var(--_s) * 0.42); border-radius: 50% / 56%; }
+
+/* Numbered callouts and leader lines. */
+[data-ds-theme="anatomy"] .ds-badge { border-radius: 999px; font-family: var(--ds-font-mono); text-transform: none; letter-spacing: 0; }
+[data-ds-theme="anatomy"] .ds-badge[data-variant="soft"],
+[data-ds-theme="anatomy"] .ds-badge[data-variant="outline"] { background: var(--ds-color-surface); border: 1px solid currentColor; }
+[data-ds-theme="anatomy"] .ds-divider { border: 0; height: 9px; background: radial-gradient(circle 3.5px at 4px 50%, var(--ds-color-primary) 96%, transparent) no-repeat, linear-gradient(var(--ds-color-text) 0 0) 0 50% / 100% 1px no-repeat; }
+[data-ds-theme="anatomy"] .ds-tooltip__content { background: var(--ds-color-surface); color: var(--ds-color-text); border: 1px solid var(--ds-color-text); border-radius: 0; font-style: italic; box-shadow: none; }
+[data-ds-theme="anatomy"] .ds-tooltip__content::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1px; height: 8px; background: var(--ds-color-text); }
+
+/* Ruled scale. */
+[data-ds-theme="anatomy"] .ds-progress { height: 10px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--ds-color-text) 0 1px, transparent 1px 10%) 0 0 / 100% 100%, repeating-linear-gradient(90deg, var(--an-ink) 0 1px, transparent 1px 2%) 0 100% / 100% 40% no-repeat, transparent; border-bottom: 1px solid var(--ds-color-text); }
+[data-ds-theme="anatomy"] .ds-progress__bar { border-radius: 0; height: 4px; margin-top: 3px; }
+
+[data-ds-theme="anatomy"] .ds-button { font-variant: small-caps; text-transform: none; letter-spacing: 0.06em; font-size: var(--ds-text-1); }
+[data-ds-theme="anatomy"] .ds-button[data-variant="outline"] { border-color: var(--ds-color-text); }
+[data-ds-theme="anatomy"] .ds-input,
+[data-ds-theme="anatomy"] .ds-select__control,
+[data-ds-theme="anatomy"] .ds-textarea { border-width: 0 0 1px; border-radius: 0; background: transparent; }
+[data-ds-theme="anatomy"] .ds-input:focus-within,
+[data-ds-theme="anatomy"] .ds-select__control:focus,
+[data-ds-theme="anatomy"] .ds-textarea:focus { box-shadow: 0 1px 0 var(--ds-color-primary); }
+[data-ds-theme="anatomy"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-variant: small-caps; text-transform: none; font-size: var(--ds-text-0); }
+[data-ds-theme="anatomy"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 1px; }
+[data-ds-theme="anatomy"] .ds-choice__box { border-width: 1px; border-radius: 0; }
+[data-ds-theme="anatomy"] .ds-spinner { border-style: dotted; }
+[data-ds-theme="anatomy"] .ds-dialog__panel { border: 1px solid var(--ds-color-text); box-shadow: inset 0 0 0 3px var(--ds-color-surface), inset 0 0 0 4px var(--an-ink), var(--ds-shadow-lg); }

@@ -1,0 +1,41 @@
+/* Vinyl personality: records: grooved discs, centre labels, album sleeves. */
+
+[data-ds-theme="vinyl"] {
+  --vy-grooves: repeating-radial-gradient(circle, #111 0 1px, #262626 1px 2px, #151515 2px 3px);
+  background: var(--ds-color-bg);
+}
+
+[data-ds-theme="vinyl"] .ds-heading[data-size="2"],
+[data-ds-theme="vinyl"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 800; letter-spacing: 0.04em; text-transform: uppercase; }
+[data-ds-theme="vinyl"] .ds-heading[data-size="3"] { font-size: calc(var(--ds-text-3) * 0.9); }
+
+/* Records. */
+[data-ds-theme="vinyl"] .ds-avatar { position: relative; background: radial-gradient(circle, #f2ede4 0 4%, var(--ds-color-primary) 4.5% 34%, transparent 35%), var(--vy-grooves); color: var(--ds-color-on-primary); font-size: calc(var(--_s) * 0.2); font-weight: 800; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.35), inset 0 0 0 1px #000; }
+[data-ds-theme="vinyl"] .ds-avatar::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: conic-gradient(from 30deg, transparent 0 8%, rgba(255, 255, 255, 0.16) 12%, transparent 16% 58%, rgba(255, 255, 255, 0.12) 62%, transparent 66%); }
+[data-ds-theme="vinyl"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, #f2ede4 0 4%, var(--ds-color-accent) 4.5% 34%, transparent 35%), var(--vy-grooves); }
+[data-ds-theme="vinyl"] .ds-spinner { border: 0; background: radial-gradient(circle, var(--ds-color-bg) 0 8%, currentColor 9% 34%, transparent 35%), conic-gradient(from 0deg, rgba(255, 255, 255, 0.25) 0 10%, transparent 10% 50%, rgba(255, 255, 255, 0.2) 50% 60%, transparent 60%), #151515; animation-duration: 1.8s; }
+
+/* Album sleeves with shelf wear. */
+[data-ds-theme="vinyl"] .ds-card { border-radius: 2px; }
+[data-ds-theme="vinyl"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at 70% 45%, transparent 31%, color-mix(in srgb, var(--ds-color-text) 6%, transparent) 32% 33%, transparent 34%), var(--ds-color-surface); border: 1px solid var(--ds-color-border); }
+[data-ds-theme="vinyl"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 100% 50%, color-mix(in srgb, var(--ds-color-text) 10%, transparent) 0 34%, transparent 35%), var(--ds-color-surface-alt); }
+
+/* Grooves and a play head. */
+[data-ds-theme="vinyl"] .ds-divider { border: 0; height: 7px; background: repeating-linear-gradient(180deg, color-mix(in srgb, var(--ds-color-text) 30%, transparent) 0 1px, transparent 1px 2px); }
+[data-ds-theme="vinyl"] .ds-progress { height: 6px; background: repeating-linear-gradient(180deg, color-mix(in srgb, var(--ds-color-text) 22%, transparent) 0 1px, transparent 1px 2px), var(--ds-color-surface-alt); overflow: visible; }
+[data-ds-theme="vinyl"] .ds-progress__bar { position: relative; }
+[data-ds-theme="vinyl"] .ds-progress__bar::after { content: ""; position: absolute; right: -6px; top: 50%; width: 12px; height: 12px; border-radius: 50%; transform: translateY(-50%); background: var(--ds-color-surface); border: 3px solid var(--_tone); }
+[data-ds-theme="vinyl"] .ds-progress[data-indeterminate] { overflow: hidden; }
+[data-ds-theme="vinyl"] .ds-progress[data-indeterminate] .ds-progress__bar::after { display: none; }
+
+[data-ds-theme="vinyl"] .ds-button { font-weight: 800; }
+[data-ds-theme="vinyl"] .ds-button[data-variant="solid"] { background-image: radial-gradient(circle at 50% 50%, transparent 60%, rgba(0, 0, 0, 0.08) 61%); }
+[data-ds-theme="vinyl"] .ds-badge { border-radius: 999px; font-family: var(--ds-font-mono); }
+[data-ds-theme="vinyl"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; border-radius: 3px; }
+[data-ds-theme="vinyl"] .ds-tabs__tab { font-weight: 800; }
+[data-ds-theme="vinyl"] .ds-switch__thumb { background: radial-gradient(circle, var(--ds-color-surface) 0 18%, #151515 20%) !important; }
+[data-ds-theme="vinyl"] .ds-slider__control::-webkit-slider-thumb { background: radial-gradient(circle, var(--ds-color-surface) 0 22%, #151515 24%); border-color: #151515; }
+[data-ds-theme="vinyl"] .ds-input,
+[data-ds-theme="vinyl"] .ds-select__control,
+[data-ds-theme="vinyl"] .ds-textarea { border-radius: 2px; }
+[data-ds-theme="vinyl"] .ds-tooltip__content { border-radius: 2px; font-family: var(--ds-font-mono); }

@@ -1,0 +1,23 @@
+/* Seaglass personality: sea glass: frosted pebbles, wet sand, shorelines. */
+
+[data-ds-theme="seaglass"] { --sg-sand: radial-gradient(circle 0.7px, rgba(70, 86, 92, 0.18) 96%, transparent) 0 0 / 5px 6px, radial-gradient(circle 0.7px, rgba(181, 131, 141, 0.2) 96%, transparent) 2px 3px / 7px 5px; background: var(--sg-sand), var(--ds-color-bg); }
+[data-ds-theme="seaglass"][data-ds-mode="dark"] { --sg-sand: radial-gradient(circle 0.7px, rgba(232, 241, 243, 0.06) 96%, transparent) 0 0 / 5px 6px; background: radial-gradient(ellipse at 80% 0, rgba(168, 216, 216, 0.1), transparent 50%), var(--sg-sand), var(--ds-color-bg); }
+
+[data-ds-theme="seaglass"] .ds-heading { font-weight: 400; }
+
+[data-ds-theme="seaglass"] .ds-avatar { border-radius: 58% 42% 54% 46% / 46% 58% 42% 54%; background: radial-gradient(ellipse 40% 30% at 35% 30%, rgba(255, 255, 255, 0.55), transparent), color-mix(in srgb, var(--ds-color-primary) 55%, #cfe7e4); color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35); box-shadow: inset 0 0 8px rgba(255, 255, 255, 0.6), inset 0 -3px 6px rgba(0, 0, 0, 0.12); filter: saturate(0.85); }
+[data-ds-theme="seaglass"] .ds-avatar:nth-child(3n+2) { background: radial-gradient(ellipse 40% 30% at 35% 30%, rgba(255, 255, 255, 0.55), transparent), color-mix(in srgb, var(--ds-color-accent) 70%, #f2dfe3); border-radius: 46% 54% 42% 58% / 58% 46% 54% 42%; }
+[data-ds-theme="seaglass"] .ds-avatar:nth-child(3n) { background: radial-gradient(ellipse 40% 30% at 35% 30%, rgba(255, 255, 255, 0.55), transparent), #7fa8c9; }
+
+[data-ds-theme="seaglass"] .ds-card[data-variant="elevated"] { border-radius: 26px 18px 30px 20px / 20px 28px 18px 26px; background: linear-gradient(160deg, rgba(255, 255, 255, 0.5), transparent 50%), color-mix(in srgb, var(--ds-color-surface) 85%, transparent); backdrop-filter: blur(8px); box-shadow: inset 0 0 18px rgba(255, 255, 255, 0.35), var(--ds-shadow-md); border: 1px solid color-mix(in srgb, var(--ds-color-primary) 18%, transparent); }
+[data-ds-theme="seaglass"] .ds-card[data-variant="filled"] { background: var(--sg-sand), var(--ds-color-surface-alt); border-radius: 20px; }
+
+[data-ds-theme="seaglass"] .ds-divider { border: 0; height: 12px; background: radial-gradient(ellipse 6px 4px, color-mix(in srgb, var(--ds-color-primary) 50%, transparent) 90%, transparent) 0 50% / 46px 12px repeat-x, radial-gradient(ellipse 4px 3px, color-mix(in srgb, var(--ds-color-accent) 60%, transparent) 90%, transparent) 20px 50% / 46px 12px repeat-x, linear-gradient(transparent 70%, color-mix(in srgb, var(--ds-color-primary) 12%, transparent) 70%); }
+[data-ds-theme="seaglass"] .ds-progress { height: 10px; background: color-mix(in srgb, var(--ds-color-primary) 10%, var(--ds-color-surface)); }
+[data-ds-theme="seaglass"] .ds-progress__bar { background: linear-gradient(rgba(255, 255, 255, 0.4), transparent 60%), color-mix(in srgb, var(--_tone) 80%, transparent); }
+[data-ds-theme="seaglass"] .ds-button { border-radius: 999px; letter-spacing: 0.1em; }
+[data-ds-theme="seaglass"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="seaglass"] .ds-input,
+[data-ds-theme="seaglass"] .ds-select__control,
+[data-ds-theme="seaglass"] .ds-textarea { border-radius: 14px; background: color-mix(in srgb, var(--ds-color-surface) 80%, transparent); }
+[data-ds-theme="seaglass"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; border-radius: 3px; }

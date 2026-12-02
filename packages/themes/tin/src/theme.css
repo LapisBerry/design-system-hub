@@ -1,0 +1,39 @@
+/* Tin personality: wind-up tin toys: rolled edges, litho print, keys. */
+
+[data-ds-theme="tin"] {
+  --tn-plate: linear-gradient(135deg, rgba(255, 255, 255, 0.6), rgba(255, 255, 255, 0) 40%, rgba(0, 0, 0, 0.04) 60%, rgba(255, 255, 255, 0.4));
+  background: var(--tn-plate), var(--ds-color-bg);
+}
+
+[data-ds-theme="tin"] .ds-heading[data-size="6"],
+[data-ds-theme="tin"] .ds-heading[data-size="5"],
+[data-ds-theme="tin"] .ds-heading[data-size="4"] { color: var(--ds-color-primary); text-shadow: 2px 1px 0 color-mix(in srgb, var(--ds-color-accent) 55%, transparent); }
+
+/* Rolled tin edge. */
+[data-ds-theme="tin"] .ds-card[data-variant="elevated"],
+[data-ds-theme="tin"] .ds-dialog__panel { border: 4px solid transparent; background: var(--tn-plate) padding-box, linear-gradient(var(--ds-color-surface) 0 0) padding-box, linear-gradient(#ffffff, #9aa1ab 50%, #e8ebef) border-box; box-shadow: 0 0 0 1px #8a919b, inset 0 0 0 1px rgba(0, 0, 0, 0.12), var(--ds-shadow-md); }
+[data-ds-theme="tin"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(45deg, transparent 0 10px, color-mix(in srgb, var(--ds-color-accent) 8%, transparent) 10px 20px), var(--ds-color-surface-alt); }
+
+/* Embossed lids. */
+[data-ds-theme="tin"] .ds-avatar { background: radial-gradient(circle, transparent 0 60%, rgba(0, 0, 0, 0.2) 61% 63%, rgba(255, 255, 255, 0.6) 64% 66%, transparent 67% 80%, rgba(0, 0, 0, 0.18) 81% 83%, rgba(255, 255, 255, 0.5) 84% 86%, transparent 87%), radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.55), transparent 50%), #c0392b; color: #fff6d0; font-family: var(--ds-font-display); text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.4); box-shadow: 0 2px 3px rgba(0, 0, 0, 0.3); }
+[data-ds-theme="tin"] .ds-avatar:nth-child(2n) { background-color: #1f7ab8; }
+[data-ds-theme="tin"] .ds-avatar:nth-child(3n) { background-color: #e0a800; color: #1b1d22; text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5); }
+
+/* Pressed domes. */
+[data-ds-theme="tin"] .ds-button[data-variant="solid"] { background-image: radial-gradient(ellipse at 50% 0, rgba(255, 255, 255, 0.4), transparent 70%); }
+[data-ds-theme="tin"] .ds-button[data-variant="outline"] { border-width: 2px; background-image: var(--tn-plate); }
+
+/* Wind-up key on the switch thumb. */
+[data-ds-theme="tin"] .ds-switch__track { overflow: visible; }
+[data-ds-theme="tin"] .ds-switch__thumb { overflow: visible; background: linear-gradient(#ffffff, #b7bec7) !important; }
+[data-ds-theme="tin"] .ds-switch__thumb::after { content: ""; position: absolute; left: 50%; bottom: 100%; width: 14px; height: 10px; margin-left: -7px; border-radius: 50% 50% 2px 2px; background: radial-gradient(ellipse 3px 2px at 30% 45%, var(--ds-color-surface) 96%, transparent), radial-gradient(ellipse 3px 2px at 70% 45%, var(--ds-color-surface) 96%, transparent), linear-gradient(#e8c25a, #a8801f); transition: transform var(--ds-duration-base) var(--ds-easing); }
+[data-ds-theme="tin"] .ds-switch__track[data-state="on"] .ds-switch__thumb::after { transform: rotateY(180deg); }
+
+[data-ds-theme="tin"] .ds-spinner { border: 0; background: repeating-conic-gradient(currentColor 0 15deg, transparent 15deg 45deg); -webkit-mask: radial-gradient(circle, transparent 30%, #000 32%); mask: radial-gradient(circle, transparent 30%, #000 32%); animation-timing-function: steps(8); animation-duration: 1.2s; }
+[data-ds-theme="tin"] .ds-divider { border: 0; height: 6px; border-radius: 3px; background: linear-gradient(#ffffff, #9aa1ab 50%, #e8ebef); box-shadow: 0 0 0 1px #9aa1ab; }
+[data-ds-theme="tin"] .ds-progress { height: 12px; box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.25); }
+[data-ds-theme="tin"] .ds-progress__bar { background-image: repeating-linear-gradient(90deg, transparent 0 9px, rgba(255, 255, 255, 0.35) 9px 11px), linear-gradient(rgba(255, 255, 255, 0.35), transparent 60%); }
+[data-ds-theme="tin"] .ds-badge[data-variant="solid"] { background-image: linear-gradient(rgba(255, 255, 255, 0.3), transparent); box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.2); }
+[data-ds-theme="tin"] .ds-input,
+[data-ds-theme="tin"] .ds-select__control,
+[data-ds-theme="tin"] .ds-textarea { box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.12); }

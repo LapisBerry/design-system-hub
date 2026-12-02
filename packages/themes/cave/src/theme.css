@@ -1,0 +1,28 @@
+/* Cave personality: cave paintings: rock walls, ochre hands, tally marks. */
+
+[data-ds-theme="cave"] { background: radial-gradient(ellipse 30% 22% at 12% 20%, rgba(139, 58, 30, 0.09), transparent), radial-gradient(ellipse 26% 30% at 80% 30%, rgba(60, 40, 20, 0.07), transparent), radial-gradient(ellipse 40% 20% at 50% 90%, rgba(139, 58, 30, 0.06), transparent), radial-gradient(circle 1px at 30% 40%, rgba(35, 28, 23, 0.15) 96%, transparent) 0 0 / 7px 9px, var(--ds-color-bg); }
+
+[data-ds-theme="cave"] .ds-heading[data-size="6"],
+[data-ds-theme="cave"] .ds-heading[data-size="5"],
+[data-ds-theme="cave"] .ds-heading[data-size="4"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="cave"] .ds-card { border-radius: 22px 12px 26px 14px / 14px 24px 12px 22px; }
+[data-ds-theme="cave"] .ds-card[data-variant="elevated"] { border: 3px solid var(--ds-color-accent); }
+[data-ds-theme="cave"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.4), transparent 60%), radial-gradient(ellipse at 80% 90%, rgba(139, 58, 30, 0.1), transparent 60%), var(--ds-color-surface-alt); }
+
+[data-ds-theme="cave"] .ds-avatar { border-radius: 46% 54% 50% 50% / 50% 46% 54% 50%; background: radial-gradient(circle, #8b3a1e 0 48%, rgba(139, 58, 30, 0.6) 58%, rgba(139, 58, 30, 0) 72%); color: #fff2e6; font-family: var(--ds-font-display); }
+[data-ds-theme="cave"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, #2b2420 0 48%, rgba(43, 36, 32, 0.6) 58%, rgba(43, 36, 32, 0) 72%); }
+
+[data-ds-theme="cave"] .ds-button { border-radius: 14px 6px 16px 8px / 8px 16px 6px 14px; font-family: var(--ds-font-display); font-weight: 400; letter-spacing: 0.04em; }
+[data-ds-theme="cave"] .ds-button[data-variant="outline"] { border-width: 3px; }
+
+[data-ds-theme="cave"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle 4px, var(--ds-color-primary) 90%, transparent) 0 50% / 18px 10px repeat-x; opacity: 0.85; }
+[data-ds-theme="cave"] .ds-progress { height: 16px; border-radius: 4px; background: var(--ds-color-surface-alt); }
+[data-ds-theme="cave"] .ds-progress__bar { border-radius: 0; background: linear-gradient(transparent 0 0), repeating-linear-gradient(90deg, var(--_tone) 0 3px, transparent 3px 7px, var(--_tone) 7px 10px, transparent 10px 14px, var(--_tone) 14px 17px, transparent 17px 21px, var(--_tone) 21px 24px, transparent 24px 30px); }
+[data-ds-theme="cave"] .ds-spinner { border: 0; background: repeating-radial-gradient(circle, currentColor 0 1.5px, transparent 1.5px 4px); -webkit-mask: conic-gradient(#000 0 75%, transparent 0); mask: conic-gradient(#000 0 75%, transparent 0); }
+[data-ds-theme="cave"] .ds-badge { border-radius: 10px 4px 10px 4px; font-family: var(--ds-font-display); font-weight: 400; }
+[data-ds-theme="cave"] .ds-input,
+[data-ds-theme="cave"] .ds-select__control,
+[data-ds-theme="cave"] .ds-textarea { border-width: 2px; border-radius: 10px 4px 12px 6px / 6px 12px 4px 10px; }
+[data-ds-theme="cave"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); }
+[data-ds-theme="cave"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 4px; }

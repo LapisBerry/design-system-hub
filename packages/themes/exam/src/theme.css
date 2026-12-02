@@ -1,0 +1,26 @@
+/* Exam personality: answer sheets: timing marks, pencil bubbles, red pen. */
+
+[data-ds-theme="exam"] { background: repeating-linear-gradient(#1a1f17 0 6px, transparent 6px 24px) 6px 0 / 10px 100% no-repeat, var(--ds-color-bg); }
+
+[data-ds-theme="exam"] .ds-heading[data-size="6"],
+[data-ds-theme="exam"] .ds-heading[data-size="5"] { position: relative; width: fit-content; max-width: 100%; padding-right: 1.1em; }
+[data-ds-theme="exam"] .ds-heading[data-size="6"]::after,
+[data-ds-theme="exam"] .ds-heading[data-size="5"]::after { content: "\2713"; position: absolute; right: 0; top: -0.2em; color: var(--ds-color-accent); font-family: var(--ds-font-body); font-weight: 700; font-size: 0.8em; transform: rotate(8deg); }
+
+[data-ds-theme="exam"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, transparent 34px, rgba(232, 112, 106, 0.6) 34px 35px, transparent 35px), repeating-linear-gradient(transparent 0 23px, rgba(47, 95, 134, 0.2) 23px 24px), var(--ds-color-surface-alt); padding-left: calc(var(--ds-space-6) + 20px); }
+[data-ds-theme="exam"] .ds-card[data-variant="elevated"] { border: 1px solid var(--ds-color-border); border-left: 10px solid transparent; border-image: repeating-linear-gradient(#1a1f17 0 4px, transparent 4px 14px) 0 0 0 10; }
+
+[data-ds-theme="exam"] .ds-avatar { background: radial-gradient(circle, transparent 0 62%, #1a1f17 64% 70%, transparent 72%), radial-gradient(circle at 40% 40%, #6a6f66, #2a2e28 70%); color: #ffffff; font-family: var(--ds-font-display); font-weight: 700; }
+[data-ds-theme="exam"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, transparent 0 62%, #1a1f17 64% 70%, transparent 72%), #ffffff; color: var(--ds-color-text); }
+
+[data-ds-theme="exam"] .ds-divider { border: 0; height: 14px; background: radial-gradient(circle 6px, transparent 4.5px, var(--ds-color-text-muted) 5px 6px, transparent 6.5px) 0 50% / 22px 14px repeat-x; }
+[data-ds-theme="exam"] .ds-progress { height: 10px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--ds-color-border) 0 6px, transparent 6px 10px); }
+[data-ds-theme="exam"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(90deg, var(--_tone) 0 6px, transparent 6px 10px); }
+[data-ds-theme="exam"] .ds-badge[data-tone="danger"],
+[data-ds-theme="exam"] .ds-badge[data-tone="accent"] { border-radius: 50%; border: 2px solid currentColor !important; background: transparent !important; color: #b3261e !important; transform: rotate(-6deg); }
+[data-ds-theme="exam"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); }
+[data-ds-theme="exam"] .ds-button { font-family: var(--ds-font-display); border-radius: 2px; }
+[data-ds-theme="exam"] .ds-input,
+[data-ds-theme="exam"] .ds-select__control,
+[data-ds-theme="exam"] .ds-textarea { border-radius: 0; border-width: 0 0 1px; background: transparent; font-family: var(--ds-font-display); }
+[data-ds-theme="exam"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; }

@@ -1,0 +1,22 @@
+/* Silks personality: racecourses: jockey silks, caps, saddlecloths, rails. */
+
+[data-ds-theme="silks"] { background: linear-gradient(rgba(0, 105, 92, 0.05), transparent 30%), var(--ds-color-bg); }
+
+[data-ds-theme="silks"] .ds-heading { text-transform: uppercase; }
+
+[data-ds-theme="silks"] .ds-card[data-variant="elevated"] { position: relative; overflow: hidden; padding-top: calc(var(--ds-space-6) + 18px); }
+[data-ds-theme="silks"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; inset: 0 0 auto; height: 14px; background: conic-gradient(var(--ds-color-primary) 0 25%, #ffffff 0 50%, var(--ds-color-primary) 0 75%, #ffffff 0) 0 0 / 28px 28px; border-bottom: 1px solid var(--ds-color-border); }
+[data-ds-theme="silks"] .ds-card[data-variant="filled"] { position: relative; overflow: hidden; padding-top: calc(var(--ds-space-6) + 18px); }
+[data-ds-theme="silks"] .ds-card[data-variant="filled"]::before { content: ""; position: absolute; inset: 0 0 auto; height: 14px; background: linear-gradient(-135deg, var(--ds-color-accent) 25%, transparent 25%) 0 0 / 20px 14px, linear-gradient(135deg, var(--ds-color-accent) 25%, #ffd166 25%) 0 0 / 20px 14px; }
+[data-ds-theme="silks"] .ds-card[data-variant="outline"] { border-top: 8px solid transparent; border-image: repeating-linear-gradient(90deg, var(--ds-color-accent) 0 12px, #ffffff 12px 24px) 8 0 0 0; }
+
+[data-ds-theme="silks"] .ds-avatar { border-radius: 50% 50% 8% 8% / 64% 64% 8% 8%; background: linear-gradient(transparent 82%, #1a1f1d 82%), conic-gradient(from 0deg at 50% 60%, var(--ds-color-accent) 0 25%, var(--ds-color-primary) 0 50%, var(--ds-color-accent) 0 75%, var(--ds-color-primary) 0); color: #ffffff; font-family: var(--ds-font-display); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+
+[data-ds-theme="silks"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); background: #ffffff !important; color: var(--ds-color-text) !important; border: 2px solid var(--_tone) !important; }
+[data-ds-theme="silks"] .ds-badge[data-variant="solid"] { background: var(--_tone) !important; color: #ffffff !important; }
+
+[data-ds-theme="silks"] .ds-divider { border: 0; height: 14px; background: linear-gradient(#ffffff 0 0) 0 2px / 100% 4px no-repeat, linear-gradient(90deg, #ffffff 0 4px, transparent 4px) 0 0 / 40px 100%; filter: drop-shadow(0 1px 0 rgba(26, 31, 29, 0.35)) drop-shadow(0 0 1px rgba(26, 31, 29, 0.35)); }
+[data-ds-theme="silks"] .ds-progress { height: 10px; border-radius: 0; background: linear-gradient(90deg, var(--ds-color-text-muted) 0 2px, transparent 2px) 0 0 / 12.5% 100%, #c8d8b0; }
+[data-ds-theme="silks"] .ds-progress__bar { border-radius: 0 999px 999px 0; }
+[data-ds-theme="silks"] .ds-button { text-transform: uppercase; letter-spacing: 0.08em; }
+[data-ds-theme="silks"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: repeating-linear-gradient(90deg, var(--ds-color-primary) 0 6px, var(--ds-color-accent) 6px 12px); }

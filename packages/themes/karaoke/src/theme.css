@@ -1,0 +1,25 @@
+/* Karaoke personality: karaoke bars: lyric wipes, neon screens, microphones. */
+
+[data-ds-theme="karaoke"] { background: conic-gradient(from 160deg at 20% -10%, transparent 0 10deg, rgba(255, 60, 172, 0.1) 14deg 26deg, transparent 30deg), conic-gradient(from 170deg at 80% -10%, transparent 0 10deg, rgba(43, 210, 255, 0.08) 14deg 26deg, transparent 30deg), var(--ds-color-bg); }
+@keyframes karaoke-level { 0%, 100% { background-size: 8px 40%, 8px 70%, 8px 30%; } 50% { background-size: 8px 90%, 8px 40%, 8px 80%; } }
+
+[data-ds-theme="karaoke"] .ds-heading[data-size="6"],
+[data-ds-theme="karaoke"] .ds-heading[data-size="5"] { background: linear-gradient(90deg, #ff3cac 0 55%, #f8f0ff 55%); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 0 6px rgba(255, 60, 172, 0.5)); }
+
+[data-ds-theme="karaoke"] .ds-card[data-variant="elevated"] { border: 2px solid #ff3cac; box-shadow: 0 0 0 1px rgba(255, 60, 172, 0.3), 0 0 22px -4px rgba(255, 60, 172, 0.7), inset 0 0 18px -8px rgba(255, 60, 172, 0.6), var(--ds-shadow-md); }
+[data-ds-theme="karaoke"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, #24153d, #12081f); border: 1px solid #352455; }
+
+[data-ds-theme="karaoke"] .ds-avatar { background: radial-gradient(circle 1.2px, rgba(0, 0, 0, 0.55) 96%, transparent) 0 0 / 4px 4px, radial-gradient(circle at 35% 30%, #f0f0f4, #8a8a94 70%); color: #12081f; font-family: var(--ds-font-display); box-shadow: 0 0 0 3px #2bd2ff, 0 0 12px -2px #2bd2ff; }
+[data-ds-theme="karaoke"] .ds-avatar > span { padding: 0 3px; border-radius: 3px; background: rgba(248, 240, 255, 0.9); }
+
+[data-ds-theme="karaoke"] .ds-divider { border: 0; height: 16px; background: linear-gradient(#5ef0a0, #ffd166 50%, #ff3cac) 0 100% / 8px 60% repeat-x; -webkit-mask: linear-gradient(90deg, #000 0 6px, transparent 6px 10px) 0 0 / 10px 100%; mask: linear-gradient(90deg, #000 0 6px, transparent 6px 10px) 0 0 / 10px 100%; }
+[data-ds-theme="karaoke"] .ds-progress { height: 8px; background: #1b0f2e; }
+[data-ds-theme="karaoke"] .ds-progress__bar { background: linear-gradient(90deg, #2bd2ff, #ff3cac); box-shadow: 0 0 10px #ff3cac; }
+[data-ds-theme="karaoke"] .ds-badge[data-variant="solid"] { box-shadow: 0 0 10px -1px var(--_tone); }
+[data-ds-theme="karaoke"] .ds-button { border-radius: 999px; font-family: var(--ds-font-display); font-weight: 400; }
+[data-ds-theme="karaoke"] .ds-button[data-variant="solid"] { box-shadow: 0 0 16px -3px var(--_bg); }
+[data-ds-theme="karaoke"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; box-shadow: 0 0 8px var(--ds-color-primary); }
+[data-ds-theme="karaoke"] .ds-switch__track[data-state="on"] { box-shadow: 0 0 12px -2px var(--ds-color-primary); }
+[data-ds-theme="karaoke"] .ds-input,
+[data-ds-theme="karaoke"] .ds-select__control,
+[data-ds-theme="karaoke"] .ds-textarea { background: #0e0619; }

@@ -1,0 +1,36 @@
+/* Crate personality: fruit-crate labels: pine slats, sunrise rays, citrus. */
+
+[data-ds-theme="crate"] {
+  --cr-slats: linear-gradient(transparent 0 calc(100% - 3px), rgba(70, 40, 10, 0.16) calc(100% - 3px)) 0 0 / 100% 96px, repeating-linear-gradient(90deg, rgba(120, 70, 20, 0.06) 0 2px, transparent 2px 9px, rgba(255, 255, 255, 0.06) 9px 11px, transparent 11px 23px);
+  --cr-rays: repeating-conic-gradient(from 0deg at 50% 110%, #f6c344 0 6deg, #f39a2c 6deg 12deg);
+  background: var(--cr-slats), var(--ds-color-bg);
+}
+
+[data-ds-theme="crate"] .ds-heading[data-size="6"],
+[data-ds-theme="crate"] .ds-heading[data-size="5"],
+[data-ds-theme="crate"] .ds-heading[data-size="4"] { color: var(--ds-color-primary); text-shadow: 2px 2px 0 #fff8e8, 4px 4px 0 var(--ds-color-accent); }
+
+/* Lithographed label with an inset double frame. */
+[data-ds-theme="crate"] .ds-card[data-variant="elevated"],
+[data-ds-theme="crate"] .ds-card[data-variant="outlined"] { border: 3px solid var(--ds-color-primary); box-shadow: inset 0 0 0 4px var(--ds-color-surface), inset 0 0 0 6px var(--ds-color-accent), var(--ds-shadow-md); }
+[data-ds-theme="crate"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 70%, transparent) 0 0), var(--cr-rays); }
+
+/* Citrus slices. */
+[data-ds-theme="crate"] .ds-avatar { background: radial-gradient(circle, #fff3c4 0 6%, transparent 7%), repeating-conic-gradient(#f7a23a 0 26deg, #fff3c4 26deg 30deg), #f7a23a; color: #2a1a0e; font-family: var(--ds-font-display); box-shadow: 0 0 0 3px #fff3c4, 0 0 0 5px #e86a10; text-shadow: 0 0 4px #fff3c4, 0 0 8px #fff3c4; }
+[data-ds-theme="crate"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, #fffbe0 0 6%, transparent 7%), repeating-conic-gradient(#e8d23a 0 26deg, #fffbe0 26deg 30deg); box-shadow: 0 0 0 3px #fffbe0, 0 0 0 5px #9aa61a; }
+
+/* Oval seals. */
+[data-ds-theme="crate"] .ds-badge { border-radius: 50%; padding: 0 1em; box-shadow: inset 0 0 0 1.5px currentColor; font-family: var(--ds-font-display); }
+[data-ds-theme="crate"] .ds-badge[data-variant="solid"] { box-shadow: inset 0 0 0 2px var(--ds-color-surface), 0 0 0 1.5px var(--_tone); }
+
+[data-ds-theme="crate"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--_on) 70%, transparent), 0 3px 0 color-mix(in srgb, var(--_tone) 60%, black); }
+[data-ds-theme="crate"] .ds-button[data-variant="solid"]:active:not(:disabled) { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--_on) 70%, transparent); transform: translateY(2px); }
+[data-ds-theme="crate"] .ds-divider { border: 0; height: 6px; background: linear-gradient(var(--ds-color-primary) 0 0) 0 0 / 100% 2px no-repeat, linear-gradient(var(--ds-color-accent) 0 0) 0 100% / 100% 2px no-repeat; }
+[data-ds-theme="crate"] .ds-progress { height: 12px; border-radius: 2px; border: 2px solid var(--ds-color-primary); background: var(--ds-color-surface); }
+[data-ds-theme="crate"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(-45deg, var(--_tone) 0 6px, color-mix(in srgb, var(--_tone) 75%, white) 6px 12px); }
+[data-ds-theme="crate"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); }
+[data-ds-theme="crate"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--ds-color-accent); }
+[data-ds-theme="crate"] .ds-input,
+[data-ds-theme="crate"] .ds-select__control,
+[data-ds-theme="crate"] .ds-textarea { border-width: 2px; border-color: color-mix(in srgb, var(--ds-color-primary) 40%, var(--ds-color-border)); }
+[data-ds-theme="crate"] .ds-tooltip__content { background: var(--ds-color-primary); color: #fff; border: 2px solid var(--ds-color-accent); }

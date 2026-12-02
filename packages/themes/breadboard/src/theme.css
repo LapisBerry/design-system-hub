@@ -1,0 +1,21 @@
+/* Breadboard personality: breadboards: power rails, contact holes, LEDs, jumpers. */
+
+[data-ds-theme="breadboard"] { --bb-holes: radial-gradient(circle 1.5px, #8a8a80 80%, transparent) 0 0 / 10px 10px; background: var(--ds-color-bg); }
+
+[data-ds-theme="breadboard"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-6) + 10px); padding-bottom: calc(var(--ds-space-6) + 10px); background: linear-gradient(#d32f2f 0 0) 12px 6px / calc(100% - 24px) 1.5px no-repeat, linear-gradient(#1565c0 0 0) 12px 14px / calc(100% - 24px) 1.5px no-repeat, linear-gradient(#d32f2f 0 0) 12px calc(100% - 6px) / calc(100% - 24px) 1.5px no-repeat, linear-gradient(#1565c0 0 0) 12px calc(100% - 14px) / calc(100% - 24px) 1.5px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="breadboard"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 70%, transparent) 0 0), var(--bb-holes), var(--ds-color-surface-alt); }
+
+[data-ds-theme="breadboard"] .ds-avatar { overflow: visible; position: relative; border-radius: 50% 50% 12% 12%; background: radial-gradient(ellipse 30% 22% at 35% 26%, rgba(255, 255, 255, 0.75), transparent), color-mix(in srgb, #d32f2f 85%, white); color: #ffffff; font-family: var(--ds-font-display); font-weight: 700; box-shadow: 0 0 14px rgba(211, 47, 47, 0.55), inset 0 -4px 0 rgba(0, 0, 0, 0.18); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4); }
+[data-ds-theme="breadboard"] .ds-avatar:nth-child(3n+2) { background: radial-gradient(ellipse 30% 22% at 35% 26%, rgba(255, 255, 255, 0.75), transparent), #2e9e4f; box-shadow: 0 0 14px rgba(46, 158, 79, 0.55), inset 0 -4px 0 rgba(0, 0, 0, 0.18); }
+[data-ds-theme="breadboard"] .ds-avatar:nth-child(3n) { background: radial-gradient(ellipse 30% 22% at 35% 26%, rgba(255, 255, 255, 0.75), transparent), #1e88e5; box-shadow: 0 0 14px rgba(30, 136, 229, 0.55), inset 0 -4px 0 rgba(0, 0, 0, 0.18); }
+
+[data-ds-theme="breadboard"] .ds-divider { border: 0; height: 14px; background: linear-gradient(#7b1fa2 0 0) 0 1px / 40% 3px no-repeat, linear-gradient(#f9a825 0 0) 30% 6px / 45% 3px no-repeat, linear-gradient(#2e7d32 0 0) 100% 10px / 50% 3px no-repeat; }
+[data-ds-theme="breadboard"] .ds-progress { height: 12px; border-radius: 6px; background: #e8d9b0; }
+[data-ds-theme="breadboard"] .ds-progress__bar { border-radius: 6px 0 0 6px; background: linear-gradient(90deg, transparent 10%, #6d4c41 10% 16%, transparent 16% 26%, #1c1c22 26% 32%, transparent 32% 42%, #e65100 42% 48%, transparent 48% 70%, #c9a227 70% 76%, transparent 76%), var(--_tone); }
+[data-ds-theme="breadboard"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-mono); letter-spacing: 0.02em; text-transform: uppercase; }
+[data-ds-theme="breadboard"] .ds-button { font-family: var(--ds-font-display); font-weight: 600; border-radius: 3px; }
+[data-ds-theme="breadboard"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); }
+[data-ds-theme="breadboard"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; }
+[data-ds-theme="breadboard"] .ds-input,
+[data-ds-theme="breadboard"] .ds-select__control,
+[data-ds-theme="breadboard"] .ds-textarea { border-radius: 3px; }

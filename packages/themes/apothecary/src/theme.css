@@ -1,0 +1,24 @@
+/* Apothecary personality: apothecaries: jar labels, amber bottles, prescriptions. */
+
+[data-ds-theme="apothecary"] { background: radial-gradient(ellipse at 50% 30%, transparent 50%, rgba(90, 70, 30, 0.1)), var(--ds-color-bg); }
+
+[data-ds-theme="apothecary"] .ds-heading[data-size="6"],
+[data-ds-theme="apothecary"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+[data-ds-theme="apothecary"] .ds-heading[data-size="4"] { font-style: italic; }
+
+[data-ds-theme="apothecary"] .ds-card[data-variant="elevated"] { border: 0; background: radial-gradient(circle 14px at 0 0, transparent 96%, var(--ds-color-surface)) 0 0 / 51% 51% no-repeat, radial-gradient(circle 14px at 100% 0, transparent 96%, var(--ds-color-surface)) 100% 0 / 51% 51% no-repeat, radial-gradient(circle 14px at 0 100%, transparent 96%, var(--ds-color-surface)) 0 100% / 51% 51% no-repeat, radial-gradient(circle 14px at 100% 100%, transparent 96%, var(--ds-color-surface)) 100% 100% / 51% 51% no-repeat; outline: 1px solid var(--ds-color-primary); outline-offset: -8px; box-shadow: none; filter: drop-shadow(0 6px 10px rgba(31, 36, 32, 0.18)); }
+[data-ds-theme="apothecary"] .ds-card[data-variant="filled"] { background: linear-gradient(115deg, rgba(255, 255, 255, 0.35) 0 20%, transparent 20% 24%, rgba(255, 255, 255, 0.2) 24% 28%, transparent 28%), var(--ds-color-surface-alt); }
+
+[data-ds-theme="apothecary"] .ds-avatar { border-radius: 40% 40% 12% 12% / 30% 30% 12% 12%; background: linear-gradient(transparent 0 38%, #f4ecd8 38% 74%, transparent 74%), linear-gradient(90deg, rgba(255, 255, 255, 0.3) 0 12%, transparent 12%), #8a4a12; color: #2f4f3a; font-family: var(--ds-font-display); font-weight: 700; }
+[data-ds-theme="apothecary"] .ds-avatar > span { font-size: calc(var(--_s) * 0.28); }
+
+[data-ds-theme="apothecary"] .ds-divider { border: 0; height: 18px; position: relative; background: linear-gradient(var(--ds-color-primary) 0 0) 0 7px / calc(50% - 18px) 1px no-repeat, linear-gradient(var(--ds-color-primary) 0 0) 0 10px / calc(50% - 18px) 1px no-repeat, linear-gradient(var(--ds-color-primary) 0 0) 100% 7px / calc(50% - 18px) 1px no-repeat, linear-gradient(var(--ds-color-primary) 0 0) 100% 10px / calc(50% - 18px) 1px no-repeat; }
+[data-ds-theme="apothecary"] .ds-divider::after { content: "\211E"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: var(--ds-color-accent); font: 700 16px/1 var(--ds-font-display); }
+[data-ds-theme="apothecary"] .ds-badge { border-radius: 50%; padding-inline: 12px; font-family: var(--ds-font-display); font-style: italic; text-transform: none; letter-spacing: 0; }
+[data-ds-theme="apothecary"] .ds-button { letter-spacing: 0.14em; font-size: 0.88em; }
+[data-ds-theme="apothecary"] .ds-progress { height: 6px; border-radius: 0; box-shadow: inset 0 0 0 1px var(--ds-color-border); background: transparent; }
+[data-ds-theme="apothecary"] .ds-progress__bar { border-radius: 0; }
+[data-ds-theme="apothecary"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 1px; box-shadow: 0 3px 0 var(--ds-color-primary); }
+[data-ds-theme="apothecary"] .ds-input,
+[data-ds-theme="apothecary"] .ds-select__control,
+[data-ds-theme="apothecary"] .ds-textarea { border-radius: 2px; background: #fffdf6; }

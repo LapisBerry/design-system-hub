@@ -1,0 +1,24 @@
+/* Corduroy personality: 70s corduroy: ribbed wales, elbow patches, topstitching. */
+
+[data-ds-theme="corduroy"] { --cd-wale: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.18) 0 2px, rgba(0, 0, 0, 0.1) 2px 5px, transparent 5px 6px); background: var(--ds-color-bg); }
+
+[data-ds-theme="corduroy"] .ds-heading[data-size="6"],
+[data-ds-theme="corduroy"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); font-weight: 400; }
+[data-ds-theme="corduroy"] .ds-heading { font-weight: 400; }
+
+[data-ds-theme="corduroy"] .ds-card[data-variant="filled"] { background: var(--cd-wale), color-mix(in srgb, var(--ds-color-primary) 18%, var(--ds-color-surface-alt)); }
+[data-ds-theme="corduroy"] .ds-card[data-variant="elevated"] { outline: 1.5px dashed color-mix(in srgb, var(--ds-color-primary) 60%, transparent); outline-offset: -7px; }
+
+[data-ds-theme="corduroy"] .ds-avatar { border-radius: 50% / 42%; background: var(--cd-wale), var(--ds-color-primary); color: #f9f1e3; font-family: var(--ds-font-display); box-shadow: inset 0 0 0 3px var(--ds-color-primary), inset 0 0 0 4.5px rgba(249, 241, 227, 0.8); }
+[data-ds-theme="corduroy"] .ds-avatar:nth-child(2n) { background: var(--cd-wale), var(--ds-color-accent); box-shadow: inset 0 0 0 3px var(--ds-color-accent), inset 0 0 0 4.5px rgba(249, 241, 227, 0.8); }
+
+[data-ds-theme="corduroy"] .ds-divider { border: 0; height: 8px; background: linear-gradient(90deg, var(--ds-color-primary) 0 6px, transparent 6px 10px) 0 50% / 10px 2px repeat-x, linear-gradient(var(--ds-color-border) 0 0) 0 0 / 100% 1px no-repeat, linear-gradient(var(--ds-color-border) 0 0) 0 100% / 100% 1px no-repeat; }
+[data-ds-theme="corduroy"] .ds-button { border-radius: 999px; }
+[data-ds-theme="corduroy"] .ds-button[data-variant="solid"] { background-image: var(--cd-wale); box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.18), inset 0 2px 0 rgba(255, 255, 255, 0.2); }
+[data-ds-theme="corduroy"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="corduroy"] .ds-progress { height: 12px; background: var(--cd-wale), var(--ds-color-surface-alt); }
+[data-ds-theme="corduroy"] .ds-progress__bar { background: var(--cd-wale), var(--_tone); }
+[data-ds-theme="corduroy"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: linear-gradient(90deg, var(--ds-color-primary) 0 6px, transparent 6px 10px) 0 0 / 10px 3px; }
+[data-ds-theme="corduroy"] .ds-input,
+[data-ds-theme="corduroy"] .ds-select__control,
+[data-ds-theme="corduroy"] .ds-textarea { border-radius: 14px; }

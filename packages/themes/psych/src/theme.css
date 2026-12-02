@@ -1,0 +1,37 @@
+/* Psych personality: psychedelic posters: vibrating rings, melting shapes. */
+
+[data-ds-theme="psych"] {
+  --ps-rings: repeating-radial-gradient(circle at 50% 50%, #b5179e 0 6px, #ff6b00 6px 12px, #ffd23f 12px 18px, #2fbf71 18px 24px, #5b2bd6 24px 30px);
+  --ps-flow: linear-gradient(90deg, #b5179e, #ff6b00, #ffd23f, #2fbf71, #5b2bd6, #b5179e);
+}
+@keyframes psych-melt { 0%, 100% { border-radius: 999px; } 33% { border-radius: 60% 40% 55% 45% / 70% 60% 40% 30%; } 66% { border-radius: 40% 60% 45% 55% / 40% 70% 30% 60%; } }
+@keyframes psych-pour { to { background-position: 200% 0; } }
+
+/* Echo outlines. */
+[data-ds-theme="psych"] .ds-heading[data-size="6"],
+[data-ds-theme="psych"] .ds-heading[data-size="5"],
+[data-ds-theme="psych"] .ds-heading[data-size="4"] { color: var(--ds-color-primary); text-shadow: 2px 2px 0 var(--ds-color-bg), 4px 4px 0 #ff6b00, 6px 6px 0 var(--ds-color-bg), 8px 8px 0 #5b2bd6; line-height: 1.2; }
+
+/* Vibrating rings. */
+[data-ds-theme="psych"] .ds-avatar { background: var(--ps-rings); background-size: 200% 200%; background-position: 50% 50%; color: #ffffff; font-family: var(--ds-font-display); text-shadow: 0 0 3px #2a0f3d, 0 0 6px #2a0f3d, 0 0 10px #2a0f3d; }
+[data-ds-theme="psych"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 84%, transparent) 0 0), var(--ps-rings); background-size: auto, 260px 260px; }
+[data-ds-theme="psych"] .ds-card[data-variant="elevated"] { border: 3px solid var(--ds-color-primary); border-radius: 32px 12px 32px 12px; }
+
+/* Melting buttons. */
+[data-ds-theme="psych"] .ds-button:hover:not(:disabled) { animation: psych-melt 1.4s ease-in-out infinite; }
+[data-ds-theme="psych"] .ds-button[data-variant="solid"] { box-shadow: 3px 3px 0 #ff6b00; }
+[data-ds-theme="psych"] .ds-button[data-variant="outline"] { border-width: 2px; box-shadow: 3px 3px 0 color-mix(in srgb, var(--_tone) 40%, transparent); }
+
+/* Wavy ribbon. */
+[data-ds-theme="psych"] .ds-divider { border: 0; height: 12px; background: var(--ps-flow); -webkit-mask: radial-gradient(circle 8px at 50% -2px, transparent 96%, #000) 0 0 / 20px 12px repeat-x; mask: radial-gradient(circle 8px at 50% -2px, transparent 96%, #000) 0 0 / 20px 12px repeat-x; }
+[data-ds-theme="psych"] .ds-progress { height: 14px; }
+[data-ds-theme="psych"] .ds-progress__bar { background: var(--ps-flow); background-size: 200% 100%; animation: psych-pour 3s linear infinite; }
+[data-ds-theme="psych"] .ds-spinner { border: 0; background: conic-gradient(#b5179e, #ff6b00, #ffd23f, #2fbf71, #5b2bd6, #b5179e); -webkit-mask: radial-gradient(circle, transparent 30%, #000 32%); mask: radial-gradient(circle, transparent 30%, #000 32%); }
+[data-ds-theme="psych"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="psych"] .ds-badge[data-variant="solid"] { box-shadow: 2px 2px 0 #5b2bd6; }
+[data-ds-theme="psych"] .ds-switch__track[data-state="on"] { background: var(--ps-flow); border-color: transparent; }
+[data-ds-theme="psych"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 5px; border-radius: 5px; background: var(--ps-flow); }
+[data-ds-theme="psych"] .ds-input,
+[data-ds-theme="psych"] .ds-select__control,
+[data-ds-theme="psych"] .ds-textarea { border-width: 2px; border-radius: 18px; }
+[data-ds-theme="psych"] .ds-tooltip__content { background: var(--ps-flow); color: #2a0f3d; font-weight: 700; border-radius: 16px 6px 16px 6px; }

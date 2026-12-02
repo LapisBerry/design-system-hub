@@ -1,0 +1,24 @@
+/* Morse personality: telegraph offices: Morse dividers, ticker tape, keys. */
+
+[data-ds-theme="morse"] { --ms-code: linear-gradient(90deg, currentColor 0 6px, transparent 6px 12px, currentColor 12px 30px, transparent 30px 36px, currentColor 36px 42px, transparent 42px 54px, currentColor 54px 72px, transparent 72px 78px, currentColor 78px 96px, transparent 96px 108px, currentColor 108px 114px, transparent 114px 120px, currentColor 120px 126px, transparent 126px); background: var(--ds-color-bg); }
+@keyframes morse-blink { 0%, 30%, 60%, 100% { opacity: 1; } 15%, 45%, 80% { opacity: 0.15; } }
+
+[data-ds-theme="morse"] .ds-heading { text-transform: lowercase; letter-spacing: 0.02em; }
+
+[data-ds-theme="morse"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-6) + 20px); overflow: hidden; }
+[data-ds-theme="morse"] .ds-card[data-variant="elevated"]::before { content: "TELEGRAM \00B7 \2013 \00B7"; position: absolute; inset: 0 0 auto; padding: 3px 12px; background: var(--ds-color-primary); color: #f5e9c8; font: 600 10px/1.4 var(--ds-font-mono); letter-spacing: 0.3em; }
+[data-ds-theme="morse"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(transparent 0 23px, rgba(107, 79, 29, 0.14) 23px 24px), var(--ds-color-surface-alt); }
+
+[data-ds-theme="morse"] .ds-divider { border: 0; height: 6px; color: var(--ds-color-text-muted); background: var(--ms-code) 0 0 / 132px 100% repeat-x; border-radius: 3px; }
+
+[data-ds-theme="morse"] .ds-avatar { background: radial-gradient(circle at 38% 32%, rgba(255, 255, 255, 0.3), transparent 40%), radial-gradient(circle, #1c1a17 0 62%, #b48a3c 64% 74%, #6b4f1d 76%); color: #f5e9c8; font-family: var(--ds-font-mono); box-shadow: 0 2px 3px rgba(0, 0, 0, 0.3); }
+
+[data-ds-theme="morse"] .ds-progress { height: 14px; border-radius: 0; background: radial-gradient(circle 1.5px, rgba(31, 26, 18, 0.35) 90%, transparent) 0 50% / 6px 100%, #f8eed2; border: 1px solid var(--ds-color-border); }
+[data-ds-theme="morse"] .ds-progress__bar { border-radius: 0; color: var(--_tone); background: var(--ms-code) 0 50% / 132px 6px repeat-x, color-mix(in srgb, var(--_tone) 15%, #f8eed2); }
+[data-ds-theme="morse"] .ds-spinner { border: 0; background: radial-gradient(circle, currentColor 0 40%, transparent 44%); animation: morse-blink 1.6s linear infinite; }
+[data-ds-theme="morse"] .ds-badge { border-radius: 0; background: #f8eed2 !important; color: var(--ds-color-text) !important; border: 0 !important; border-left: 3px solid var(--_tone) !important; font-family: var(--ds-font-mono); text-transform: uppercase; box-shadow: 0 1px 1px rgba(0, 0, 0, 0.15); }
+[data-ds-theme="morse"] .ds-button { letter-spacing: 0.1em; }
+[data-ds-theme="morse"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; color: var(--ds-color-primary); background: var(--ms-code) 0 0 / 132px 100% repeat-x; }
+[data-ds-theme="morse"] .ds-input,
+[data-ds-theme="morse"] .ds-select__control,
+[data-ds-theme="morse"] .ds-textarea { border-radius: 0; font-family: var(--ds-font-mono); }

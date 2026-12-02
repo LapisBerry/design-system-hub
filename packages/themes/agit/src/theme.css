@@ -1,0 +1,31 @@
+/* Agit personality: constructivist posters: diagonals, red wedges, slabs. */
+
+[data-ds-theme="agit"] { background: linear-gradient(115deg, transparent 0 78%, color-mix(in srgb, var(--ds-color-primary) 10%, transparent) 78% 86%, transparent 86%), var(--ds-color-bg); }
+
+[data-ds-theme="agit"] .ds-heading[data-size="6"],
+[data-ds-theme="agit"] .ds-heading[data-size="5"] { text-transform: uppercase; line-height: 0.98; transform: rotate(-3deg); transform-origin: left; overflow-wrap: break-word; }
+[data-ds-theme="agit"] .ds-heading[data-size="6"] { font-size: calc(var(--ds-text-6) * 0.78); }
+[data-ds-theme="agit"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="agit"] .ds-card { position: relative; overflow: hidden; border: 2px solid var(--ds-color-text) !important; }
+[data-ds-theme="agit"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: 0; right: 0; width: 46%; height: 100%; background: var(--ds-color-primary); clip-path: polygon(78% 0, 100% 0, 100% 28%); pointer-events: none; }
+[data-ds-theme="agit"] .ds-card[data-variant="filled"] { background: linear-gradient(115deg, var(--ds-color-surface-alt) 0 62%, color-mix(in srgb, var(--ds-color-primary) 16%, var(--ds-color-surface-alt)) 62%); }
+
+[data-ds-theme="agit"] .ds-button { transform: skewX(-12deg); }
+[data-ds-theme="agit"] .ds-button > * { transform: skewX(12deg); }
+[data-ds-theme="agit"] .ds-button:active:not(:disabled) { transform: skewX(-12deg) translate(2px, 2px); }
+[data-ds-theme="agit"] .ds-button[data-variant="solid"] { box-shadow: 4px 4px 0 var(--ds-color-text); }
+[data-ds-theme="agit"] .ds-button[data-variant="outline"] { border-width: 2px; }
+
+[data-ds-theme="agit"] .ds-avatar { background: linear-gradient(-35deg, transparent 44%, #161414 44% 58%, transparent 58%), radial-gradient(circle, var(--ds-color-primary) 0 66%, transparent 67%); color: #ffffff; font-family: var(--ds-font-display); border-radius: 0; text-shadow: 1px 1px 0 #161414; }
+
+[data-ds-theme="agit"] .ds-divider { border: 0; height: 14px; background: linear-gradient(var(--ds-color-text) 0 0) 0 50% / 70% 5px no-repeat, linear-gradient(var(--ds-color-primary) 0 0) 100% 0 / 30% 100% no-repeat; clip-path: polygon(0 0, 100% 0, 100% 100%, 74% 100%, 70% 50%, 0 50%, 0 30%); }
+[data-ds-theme="agit"] .ds-progress { height: 14px; border-radius: 0; transform: skewX(-20deg); background: var(--ds-color-surface-alt); border: 2px solid var(--ds-color-text); }
+[data-ds-theme="agit"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(115deg, var(--_tone) 0 12px, color-mix(in srgb, var(--_tone) 70%, black) 12px 16px); }
+[data-ds-theme="agit"] .ds-badge { border-radius: 0; transform: skewX(-12deg); }
+[data-ds-theme="agit"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 5px; background: var(--ds-color-primary); transform-origin: left; }
+[data-ds-theme="agit"] .ds-tabs[data-variant="line"] .ds-tabs__tab[data-state="active"]::after { transform: skewX(-30deg); }
+[data-ds-theme="agit"] .ds-input,
+[data-ds-theme="agit"] .ds-select__control,
+[data-ds-theme="agit"] .ds-textarea { border-width: 2px; border-color: var(--ds-color-text); }
+[data-ds-theme="agit"] .ds-tooltip__content { background: var(--ds-color-primary); color: #fff; }

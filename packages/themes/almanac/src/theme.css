@@ -1,0 +1,21 @@
+/* Almanac personality: farmer's almanacs: moon phases, woodcut suns, tables. */
+
+[data-ds-theme="almanac"] { background: radial-gradient(ellipse at 50% 30%, transparent 55%, rgba(120, 100, 50, 0.12)), var(--ds-color-bg); }
+
+[data-ds-theme="almanac"] .ds-heading[data-size="4"] { font-style: italic; }
+
+[data-ds-theme="almanac"] .ds-avatar { background: radial-gradient(circle, #f2c14e 0 46%, #1f2416 47% 49%, transparent 50%), repeating-conic-gradient(#b5651d 0 8deg, transparent 8deg 22.5deg); color: #1f2416; font-family: var(--ds-font-display); font-weight: 700; }
+[data-ds-theme="almanac"] .ds-avatar > span { font-size: calc(var(--_s) * 0.28); }
+
+[data-ds-theme="almanac"] .ds-card[data-variant="elevated"] { border: 3px double var(--ds-color-text); box-shadow: inset 0 0 0 3px var(--ds-color-surface), inset 0 0 0 4px var(--ds-color-border), var(--ds-shadow-sm); }
+[data-ds-theme="almanac"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, rgba(47, 58, 31, 0.08) 0 1px, transparent 1px) 0 0 / 24px 24px, linear-gradient(rgba(47, 58, 31, 0.08) 0 1px, transparent 1px) 0 0 / 24px 24px, var(--ds-color-surface-alt); }
+
+[data-ds-theme="almanac"] .ds-divider { border: 0; height: 14px; background: radial-gradient(circle 6px, transparent 4.8px, #1f2416 5px 6px, transparent 6.5px) 0 50% / 30px 14px repeat-x, radial-gradient(circle 5px at 40% 50%, #1f2416 90%, transparent) 30px 50% / 60px 14px repeat-x, radial-gradient(circle 5px, #1f2416 90%, transparent) 15px 50% / 120px 14px repeat-x; }
+[data-ds-theme="almanac"] .ds-progress { height: 12px; border-radius: 0; background: linear-gradient(90deg, var(--ds-color-border) 0 1px, transparent 1px) 0 0 / calc(100% / 7) 100%, var(--ds-color-surface); box-shadow: inset 0 0 0 1px var(--ds-color-border); }
+[data-ds-theme="almanac"] .ds-progress__bar { border-radius: 0; opacity: 0.85; }
+[data-ds-theme="almanac"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); font-style: italic; text-transform: none; letter-spacing: 0; }
+[data-ds-theme="almanac"] .ds-button { letter-spacing: 0.14em; border-radius: 2px; }
+[data-ds-theme="almanac"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; border-top: 1px solid var(--ds-color-text); border-bottom: 1px solid var(--ds-color-text); background: transparent; }
+[data-ds-theme="almanac"] .ds-input,
+[data-ds-theme="almanac"] .ds-select__control,
+[data-ds-theme="almanac"] .ds-textarea { border-radius: 2px; }

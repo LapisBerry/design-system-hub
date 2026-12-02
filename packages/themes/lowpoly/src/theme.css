@@ -1,0 +1,23 @@
+/* Lowpoly personality: low-poly 3D: flat-shaded facets, chamfers, gems. */
+
+[data-ds-theme="lowpoly"] { background: linear-gradient(30deg, rgba(57, 73, 171, 0.06) 25%, transparent 25% 50%, rgba(0, 172, 193, 0.05) 50% 75%, transparent 75%) 0 0 / 120px 70px, linear-gradient(-30deg, rgba(57, 73, 171, 0.04) 25%, transparent 25% 50%, rgba(57, 73, 171, 0.03) 50% 75%, transparent 75%) 0 0 / 120px 70px, var(--ds-color-bg); }
+
+[data-ds-theme="lowpoly"] .ds-heading[data-size="6"],
+[data-ds-theme="lowpoly"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="lowpoly"] .ds-card[data-variant="elevated"] { border: 0; clip-path: polygon(14px 0, calc(100% - 14px) 0, 100% 14px, 100% calc(100% - 14px), calc(100% - 14px) 100%, 14px 100%, 0 calc(100% - 14px), 0 14px); background: linear-gradient(160deg, rgba(255, 255, 255, 0.9) 0 18%, transparent 18%), linear-gradient(200deg, rgba(57, 73, 171, 0.06) 0 30%, transparent 30%), var(--ds-color-surface); }
+[data-ds-theme="lowpoly"] .ds-card[data-variant="filled"] { background: linear-gradient(60deg, rgba(57, 73, 171, 0.08) 25%, transparent 25% 50%, rgba(0, 172, 193, 0.08) 50% 75%, transparent 75%) 0 0 / 60px 36px, var(--ds-color-surface-alt); }
+
+[data-ds-theme="lowpoly"] .ds-avatar { border-radius: 0; clip-path: polygon(50% 0, 100% 28%, 100% 72%, 50% 100%, 0 72%, 0 28%); background: conic-gradient(from 0deg at 50% 50%, #5c6bc0 0 60deg, #3949ab 60deg 120deg, #283593 120deg 180deg, #1a237e 180deg 240deg, #3f51b5 240deg 300deg, #7986cb 300deg 360deg); color: #ffffff; font-family: var(--ds-font-display); font-weight: 700; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5); }
+[data-ds-theme="lowpoly"] .ds-avatar:nth-child(2n) { background: conic-gradient(from 0deg at 50% 50%, #4dd0e1 0 60deg, #00acc1 60deg 120deg, #00838f 120deg 180deg, #006064 180deg 240deg, #0097a7 240deg 300deg, #80deea 300deg 360deg); }
+
+[data-ds-theme="lowpoly"] .ds-divider { border: 0; height: 12px; background: linear-gradient(to top right, #3949ab 50%, #7986cb 50%) 0 0 / 24px 12px repeat-x; }
+[data-ds-theme="lowpoly"] .ds-button { clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 8px 100%, 0 50%); border-radius: 0; padding-inline: calc(var(--_px) + 4px); font-family: var(--ds-font-display); font-weight: 700; }
+[data-ds-theme="lowpoly"] .ds-button[data-variant="solid"] { background-image: linear-gradient(rgba(255, 255, 255, 0.18) 50%, transparent 50%); }
+[data-ds-theme="lowpoly"] .ds-badge { border-radius: 0; clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 50%, calc(100% - 5px) 100%, 5px 100%, 0 50%); padding-inline: 10px; }
+[data-ds-theme="lowpoly"] .ds-progress { height: 12px; border-radius: 0; clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); background: var(--ds-color-surface-alt); }
+[data-ds-theme="lowpoly"] .ds-progress__bar { border-radius: 0; background: linear-gradient(rgba(255, 255, 255, 0.25) 50%, transparent 50%), var(--_tone); }
+[data-ds-theme="lowpoly"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; }
+[data-ds-theme="lowpoly"] .ds-input,
+[data-ds-theme="lowpoly"] .ds-select__control,
+[data-ds-theme="lowpoly"] .ds-textarea { border-radius: 2px; }

@@ -1,0 +1,47 @@
+/* Hi-Fi personality: stereo components: brushed aluminium, walnut, VU meters. */
+
+[data-ds-theme="hifi"] {
+  --hf-brush: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.18) 0 1px, rgba(0, 0, 0, 0.03) 1px 2px, transparent 2px 3px);
+  --hf-walnut: repeating-linear-gradient(92deg, #4a2814 0 3px, #5d3219 3px 5px, #3f2210 5px 9px, #66391d 9px 11px);
+  background: var(--hf-brush), var(--ds-color-bg);
+}
+[data-ds-theme="hifi"][data-ds-mode="dark"] { --hf-brush: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px); }
+
+[data-ds-theme="hifi"] .ds-card { background: var(--hf-brush), var(--ds-color-surface); border: 1px solid var(--ds-color-border); }
+[data-ds-theme="hifi"] .ds-card[data-variant="elevated"] { border-left: 16px solid transparent; border-right: 16px solid transparent; border-top: 1px solid var(--ds-color-border); border-bottom: 1px solid var(--ds-color-border); background: var(--hf-brush) padding-box, linear-gradient(var(--ds-color-surface) 0 0) padding-box, var(--hf-walnut) border-box; }
+
+/* Knurled knob avatars with a pointer. */
+[data-ds-theme="hifi"] .ds-avatar { position: relative; background: radial-gradient(circle, #f4f4f2 0 52%, transparent 53%), repeating-conic-gradient(#8f8f8a 0 6deg, #d9d9d6 6deg 12deg); color: #1c1c1c; font-family: var(--ds-font-display); font-weight: 700; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.35); }
+[data-ds-theme="hifi"] .ds-avatar::after { content: ""; position: absolute; left: 50%; top: 9%; width: 2px; height: 20%; margin-left: -1px; background: #b02a1f; border-radius: 1px; }
+[data-ds-theme="hifi"][data-ds-mode="dark"] .ds-avatar { background: radial-gradient(circle, #2b2d30 0 52%, transparent 53%), repeating-conic-gradient(#121314 0 6deg, #3a3c40 6deg 12deg); color: #f2b54a; }
+
+/* Machined buttons. */
+[data-ds-theme="hifi"] .ds-button[data-variant="solid"] { background-image: linear-gradient(rgba(255, 255, 255, 0.16), rgba(0, 0, 0, 0.12)); border: 1px solid color-mix(in srgb, var(--_tone) 60%, black); }
+[data-ds-theme="hifi"] .ds-button[data-variant="outline"],
+[data-ds-theme="hifi"] .ds-button[data-variant="soft"] { background-image: linear-gradient(#f7f7f5, #d4d4d0); border: 1px solid #9a9a95; color: #1c1c1c; box-shadow: var(--ds-shadow-sm); }
+[data-ds-theme="hifi"][data-ds-mode="dark"] .ds-button[data-variant="outline"],
+[data-ds-theme="hifi"][data-ds-mode="dark"] .ds-button[data-variant="soft"] { background-image: linear-gradient(#2c2e31, #1d1e20); border-color: #45474b; color: var(--ds-color-text); }
+
+/* VU meter. */
+[data-ds-theme="hifi"] .ds-progress { height: 14px; border-radius: 2px; background: linear-gradient(90deg, transparent 75%, rgba(176, 42, 31, 0.25) 75%), repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.45) 0 1px, transparent 1px 10%), linear-gradient(#f6e7b8, #eedb9c); box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.35); }
+[data-ds-theme="hifi"] .ds-progress__bar { border-radius: 0; background: linear-gradient(transparent 40%, var(--_tone) 40% 60%, transparent 60%); position: relative; }
+[data-ds-theme="hifi"] .ds-progress__bar::after { content: ""; position: absolute; right: -1px; top: -2px; bottom: -2px; width: 2px; background: #1c1c1c; }
+[data-ds-theme="hifi"] .ds-progress[data-indeterminate] .ds-progress__bar::after { display: none; }
+
+/* Push-button tabs with an amber pilot lamp. */
+[data-ds-theme="hifi"] .ds-tabs[data-variant="line"] .ds-tabs__list { border: 0; gap: 6px; }
+[data-ds-theme="hifi"] .ds-tabs[data-variant="line"] .ds-tabs__tab { padding: var(--ds-space-2) var(--ds-space-3) var(--ds-space-2) var(--ds-space-6); background: linear-gradient(#f4f4f2, #d0d0cc); border: 1px solid #9a9a95; border-radius: 3px; box-shadow: 0 2px 0 #8a8a85; color: #3a3a38; }
+[data-ds-theme="hifi"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { left: 10px; right: auto; top: 50%; bottom: auto; width: 7px; height: 7px; border-radius: 50%; transform: translateY(-50%) scale(1); background: #6b5a3a; }
+[data-ds-theme="hifi"] .ds-tabs[data-variant="line"] .ds-tabs__tab[data-state="active"] { transform: translateY(2px); box-shadow: 0 0 0 #8a8a85, inset 0 1px 3px rgba(0, 0, 0, 0.25); color: #1c1c1c; }
+[data-ds-theme="hifi"] .ds-tabs[data-variant="line"] .ds-tabs__tab[data-state="active"]::after { background: #ffb22e; box-shadow: 0 0 6px #ffb22e; }
+[data-ds-theme="hifi"][data-ds-mode="dark"] .ds-tabs[data-variant="line"] .ds-tabs__tab { background: linear-gradient(#2c2e31, #1d1e20); border-color: #45474b; box-shadow: 0 2px 0 #000; color: var(--ds-color-text-muted); }
+[data-ds-theme="hifi"][data-ds-mode="dark"] .ds-tabs[data-variant="line"] .ds-tabs__tab[data-state="active"] { color: var(--ds-color-text); }
+
+[data-ds-theme="hifi"] .ds-slider__control::-webkit-slider-thumb { width: 14px; height: 24px; margin-top: -9px; border-radius: 2px; border: 1px solid #555; background: linear-gradient(90deg, #ddd, #fff 40%, #bbb), linear-gradient(#000 0 0) 50% 50% / 100% 2px no-repeat; }
+[data-ds-theme="hifi"] .ds-divider { border: 0; height: 2px; background: linear-gradient(rgba(0, 0, 0, 0.25), rgba(255, 255, 255, 0.6)); }
+[data-ds-theme="hifi"] .ds-input,
+[data-ds-theme="hifi"] .ds-select__control,
+[data-ds-theme="hifi"] .ds-textarea { box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.2); font-family: var(--ds-font-mono); font-size: var(--ds-text-n1); }
+[data-ds-theme="hifi"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-mono); }
+[data-ds-theme="hifi"] .ds-switch__track { border-radius: 3px; }
+[data-ds-theme="hifi"] .ds-switch__thumb { border-radius: 2px; background: linear-gradient(90deg, #ddd, #fff 40%, #bbb) !important; }

@@ -1,0 +1,35 @@
+/* Gambit personality: chess: checkered boards, notation, turned pieces. */
+
+[data-ds-theme="gambit"] {
+  --gb-light: #f0d9b5;
+  --gb-dark: #b58863;
+  --gb-board: conic-gradient(var(--gb-light) 0 25%, var(--gb-dark) 0 50%, var(--gb-light) 0 75%, var(--gb-dark) 0);
+  background: var(--ds-color-bg);
+}
+
+[data-ds-theme="gambit"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 80%, transparent) 0 0), var(--gb-board) 0 0 / 40px 40px; }
+[data-ds-theme="gambit"] .ds-card[data-variant="elevated"] { border: 1px solid var(--ds-color-border); background:
+  repeating-linear-gradient(90deg, transparent 0 calc(12.5% - 1px), color-mix(in srgb, var(--ds-color-text) 25%, transparent) calc(12.5% - 1px) 12.5%) 0 100% / 100% 4px no-repeat,
+  repeating-linear-gradient(180deg, transparent 0 calc(12.5% - 1px), color-mix(in srgb, var(--ds-color-text) 25%, transparent) calc(12.5% - 1px) 12.5%) 0 0 / 4px 100% no-repeat,
+  var(--ds-color-surface); }
+
+/* Turned wooden pieces. */
+[data-ds-theme="gambit"] .ds-avatar { background: radial-gradient(circle, transparent 0 58%, rgba(0, 0, 0, 0.25) 59% 62%, transparent 63%), radial-gradient(circle at 38% 30%, rgba(255, 255, 255, 0.45), transparent 45%), #3b2a1e; color: var(--gb-light); font-family: var(--ds-font-display); box-shadow: 0 2px 0 #1a1714, 0 3px 6px rgba(0, 0, 0, 0.3); }
+[data-ds-theme="gambit"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, transparent 0 58%, rgba(0, 0, 0, 0.18) 59% 62%, transparent 63%), radial-gradient(circle at 38% 30%, rgba(255, 255, 255, 0.6), transparent 45%), var(--gb-light); color: #3b2a1e; box-shadow: 0 2px 0 #b58863, 0 3px 6px rgba(0, 0, 0, 0.2); }
+
+[data-ds-theme="gambit"] .ds-badge { font-family: var(--ds-font-mono); text-transform: none; letter-spacing: 0; border-radius: 2px; }
+[data-ds-theme="gambit"] .ds-divider { border: 0; height: 10px; background: linear-gradient(90deg, var(--gb-dark) 50%, var(--gb-light) 50%) 0 0 / 20px 10px repeat-x; box-shadow: 0 0 0 1px color-mix(in srgb, var(--ds-color-text) 30%, transparent); }
+[data-ds-theme="gambit"] .ds-progress { height: 12px; border-radius: 0; background: linear-gradient(90deg, var(--ds-color-surface-alt) 50%, color-mix(in srgb, var(--ds-color-text) 8%, var(--ds-color-surface-alt)) 50%) 0 0 / 24px 12px; }
+[data-ds-theme="gambit"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, var(--_tone) 50%, color-mix(in srgb, var(--_tone) 75%, black) 50%) 0 0 / 24px 12px; }
+
+/* Chess-clock flag spinner. */
+[data-ds-theme="gambit"] .ds-spinner { border: 2px solid currentColor; background: conic-gradient(currentColor 0 25%, transparent 0); animation-duration: 2s; animation-timing-function: steps(60); }
+
+[data-ds-theme="gambit"] .ds-button[data-variant="solid"] { box-shadow: var(--ds-shadow-control), inset 0 1px 0 rgba(255, 255, 255, 0.15); }
+[data-ds-theme="gambit"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-mono); text-transform: lowercase; }
+[data-ds-theme="gambit"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: linear-gradient(90deg, var(--gb-dark) 50%, var(--gb-light) 50%) 0 0 / 8px 3px; }
+[data-ds-theme="gambit"] .ds-choice__box { border-radius: 0; }
+[data-ds-theme="gambit"] .ds-choice__input:checked + .ds-choice__box { background: linear-gradient(90deg, var(--ds-color-primary) 50%, color-mix(in srgb, var(--ds-color-primary) 75%, white) 50%) 0 0 / 10px 10px; }
+[data-ds-theme="gambit"] .ds-switch__thumb { box-shadow: 0 1px 0 rgba(0, 0, 0, 0.4); }
+[data-ds-theme="gambit"] .ds-kbd { font-family: var(--ds-font-mono); }
+[data-ds-theme="gambit"] .ds-tooltip__content { font-family: var(--ds-font-mono); border-radius: 2px; }

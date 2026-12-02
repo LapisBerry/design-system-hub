@@ -1,0 +1,30 @@
+/* Fuse personality: electrical panels: screws, hazard stripes, fuses. */
+
+[data-ds-theme="fuse"] {
+  --fs-haz: repeating-linear-gradient(-45deg, #1a1f24 0 10px, #f9a825 10px 20px);
+  background: repeating-linear-gradient(0deg, rgba(26, 31, 36, 0.02) 0 1px, transparent 1px 3px), var(--ds-color-bg);
+}
+
+[data-ds-theme="fuse"] .ds-heading { text-transform: uppercase; }
+
+[data-ds-theme="fuse"] .ds-card[data-variant="elevated"] { border: 1px solid #b6bbb2; background: radial-gradient(circle 5px at 12px 12px, #6b7177 0 1px, #c7ccd2 1.5px 4px, #8a9096 4.5px 5px, transparent 5.5px), radial-gradient(circle 5px at calc(100% - 12px) 12px, #6b7177 0 1px, #c7ccd2 1.5px 4px, #8a9096 4.5px 5px, transparent 5.5px), radial-gradient(circle 5px at 12px calc(100% - 12px), #6b7177 0 1px, #c7ccd2 1.5px 4px, #8a9096 4.5px 5px, transparent 5.5px), radial-gradient(circle 5px at calc(100% - 12px) calc(100% - 12px), #6b7177 0 1px, #c7ccd2 1.5px 4px, #8a9096 4.5px 5px, transparent 5.5px), linear-gradient(160deg, #fbfbf9, #e6e8e3); }
+[data-ds-theme="fuse"] .ds-card[data-variant="filled"] { background: linear-gradient(var(--ds-color-accent) 0 0) 0 0 / 6px 100% no-repeat, var(--ds-color-surface-alt); }
+
+[data-ds-theme="fuse"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); font-weight: 400; letter-spacing: 0.06em; }
+[data-ds-theme="fuse"] .ds-badge[data-tone="warning"],
+[data-ds-theme="fuse"] .ds-badge[data-tone="accent"] { background: #f9a825 !important; color: #1a1f24 !important; border: 2px solid #1a1f24 !important; }
+
+[data-ds-theme="fuse"] .ds-avatar { border-radius: 999px; background: linear-gradient(90deg, #c7ccd2 0 18%, #8a9096 18% 20%, transparent 20% 80%, #8a9096 80% 82%, #c7ccd2 82%), linear-gradient(rgba(255, 255, 255, 0.5) 0 20%, transparent 40%), #dfe6ea; color: #1a1f24; font-family: var(--ds-font-display); box-shadow: inset 0 0 0 1px #6b7177; }
+
+[data-ds-theme="fuse"] .ds-divider { border: 0; height: 10px; background: var(--fs-haz); }
+[data-ds-theme="fuse"] .ds-switch__track { border-radius: 3px; background: #2a3138 !important; }
+[data-ds-theme="fuse"] .ds-switch__thumb { border-radius: 2px; background: linear-gradient(#f2f3f0, #b6bbb2) !important; }
+[data-ds-theme="fuse"] .ds-switch__track[data-state="on"] { background: #2e7d32 !important; }
+[data-ds-theme="fuse"] .ds-progress { height: 12px; border-radius: 0; background: linear-gradient(90deg, #474e55 0 1px, transparent 1px) 0 0 / 10% 4px repeat-x, #1a1f24; }
+[data-ds-theme="fuse"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, #2e7d32, #f9a825 70%, #c62828); }
+[data-ds-theme="fuse"] .ds-button { border-radius: 2px; text-transform: uppercase; letter-spacing: 0.08em; }
+[data-ds-theme="fuse"] .ds-button[data-variant="solid"] { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.15), 0 2px 0 #0b0f13; }
+[data-ds-theme="fuse"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--fs-haz); }
+[data-ds-theme="fuse"] .ds-input,
+[data-ds-theme="fuse"] .ds-select__control,
+[data-ds-theme="fuse"] .ds-textarea { border-radius: 2px; box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.12); }

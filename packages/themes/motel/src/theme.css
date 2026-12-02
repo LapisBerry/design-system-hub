@@ -1,0 +1,25 @@
+/* Motel personality: roadside motels: arrow signs, key fobs, starbursts. */
+
+[data-ds-theme="motel"] { background: radial-gradient(ellipse 80% 40% at 50% 0, rgba(224, 90, 43, 0.1), transparent), var(--ds-color-bg); }
+
+[data-ds-theme="motel"] .ds-heading[data-size="6"],
+[data-ds-theme="motel"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); font-weight: 400; text-shadow: 0 0 8px rgba(224, 90, 43, 0.35); }
+
+[data-ds-theme="motel"] .ds-button[data-variant="solid"] { clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 50%, calc(100% - 14px) 100%, 0 100%); padding-right: calc(var(--_px) + 12px); border-radius: 4px; background-image: radial-gradient(circle 1.6px at 50% 4px, #fff6c8 80%, transparent), radial-gradient(circle 1.6px at 50% calc(100% - 4px), #fff6c8 80%, transparent); background-size: 12px 100%; background-repeat: repeat-x; box-shadow: none; }
+[data-ds-theme="motel"] .ds-button[data-variant="outline"] { border-width: 2px; }
+
+[data-ds-theme="motel"] .ds-avatar { border-radius: 10%; transform: rotate(45deg) scale(0.82); background: linear-gradient(135deg, rgba(255, 255, 255, 0.35), transparent 50%), var(--ds-color-accent); color: #ffffff; font-weight: 700; box-shadow: inset 0 0 0 3px rgba(255, 255, 255, 0.35), 0 2px 3px rgba(0, 0, 0, 0.2); }
+[data-ds-theme="motel"] .ds-avatar > span { transform: rotate(-45deg); }
+[data-ds-theme="motel"] .ds-avatar:nth-child(2n) { background: linear-gradient(135deg, rgba(255, 255, 255, 0.35), transparent 50%), var(--ds-color-primary); color: #1f1410; }
+
+[data-ds-theme="motel"] .ds-card[data-variant="elevated"] { position: relative; }
+[data-ds-theme="motel"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; top: -10px; right: -10px; width: 34px; height: 34px; background: repeating-conic-gradient(var(--ds-color-primary) 0 6deg, transparent 6deg 30deg); -webkit-mask: radial-gradient(circle, #000 0 4px, transparent 4px 6px, #000 6px 64%, transparent 66%); mask: radial-gradient(circle, #000 0 4px, transparent 4px 6px, #000 6px 64%, transparent 66%); }
+[data-ds-theme="motel"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, rgba(255, 255, 255, 0.6) 0 1px, transparent 1px) 0 0 / 14px 14px, linear-gradient(rgba(255, 255, 255, 0.6) 0 1px, transparent 1px) 0 0 / 14px 14px, color-mix(in srgb, var(--ds-color-accent) 16%, var(--ds-color-surface-alt)); }
+
+[data-ds-theme="motel"] .ds-badge[data-variant="solid"] { box-shadow: 0 0 10px -1px var(--_tone); }
+[data-ds-theme="motel"] .ds-badge { border-radius: 4px; letter-spacing: 0.12em; }
+[data-ds-theme="motel"] .ds-divider { border: 0; height: 12px; background: conic-gradient(from 225deg at 50% 100%, var(--ds-color-accent) 0 90deg, transparent 0) 0 0 / 28px 12px repeat-x; -webkit-mask: radial-gradient(ellipse 50% 60% at 50% 100%, transparent 96%, #000) 0 0 / 28px 12px repeat-x; mask: radial-gradient(ellipse 50% 60% at 50% 100%, transparent 96%, #000) 0 0 / 28px 12px repeat-x; }
+[data-ds-theme="motel"] .ds-progress { height: 10px; background: linear-gradient(90deg, rgba(255, 255, 255, 0.7) 0 1px, transparent 1px) 0 0 / 10px 100%, color-mix(in srgb, var(--ds-color-accent) 18%, var(--ds-color-surface-alt)); }
+[data-ds-theme="motel"] .ds-progress__bar { background: radial-gradient(circle 2px, rgba(255, 255, 255, 0.85) 80%, transparent) 0 0 / 10px 100%, var(--_tone); }
+[data-ds-theme="motel"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; box-shadow: 0 0 8px var(--ds-color-primary); }
+[data-ds-theme="motel"] .ds-switch__track[data-state="on"] { box-shadow: 0 0 10px -2px var(--ds-color-primary); }

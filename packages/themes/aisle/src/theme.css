@@ -1,0 +1,23 @@
+/* Aisle personality: supermarkets: price tags, shelf strips, barcodes. */
+
+[data-ds-theme="aisle"] { background: linear-gradient(rgba(11, 110, 79, 0.04) 0 0) 0 0 / 100% 64px no-repeat, var(--ds-color-bg); }
+
+[data-ds-theme="aisle"] .ds-heading[data-size="6"],
+[data-ds-theme="aisle"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="aisle"] .ds-badge { border-radius: 2px 6px 6px 2px; clip-path: polygon(8px 0, 100% 0, 100% 100%, 8px 100%, 0 50%); padding-left: 14px; position: relative; font-weight: 700; }
+[data-ds-theme="aisle"] .ds-badge::before { content: ""; position: absolute; left: 6px; top: 50%; width: 4px; height: 4px; margin-top: -2px; border-radius: 50%; background: var(--ds-color-bg); }
+
+[data-ds-theme="aisle"] .ds-card[data-variant="elevated"] { border-bottom: 10px solid var(--ds-color-primary); border-radius: 6px 6px 2px 2px; }
+[data-ds-theme="aisle"] .ds-card[data-variant="filled"] { background: var(--ds-color-surface); outline: 2px dashed var(--ds-color-text-muted); outline-offset: -2px; }
+
+[data-ds-theme="aisle"] .ds-avatar { background: repeating-conic-gradient(var(--ds-color-accent) 0 10deg, #ff9a3c 10deg 20deg); color: #162019; font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.42); -webkit-mask: radial-gradient(circle, #000 0 64%, transparent 65%), repeating-conic-gradient(#000 0 10deg, transparent 10deg 20deg); mask: radial-gradient(circle, #000 0 64%, transparent 65%), repeating-conic-gradient(#000 0 10deg, transparent 10deg 20deg); }
+[data-ds-theme="aisle"] .ds-avatar:nth-child(2n) { background: repeating-conic-gradient(#f2d024 0 10deg, #ffe066 10deg 20deg); }
+
+[data-ds-theme="aisle"] .ds-divider { border: 0; height: 18px; background: linear-gradient(90deg, #162019 0 2px, transparent 2px 3px, #162019 3px 4px, transparent 4px 7px, #162019 7px 10px, transparent 10px 11px, #162019 11px 12px, transparent 12px 14px, #162019 14px 17px, transparent 17px 18px, #162019 18px 19px, transparent 19px 22px) 0 0 / 22px 100%; max-width: 220px; }
+[data-ds-theme="aisle"] .ds-progress { height: 12px; border-radius: 2px; background: repeating-linear-gradient(90deg, #2c332e 0 10px, #3a423c 10px 12px); }
+[data-ds-theme="aisle"] .ds-progress__bar { border-radius: 2px; background: repeating-linear-gradient(90deg, transparent 0 10px, rgba(0, 0, 0, 0.15) 10px 12px), var(--_tone); }
+[data-ds-theme="aisle"] .ds-button { font-weight: 700; }
+[data-ds-theme="aisle"] .ds-button[data-variant="solid"][data-tone="accent"] { box-shadow: 0 3px 0 #b85500; }
+[data-ds-theme="aisle"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; }
+[data-ds-theme="aisle"] .ds-tabs[data-variant="line"] .ds-tabs__tab[data-state="active"] { background: color-mix(in srgb, var(--ds-color-primary) 8%, transparent); }

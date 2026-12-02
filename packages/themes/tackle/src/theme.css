@@ -1,0 +1,23 @@
+/* Tackle personality: tackle boxes: compartments, bobbers, lures, reels. */
+
+[data-ds-theme="tackle"] { background: radial-gradient(ellipse 30% 10% at 20% 30%, rgba(255, 255, 255, 0.35), transparent), radial-gradient(ellipse 24% 8% at 70% 70%, rgba(255, 255, 255, 0.3), transparent), var(--ds-color-bg); }
+
+[data-ds-theme="tackle"] .ds-heading[data-size="6"],
+[data-ds-theme="tackle"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); text-shadow: 2px 2px 0 var(--ds-color-accent); }
+
+[data-ds-theme="tackle"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, transparent calc(33.33% - 3px), #9fb3a7 calc(33.33% - 3px) 33.33%, transparent 33.33% calc(66.66% - 3px), #9fb3a7 calc(66.66% - 3px) 66.66%, transparent 66.66%), linear-gradient(transparent calc(50% - 2px), #9fb3a7 calc(50% - 2px) 50%, transparent 50%), var(--ds-color-surface-alt); border: 3px solid #9fb3a7; }
+[data-ds-theme="tackle"] .ds-card[data-variant="elevated"] { border: 1px solid var(--ds-color-border); border-bottom: 6px solid #3a5a48; }
+
+[data-ds-theme="tackle"] .ds-avatar { background: linear-gradient(transparent 0 46%, #14211b 46% 54%, transparent 54%), linear-gradient(var(--ds-color-primary) 0 50%, #ffffff 50%); color: #ffffff; font-family: var(--ds-font-display); text-shadow: 0 0 3px #14211b, 0 0 3px #14211b; box-shadow: inset -4px -4px 6px rgba(0, 0, 0, 0.15), 0 2px 3px rgba(0, 0, 0, 0.2); }
+
+[data-ds-theme="tackle"] .ds-button[data-variant="solid"] { border-radius: 999px 40% 40% 999px / 999px 50% 50% 999px; background-image: radial-gradient(circle at 50% 0, transparent 0 40%, rgba(255, 255, 255, 0.12) 42% 50%, transparent 52%), linear-gradient(rgba(255, 255, 255, 0.25), transparent 50%); background-size: 10px 8px, 100% 100%; }
+
+[data-ds-theme="tackle"] .ds-divider { border: 0; height: 14px; background: linear-gradient(#43544b 0 0) 0 2px / calc(100% - 9px) 1px no-repeat; position: relative; }
+[data-ds-theme="tackle"] .ds-divider::after { content: ""; position: absolute; right: 0; top: 0; width: 8px; height: 12px; border: 2px solid #43544b; border-top: 0; border-left-color: transparent; border-radius: 0 0 8px 8px; }
+
+[data-ds-theme="tackle"] .ds-spinner { border-style: double; border-width: 6px; animation-duration: 0.7s; }
+[data-ds-theme="tackle"] .ds-progress { height: 10px; background: repeating-linear-gradient(90deg, var(--ds-color-border) 0 1px, transparent 1px 4px), var(--ds-color-surface-alt); }
+[data-ds-theme="tackle"] .ds-progress__bar { background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--_tone) 75%, black) 0 1px, var(--_tone) 1px 3px); }
+[data-ds-theme="tackle"] .ds-badge { border-radius: 999px; font-family: var(--ds-font-display); font-weight: 400; }
+[data-ds-theme="tackle"] .ds-switch__thumb { background: linear-gradient(var(--ds-color-primary) 0 50%, #ffffff 50%) !important; }
+[data-ds-theme="tackle"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--ds-color-accent); }

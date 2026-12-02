@@ -1,0 +1,58 @@
+/* Quilt personality: patchwork: pieced triangles, running stitches, hexies. */
+
+[data-ds-theme="quilt"] {
+  --qu-stitch: color-mix(in srgb, var(--ds-color-text) 40%, transparent);
+  --qu-muslin: color-mix(in srgb, var(--ds-color-surface) 70%, var(--ds-color-bg));
+  background: radial-gradient(circle at 1px 1px, color-mix(in srgb, var(--ds-color-text) 6%, transparent) 1px, transparent 1.5px) 0 0 / 6px 6px, var(--ds-color-bg);
+}
+
+/* Running stitch inside every card and solid button. */
+[data-ds-theme="quilt"] .ds-card,
+[data-ds-theme="quilt"] .ds-button[data-variant="solid"] { position: relative; }
+[data-ds-theme="quilt"] .ds-card::after,
+[data-ds-theme="quilt"] .ds-button[data-variant="solid"]::after { content: ""; position: absolute; inset: 5px; border: 1.5px dashed var(--qu-stitch); border-radius: calc(var(--ds-radius-lg) - 4px); pointer-events: none; }
+[data-ds-theme="quilt"] .ds-button[data-variant="solid"]::after { inset: 3px; border-color: color-mix(in srgb, var(--_on) 60%, transparent); border-radius: calc(var(--ds-radius-control) - 2px); }
+
+/* Raised cards: a pieced band of hourglass triangles. */
+[data-ds-theme="quilt"] .ds-card[data-variant="elevated"] {
+  border: 10px solid transparent;
+  background:
+    linear-gradient(var(--ds-color-surface) 0 0) padding-box,
+    conic-gradient(from 45deg, var(--ds-color-primary) 0 25%, var(--qu-muslin) 0 50%, var(--ds-color-accent) 0 75%, var(--qu-muslin) 0) 0 0 / 20px 20px border-box;
+}
+[data-ds-theme="quilt"] .ds-card[data-variant="elevated"]::after { inset: 4px; }
+[data-ds-theme="quilt"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 3px 3px, color-mix(in srgb, var(--ds-color-accent) 22%, transparent) 1.2px, transparent 1.6px) 0 0 / 9px 9px, var(--ds-color-surface-alt); }
+
+/* Flying geese divider. */
+[data-ds-theme="quilt"] .ds-divider { border: 0; height: 12px; background: conic-gradient(from 225deg at 100% 50%, var(--ds-color-primary) 0 90deg, transparent 0) 0 0 / 18px 12px repeat-x; opacity: 0.85; }
+
+/* Hexie avatars in calico. */
+[data-ds-theme="quilt"] .ds-avatar { border-radius: 0; clip-path: polygon(25% 4%, 75% 4%, 100% 50%, 75% 96%, 25% 96%, 0 50%); background: radial-gradient(circle at 2px 2px, color-mix(in srgb, var(--ds-color-on-accent) 35%, transparent) 1px, transparent 1.4px) 0 0 / 6px 6px, var(--ds-color-accent); color: var(--ds-color-on-accent); font-family: var(--ds-font-display); }
+[data-ds-theme="quilt"] .ds-avatar:nth-child(2n) { background-color: var(--ds-color-primary); color: var(--ds-color-on-primary); }
+
+/* Sewing-button switch thumb. */
+[data-ds-theme="quilt"] .ds-switch__thumb { width: 18px; height: 18px; left: 2px; background:
+  radial-gradient(circle at 36% 36%, var(--ds-color-surface-alt) 0 1.3px, transparent 1.8px),
+  radial-gradient(circle at 64% 36%, var(--ds-color-surface-alt) 0 1.3px, transparent 1.8px),
+  radial-gradient(circle at 36% 64%, var(--ds-color-surface-alt) 0 1.3px, transparent 1.8px),
+  radial-gradient(circle at 64% 64%, var(--ds-color-surface-alt) 0 1.3px, transparent 1.8px),
+  var(--ds-color-text-muted); box-shadow: inset 0 0 0 2px color-mix(in srgb, black 15%, transparent); }
+[data-ds-theme="quilt"] .ds-switch__track[data-state="on"] .ds-switch__thumb { background:
+  radial-gradient(circle at 36% 36%, var(--ds-color-primary) 0 1.3px, transparent 1.8px),
+  radial-gradient(circle at 64% 36%, var(--ds-color-primary) 0 1.3px, transparent 1.8px),
+  radial-gradient(circle at 36% 64%, var(--ds-color-primary) 0 1.3px, transparent 1.8px),
+  radial-gradient(circle at 64% 64%, var(--ds-color-primary) 0 1.3px, transparent 1.8px),
+  var(--ds-color-on-primary); }
+
+/* Pieced progress and patch badges. */
+[data-ds-theme="quilt"] .ds-progress { height: 12px; border-radius: 3px; outline: 1.5px dashed var(--qu-stitch); outline-offset: 2px; }
+[data-ds-theme="quilt"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(90deg, var(--_tone) 0 12px, color-mix(in srgb, var(--_tone) 65%, var(--ds-color-surface)) 12px 24px); }
+[data-ds-theme="quilt"] .ds-badge { border-radius: 2px; border-style: dashed; }
+[data-ds-theme="quilt"] .ds-badge[data-variant="solid"] { border-color: color-mix(in srgb, var(--_on) 55%, transparent); }
+[data-ds-theme="quilt"] .ds-heading[data-size="6"],
+[data-ds-theme="quilt"] .ds-heading[data-size="5"] { text-decoration: underline dashed var(--qu-stitch) 2px; text-underline-offset: 0.18em; }
+[data-ds-theme="quilt"] .ds-input,
+[data-ds-theme="quilt"] .ds-select__control,
+[data-ds-theme="quilt"] .ds-textarea { border-style: dashed; border-width: 1.5px; }
+[data-ds-theme="quilt"] .ds-tabs[data-variant="pill"] .ds-tabs__tab[data-state="active"] { background: conic-gradient(from 45deg, color-mix(in srgb, var(--ds-color-primary) 18%, var(--ds-color-surface)) 0 25%, var(--ds-color-surface) 0 50%, color-mix(in srgb, var(--ds-color-accent) 18%, var(--ds-color-surface)) 0 75%, var(--ds-color-surface) 0) 0 0 / 12px 12px; }
+[data-ds-theme="quilt"] .ds-tooltip__content { border: 1.5px dashed color-mix(in srgb, var(--ds-color-bg) 60%, transparent); }

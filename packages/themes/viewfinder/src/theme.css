@@ -1,0 +1,26 @@
+/* Viewfinder personality: camera viewfinders: focus brackets, REC dot, thirds grid. */
+
+[data-ds-theme="viewfinder"] { --vf-br: #f2f2f0; background: radial-gradient(ellipse at 50% 50%, transparent 60%, rgba(0, 0, 0, 0.5)), var(--ds-color-bg); }
+@keyframes viewfinder-rec { 50% { opacity: 0.25; } }
+
+[data-ds-theme="viewfinder"] .ds-card[data-variant="elevated"] { border: 0; background: linear-gradient(var(--vf-br) 0 0) 0 0 / 18px 2px, linear-gradient(var(--vf-br) 0 0) 0 0 / 2px 18px, linear-gradient(var(--vf-br) 0 0) 100% 0 / 18px 2px, linear-gradient(var(--vf-br) 0 0) 100% 0 / 2px 18px, linear-gradient(var(--vf-br) 0 0) 0 100% / 18px 2px, linear-gradient(var(--vf-br) 0 0) 0 100% / 2px 18px, linear-gradient(var(--vf-br) 0 0) 100% 100% / 18px 2px, linear-gradient(var(--vf-br) 0 0) 100% 100% / 2px 18px, var(--ds-color-surface); background-repeat: no-repeat; }
+[data-ds-theme="viewfinder"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, transparent calc(33.33% - 0.5px), rgba(242, 242, 240, 0.14) 0 calc(33.33% + 0.5px), transparent 0 calc(66.66% - 0.5px), rgba(242, 242, 240, 0.14) 0 calc(66.66% + 0.5px), transparent 0), linear-gradient(transparent calc(33.33% - 0.5px), rgba(242, 242, 240, 0.14) 0 calc(33.33% + 0.5px), transparent 0 calc(66.66% - 0.5px), rgba(242, 242, 240, 0.14) 0 calc(66.66% + 0.5px), transparent 0), var(--ds-color-surface-alt); }
+
+[data-ds-theme="viewfinder"] .ds-avatar { border-radius: 2px; background: #2a2b2e; color: #f2f2f0; font-family: var(--ds-font-display); box-shadow: inset 0 0 0 2px #121314, 0 0 0 1px #6a6b70; }
+[data-ds-theme="viewfinder"] .ds-avatar:nth-child(1) { box-shadow: inset 0 0 0 2px #121314, 0 0 0 2px #ffd60a; color: #ffd60a; }
+
+[data-ds-theme="viewfinder"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); letter-spacing: 0.08em; }
+[data-ds-theme="viewfinder"] .ds-badge[data-tone="danger"]::before,
+[data-ds-theme="viewfinder"] .ds-badge[data-tone="accent"]::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 5px; border-radius: 50%; background: currentColor; animation: viewfinder-rec 1.2s steps(1) infinite; }
+
+[data-ds-theme="viewfinder"] .ds-divider { border: 0; height: 12px; background: linear-gradient(90deg, #ffd60a 0 2px, transparent 2px) calc(50% + 1px) 0 / 2px 12px no-repeat, linear-gradient(90deg, #a8a9ab 0 1px, transparent 1px) 0 100% / 12.5% 8px, linear-gradient(90deg, #a8a9ab 0 1px, transparent 1px) 0 100% / 4.166% 4px; }
+[data-ds-theme="viewfinder"] .ds-progress { height: 14px; border-radius: 2px; background: transparent; box-shadow: inset 0 0 0 1px #a8a9ab; padding: 2px; }
+[data-ds-theme="viewfinder"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, transparent calc(100% - 3px), #121314 0) 0 0 / 14px 100%, var(--_tone); }
+[data-ds-theme="viewfinder"] .ds-spinner { border: 0; background: repeating-conic-gradient(currentColor 0 40deg, transparent 40deg 60deg); -webkit-mask: radial-gradient(circle, transparent 0 28%, #000 30%); mask: radial-gradient(circle, transparent 0 28%, #000 30%); }
+[data-ds-theme="viewfinder"] .ds-button { font-family: var(--ds-font-display); letter-spacing: 0.08em; text-transform: uppercase; border-radius: 2px; }
+[data-ds-theme="viewfinder"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); }
+[data-ds-theme="viewfinder"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; }
+[data-ds-theme="viewfinder"] .ds-input,
+[data-ds-theme="viewfinder"] .ds-select__control,
+[data-ds-theme="viewfinder"] .ds-textarea { border-radius: 2px; background: #0d0e0f; font-family: var(--ds-font-display); }
+[data-ds-theme="viewfinder"] .ds-tooltip__content { background: #ffd60a; color: #121314; font-family: var(--ds-font-display); border-radius: 2px; }

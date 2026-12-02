@@ -1,0 +1,36 @@
+/* Picado personality: papel picado: cut tissue flags, punched banners. */
+
+[data-ds-theme="picado"] {
+  --pc-flags: linear-gradient(90deg, #c2187a 0 25%, #0a8f8a 0 50%, #f2a20c 0 75%, #5b2bb5 0);
+  --pc-holes: radial-gradient(circle 3px at 50% 50%, transparent 97%, #000) 0 0 / 12px 12px;
+  background: var(--ds-color-bg);
+}
+@keyframes picado-flutter { 0%, 100% { transform: rotate(0); } 30% { transform: rotate(-2deg); } 70% { transform: rotate(2deg); } }
+
+/* String of flags. */
+[data-ds-theme="picado"] .ds-divider { position: relative; border: 0; height: 26px; margin: var(--ds-space-4) 0; background:
+  linear-gradient(var(--ds-color-text) 0 0) 0 2px / 100% 1px no-repeat,
+  conic-gradient(from 150deg at 50% 100%, transparent 0 60deg, var(--ds-color-bg) 0 0) 0 100% / 12px 6px repeat-x,
+  repeating-linear-gradient(90deg, #c2187a 0 34px, transparent 34px 44px, #0a8f8a 44px 78px, transparent 78px 88px, #f2a20c 88px 122px, transparent 122px 132px, #5b2bb5 132px 166px, transparent 166px 176px) 0 3px / 100% 23px no-repeat; }
+
+/* Raised cards wear a punched tissue banner. */
+[data-ds-theme="picado"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-8) + 18px); overflow: hidden; }
+[data-ds-theme="picado"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; inset: 0 0 auto; height: 22px; background: var(--pc-flags) 0 0 / 100% 100%; -webkit-mask: radial-gradient(circle 3px at 6px 9px, transparent 97%, #000) 0 0 / 12px 12px, radial-gradient(circle 6px at 50% 100%, transparent 97%, #000) 0 0 / 12px 22px; -webkit-mask-composite: source-in; mask: radial-gradient(circle 3px at 6px 9px, transparent 97%, #000) 0 0 / 12px 12px, radial-gradient(circle 6px at 50% 100%, transparent 97%, #000) 0 0 / 12px 22px; mask-composite: intersect; }
+[data-ds-theme="picado"] .ds-card[data-variant="filled"] { background: radial-gradient(circle 3px, color-mix(in srgb, var(--ds-color-primary) 18%, transparent) 97%, transparent) 0 0 / 14px 14px, var(--ds-color-surface-alt); }
+
+/* Flag avatars. */
+[data-ds-theme="picado"] .ds-avatar { border-radius: 0; clip-path: polygon(0 0, 100% 0, 100% 82%, 87.5% 100%, 75% 82%, 62.5% 100%, 50% 82%, 37.5% 100%, 25% 82%, 12.5% 100%, 0 82%); background: radial-gradient(circle 2px at 20% 20%, var(--ds-color-bg) 97%, transparent), radial-gradient(circle 2px at 80% 20%, var(--ds-color-bg) 97%, transparent), radial-gradient(circle 2px at 20% 65%, var(--ds-color-bg) 97%, transparent), radial-gradient(circle 2px at 80% 65%, var(--ds-color-bg) 97%, transparent), var(--ds-color-primary); color: #ffffff; font-family: var(--ds-font-display); padding-bottom: calc(var(--_s) * 0.12); }
+[data-ds-theme="picado"] .ds-avatar:nth-child(4n + 2) { background-color: #0a8f8a; }
+[data-ds-theme="picado"] .ds-avatar:nth-child(4n + 3) { background-color: #5b2bb5; }
+
+[data-ds-theme="picado"] .ds-button:hover:not(:disabled) { animation: picado-flutter 0.6s var(--ds-easing); }
+[data-ds-theme="picado"] .ds-button[data-variant="solid"] { border-bottom: 3px solid color-mix(in srgb, var(--_tone) 70%, black); }
+[data-ds-theme="picado"] .ds-badge { border-radius: 0; clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 50%, calc(100% - 6px) 100%, 6px 100%, 0 50%); padding: 0 0.9em; }
+[data-ds-theme="picado"] .ds-heading[data-size="6"],
+[data-ds-theme="picado"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); text-shadow: 3px 3px 0 color-mix(in srgb, #f2a20c 60%, transparent); }
+[data-ds-theme="picado"] .ds-progress { height: 12px; border-radius: 0; }
+[data-ds-theme="picado"] .ds-progress__bar { border-radius: 0; background: var(--pc-flags) 0 0 / 176px 100%; -webkit-mask: radial-gradient(circle 2px, transparent 97%, #000) 0 0 / 8px 12px; mask: radial-gradient(circle 2px, transparent 97%, #000) 0 0 / 8px 12px; }
+[data-ds-theme="picado"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--pc-flags); }
+[data-ds-theme="picado"] .ds-tabs[data-variant="pill"] .ds-tabs__tab[data-state="active"] { background: var(--ds-color-primary); color: #fff; }
+[data-ds-theme="picado"] .ds-switch__track[data-state="on"] { background: var(--pc-flags); border-color: transparent; }
+[data-ds-theme="picado"] .ds-tooltip__content { background: #5b2bb5; color: #fff; }

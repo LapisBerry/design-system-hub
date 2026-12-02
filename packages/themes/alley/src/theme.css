@@ -1,0 +1,26 @@
+/* Alley personality: neon bowling: lane arrows, swirled balls, neon script. */
+
+[data-ds-theme="alley"] { background: linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 2px, transparent 2px) 0 0 / 26px 100%, radial-gradient(ellipse at 50% 120%, rgba(255, 79, 109, 0.14), transparent 55%), var(--ds-color-bg); }
+
+[data-ds-theme="alley"] .ds-heading[data-size="6"],
+[data-ds-theme="alley"] .ds-heading[data-size="5"],
+[data-ds-theme="alley"] .ds-heading[data-size="4"] { color: #ffe3ea; text-shadow: 0 0 4px #ff4f6d, 0 0 12px #ff4f6d, 0 0 24px rgba(255, 79, 109, 0.6); }
+
+[data-ds-theme="alley"] .ds-avatar { position: relative; background: radial-gradient(ellipse 9% 9% at 38% 26%, #0b0a12 92%, transparent), radial-gradient(ellipse 9% 9% at 60% 26%, #0b0a12 92%, transparent), radial-gradient(ellipse 10% 10% at 50% 46%, #0b0a12 92%, transparent), radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.35), transparent 40%), conic-gradient(from 30deg, #5a2bd8, #ff4f6d, #3a1c8f, #33d6c8, #5a2bd8); color: #ffffff; font-weight: 800; text-shadow: 0 1px 3px #000; }
+[data-ds-theme="alley"] .ds-avatar > span { margin-top: 45%; font-size: calc(var(--_s) * 0.26); }
+
+[data-ds-theme="alley"] .ds-card[data-variant="elevated"] { border: 1px solid #33d6c8; box-shadow: 0 0 0 1px rgba(51, 214, 200, 0.3), 0 0 18px -4px rgba(51, 214, 200, 0.6), var(--ds-shadow-md); }
+[data-ds-theme="alley"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0 2px, transparent 2px) 0 0 / 18px 100%, linear-gradient(#3b2a1e, #2b1f17); }
+
+[data-ds-theme="alley"] .ds-divider { border: 0; height: 12px; background: conic-gradient(from 135deg at 50% 0, #ff4f6d 0 90deg, transparent 0) 50% 0 / 40px 12px repeat-x; opacity: 0.9; filter: drop-shadow(0 0 4px #ff4f6d); }
+[data-ds-theme="alley"] .ds-progress { height: 14px; border-radius: 999px; background: linear-gradient(#0b0a12 0 0) 50% 50% / calc(100% - 8px) 4px no-repeat, #2a2040; box-shadow: inset 0 0 0 3px #0b0a12; }
+[data-ds-theme="alley"] .ds-progress__bar { position: relative; border-radius: 999px; background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--_tone) 50%, transparent)), transparent; }
+[data-ds-theme="alley"] .ds-progress__bar::after { content: ""; position: absolute; right: 0; top: 0; width: 14px; height: 14px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ffffff, transparent 45%), var(--_tone); box-shadow: 0 0 10px var(--_tone); }
+[data-ds-theme="alley"] .ds-button[data-variant="solid"] { box-shadow: 0 0 14px -2px var(--_bg); }
+[data-ds-theme="alley"] .ds-button[data-variant="outline"] { box-shadow: 0 0 10px -2px currentColor, inset 0 0 10px -4px currentColor; }
+[data-ds-theme="alley"] .ds-badge { font-weight: 800; }
+[data-ds-theme="alley"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; box-shadow: 0 0 8px var(--ds-color-primary); }
+[data-ds-theme="alley"] .ds-switch__track[data-state="on"] { box-shadow: 0 0 12px -2px var(--ds-color-primary); }
+[data-ds-theme="alley"] .ds-input,
+[data-ds-theme="alley"] .ds-select__control,
+[data-ds-theme="alley"] .ds-textarea { background: #100e1a; }

@@ -1,0 +1,30 @@
+/* Fizz personality: soda fountains: rising bubbles, bottle caps, wave labels. */
+
+[data-ds-theme="fizz"] {
+  --fz-bub: radial-gradient(circle 4px at 20% 30%, transparent 60%, rgba(27, 154, 170, 0.25) 64% 92%, transparent) 0 0 / 70px 90px, radial-gradient(circle 2.5px at 60% 70%, transparent 50%, rgba(27, 154, 170, 0.22) 56% 92%, transparent) 0 0 / 50px 60px, radial-gradient(circle 6px at 80% 20%, transparent 70%, rgba(27, 154, 170, 0.16) 74% 92%, transparent) 0 0 / 110px 130px;
+  background: var(--fz-bub), linear-gradient(transparent 60%, rgba(27, 154, 170, 0.06)), var(--ds-color-bg);
+}
+@keyframes fizz-rise { to { background-position: 0 -40px, 0 0; } }
+
+[data-ds-theme="fizz"] .ds-heading[data-size="6"],
+[data-ds-theme="fizz"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); font-weight: 400; text-shadow: 2px 2px 0 #ffffff, 4px 4px 0 rgba(27, 154, 170, 0.35); }
+
+[data-ds-theme="fizz"] .ds-card[data-variant="elevated"] { position: relative; overflow: hidden; padding-bottom: calc(var(--ds-space-6) + 18px); }
+[data-ds-theme="fizz"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; inset: auto 0 0; height: 22px; background: radial-gradient(ellipse 60% 100% at 50% 100%, var(--ds-color-primary) 98%, transparent) 0 0 / 60px 22px repeat-x, linear-gradient(transparent 50%, var(--ds-color-primary) 50%); }
+[data-ds-theme="fizz"] .ds-card[data-variant="filled"] { background: var(--fz-bub), var(--ds-color-surface-alt); }
+
+[data-ds-theme="fizz"] .ds-avatar { background: radial-gradient(circle, var(--ds-color-primary) 0 64%, #ffffff 65% 69%, var(--ds-color-primary) 70% 72%, transparent 73%), repeating-conic-gradient(#b81f2f 0 10deg, #e84a58 10deg 20deg); color: #ffffff; font-family: var(--ds-font-display); font-weight: 400; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.2); }
+[data-ds-theme="fizz"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, var(--ds-color-accent) 0 64%, #ffffff 65% 69%, var(--ds-color-accent) 70% 72%, transparent 73%), repeating-conic-gradient(#137a87 0 10deg, #3ab8c6 10deg 20deg); }
+
+[data-ds-theme="fizz"] .ds-button[data-variant="solid"] { background-image: radial-gradient(circle 1px, rgba(255, 255, 255, 0.35) 96%, transparent), linear-gradient(rgba(255, 255, 255, 0.25), transparent 55%); background-size: 11px 9px, 100% 100%; }
+[data-ds-theme="fizz"] .ds-button { border-radius: 999px; }
+
+[data-ds-theme="fizz"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 50% 60% at 50% 0, transparent 70%, var(--ds-color-accent) 72% 98%, transparent) 0 0 / 30px 10px repeat-x; }
+[data-ds-theme="fizz"] .ds-progress { height: 12px; background: var(--ds-color-surface-alt); }
+[data-ds-theme="fizz"] .ds-progress__bar { background: radial-gradient(circle 2px, rgba(255, 255, 255, 0.7) 90%, transparent) 0 0 / 10px 8px, var(--_tone); animation: fizz-rise 1.6s linear infinite; }
+[data-ds-theme="fizz"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="fizz"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 4px; }
+[data-ds-theme="fizz"] .ds-input,
+[data-ds-theme="fizz"] .ds-select__control,
+[data-ds-theme="fizz"] .ds-textarea { border-radius: 999px; }
+[data-ds-theme="fizz"] .ds-textarea { border-radius: 18px; }

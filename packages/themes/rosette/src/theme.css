@@ -1,0 +1,25 @@
+/* Rosette personality: prize ribbons: pleated rosettes, forked tails, satin. */
+
+[data-ds-theme="rosette"] { --rs-satin: linear-gradient(rgba(255, 255, 255, 0.35), transparent 40%, rgba(0, 0, 0, 0.12)); background: var(--ds-color-bg); }
+
+[data-ds-theme="rosette"] .ds-heading[data-size="6"],
+[data-ds-theme="rosette"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); font-weight: 400; }
+
+[data-ds-theme="rosette"] .ds-avatar { background: radial-gradient(circle, var(--ds-color-primary) 0 42%, #c9a227 44% 48%, transparent 50%), repeating-conic-gradient(#8e3fbf 0 7deg, #5a1585 7deg 14deg); color: #ffffff; font-family: var(--ds-font-display); -webkit-mask: radial-gradient(circle, #000 0 64%, transparent 65%), repeating-conic-gradient(#000 0 7deg, transparent 7deg 14deg); mask: radial-gradient(circle, #000 0 64%, transparent 65%), repeating-conic-gradient(#000 0 7deg, transparent 7deg 14deg); }
+[data-ds-theme="rosette"] .ds-avatar > span { font-size: calc(var(--_s) * 0.28); }
+[data-ds-theme="rosette"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, #1f5f99 0 42%, #c9a227 44% 48%, transparent 50%), repeating-conic-gradient(#3a7fc0 0 7deg, #1a4a7a 7deg 14deg); }
+
+[data-ds-theme="rosette"] .ds-badge { border-radius: 0; clip-path: polygon(0 0, 100% 0, calc(100% - 6px) 50%, 100% 100%, 0 100%, 6px 50%); padding-inline: 14px; background-image: var(--rs-satin); }
+
+[data-ds-theme="rosette"] .ds-card[data-variant="elevated"] { position: relative; }
+[data-ds-theme="rosette"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; top: -10px; right: 18px; width: 20px; height: 44px; background: var(--rs-satin), var(--ds-color-primary); clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%); }
+[data-ds-theme="rosette"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: -16px; right: 10px; width: 36px; height: 36px; border-radius: 50%; z-index: 1; background: radial-gradient(circle, #c9a227 0 36%, transparent 38%), repeating-conic-gradient(#8e3fbf 0 10deg, #5a1585 10deg 20deg); }
+[data-ds-theme="rosette"] .ds-card[data-variant="filled"] { border: 1px dashed var(--ds-color-border); }
+
+[data-ds-theme="rosette"] .ds-divider { border: 0; height: 10px; background: var(--rs-satin), var(--ds-color-primary); clip-path: polygon(0 0, 100% 0, calc(100% - 8px) 50%, 100% 100%, 0 100%, 8px 50%); }
+[data-ds-theme="rosette"] .ds-progress { height: 12px; border-radius: 0; background: var(--ds-color-surface-alt); }
+[data-ds-theme="rosette"] .ds-progress__bar { border-radius: 0; background: var(--rs-satin), var(--_tone); clip-path: polygon(0 0, 100% 0, calc(100% - 6px) 50%, 100% 100%, 0 100%); }
+[data-ds-theme="rosette"] .ds-button { border-radius: 999px; }
+[data-ds-theme="rosette"] .ds-button[data-variant="solid"] { background-image: var(--rs-satin); }
+[data-ds-theme="rosette"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--rs-satin), var(--ds-color-accent); }
+[data-ds-theme="rosette"] .ds-switch__thumb { background: radial-gradient(circle, #c9a227 0 36%, transparent 40%), repeating-conic-gradient(#8e3fbf 0 15deg, #5a1585 15deg 30deg) !important; }

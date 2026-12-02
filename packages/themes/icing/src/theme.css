@@ -1,0 +1,40 @@
+/* Icing personality: patisserie: piped icing beads, macarons, rosettes. */
+
+[data-ds-theme="icing"] {
+  --ic-bead: radial-gradient(circle 3.4px at 50% 50%, #ffffff 30%, #f6d4df 70%, transparent 76%);
+  --ic-sprinkles: linear-gradient(60deg, transparent 45%, #ffd166 45% 55%, transparent 55%) 0 0 / 14px 10px, linear-gradient(-30deg, transparent 45%, #8fd3c8 45% 55%, transparent 55%) 5px 3px / 16px 12px, linear-gradient(20deg, transparent 45%, #ffffff 45% 55%, transparent 55%) 9px 1px / 12px 9px;
+  background: radial-gradient(circle 1.2px, rgba(176, 51, 106, 0.12) 98%, transparent) 0 0 / 18px 18px, var(--ds-color-bg);
+}
+
+[data-ds-theme="icing"] .ds-heading[data-size="6"],
+[data-ds-theme="icing"] .ds-heading[data-size="5"],
+[data-ds-theme="icing"] .ds-heading[data-size="4"] { color: var(--ds-color-primary); font-weight: 400; }
+[data-ds-theme="icing"] .ds-heading[data-size="3"],
+[data-ds-theme="icing"] .ds-heading[data-size="2"],
+[data-ds-theme="icing"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 800; }
+
+/* Piped bead border. */
+[data-ds-theme="icing"] .ds-card[data-variant="elevated"] { border: 8px solid transparent; background: linear-gradient(var(--ds-color-surface) 0 0) padding-box, var(--ic-bead) 0 0 / 8px 8px border-box, #fbe5ea border-box; }
+[data-ds-theme="icing"] .ds-dialog__panel { border: 8px solid transparent; background: linear-gradient(var(--ds-color-surface) 0 0) padding-box, var(--ic-bead) 0 0 / 8px 8px border-box, #fbe5ea border-box; }
+
+[data-ds-theme="icing"] .ds-button[data-variant="solid"] { background-image: linear-gradient(rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0) 55%); box-shadow: 0 0 0 3px var(--ds-color-surface), 0 0 0 5px color-mix(in srgb, var(--_tone) 35%, white), var(--ds-shadow-control); }
+
+/* Macarons. */
+[data-ds-theme="icing"] .ds-avatar { border-radius: 46%; background: linear-gradient(transparent 44%, #fff6e8 44% 56%, transparent 56%), radial-gradient(ellipse at 50% 20%, rgba(255, 255, 255, 0.5), transparent 50%), #e58bb0; color: #5a1a38; font-weight: 800; box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.08), 0 2px 4px rgba(176, 51, 106, 0.25); font-size: calc(var(--_s) * 0.3); }
+[data-ds-theme="icing"] .ds-avatar:nth-child(3n + 2) { background-color: #a8d5ba; color: #1f4a34; }
+[data-ds-theme="icing"] .ds-avatar:nth-child(3n) { background-color: #c7b8ea; color: #3a2a6a; }
+
+/* Rosettes and sprinkles. */
+[data-ds-theme="icing"] .ds-divider { border: 0; height: 16px; background: repeating-conic-gradient(from 0deg at 8px 8px, #f2b8cb 0 30deg, #fbe5ea 30deg 60deg) 0 0 / 22px 16px repeat-x; -webkit-mask: radial-gradient(circle 7px at 8px 8px, #000 96%, transparent) 0 0 / 22px 16px repeat-x; mask: radial-gradient(circle 7px at 8px 8px, #000 96%, transparent) 0 0 / 22px 16px repeat-x; }
+[data-ds-theme="icing"] .ds-progress { height: 12px; }
+[data-ds-theme="icing"] .ds-progress__bar { background: var(--ic-sprinkles), var(--_tone); }
+[data-ds-theme="icing"] .ds-spinner { border: 0; background: repeating-conic-gradient(currentColor 0 20deg, color-mix(in srgb, currentColor 30%, transparent) 20deg 45deg); -webkit-mask: radial-gradient(circle, transparent 25%, #000 27%); mask: radial-gradient(circle, transparent 25%, #000 27%); }
+
+[data-ds-theme="icing"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="icing"] .ds-badge[data-variant="solid"] { box-shadow: 0 0 0 2px var(--ds-color-surface), 0 0 0 3px color-mix(in srgb, var(--_tone) 40%, white); }
+[data-ds-theme="icing"] .ds-input,
+[data-ds-theme="icing"] .ds-select__control,
+[data-ds-theme="icing"] .ds-textarea { border-width: 2px; border-color: #f0d4dc; }
+[data-ds-theme="icing"] .ds-switch__thumb { background: radial-gradient(circle at 40% 30%, #ffffff, #fbe5ea) !important; }
+[data-ds-theme="icing"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 6px; background: var(--ic-bead) 0 50% / 6px 6px repeat-x; background-color: transparent; }
+[data-ds-theme="icing"] .ds-tooltip__content { border-radius: 14px; background: #3b2431; }

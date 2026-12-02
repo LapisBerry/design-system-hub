@@ -1,0 +1,27 @@
+/* Pulp personality: pulp magazines: yellowed paper, price roundels, shouts. */
+
+[data-ds-theme="pulp"] { background: radial-gradient(ellipse at 50% 40%, transparent 50%, rgba(140, 90, 20, 0.18)), radial-gradient(circle 1px at 30% 30%, rgba(100, 70, 20, 0.15) 96%, transparent) 0 0 / 6px 7px, var(--ds-color-bg); }
+
+[data-ds-theme="pulp"] .ds-heading[data-size="6"],
+[data-ds-theme="pulp"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); text-transform: uppercase; text-shadow: 2px 2px 0 #20160c, 5px 5px 0 rgba(26, 61, 124, 0.6); letter-spacing: 0.02em; }
+[data-ds-theme="pulp"] .ds-heading[data-size="4"] { font-style: italic; }
+
+[data-ds-theme="pulp"] .ds-card[data-variant="elevated"] { position: relative; border: 2px solid #20160c; }
+[data-ds-theme="pulp"] .ds-card[data-variant="elevated"]::after { content: "10\00A2"; position: absolute; top: -14px; right: -12px; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: var(--ds-color-primary); color: #ffffff; font: 400 16px/1 var(--ds-font-display); border: 2px solid #20160c; transform: rotate(12deg); }
+[data-ds-theme="pulp"] .ds-card[data-variant="filled"] { background: linear-gradient(var(--ds-color-accent) 0 0) 0 0 / 100% 6px no-repeat, var(--ds-color-surface-alt); }
+
+[data-ds-theme="pulp"] .ds-avatar { background: radial-gradient(ellipse 32% 28% at 50% 40%, #f2b38a 96%, transparent), radial-gradient(ellipse 50% 40% at 50% 104%, #20160c 96%, transparent), linear-gradient(160deg, #c8261c, #f2a33a); color: #ffffff; font-family: var(--ds-font-display); text-shadow: 1px 1px 0 #20160c, -1px -1px 0 #20160c, 1px -1px 0 #20160c, -1px 1px 0 #20160c; border: 2px solid #20160c; }
+[data-ds-theme="pulp"] .ds-avatar:nth-child(2n) { background: radial-gradient(ellipse 32% 28% at 50% 40%, #c7d6f2 96%, transparent), radial-gradient(ellipse 50% 40% at 50% 104%, #20160c 96%, transparent), linear-gradient(160deg, #1a3d7c, #4fa3d8); }
+
+[data-ds-theme="pulp"] .ds-divider { border: 0; height: 16px; background: linear-gradient(var(--ds-color-text) 0 0) 0 50% / calc(50% - 16px) 2px no-repeat, linear-gradient(var(--ds-color-text) 0 0) 100% 50% / calc(50% - 16px) 2px no-repeat; position: relative; }
+[data-ds-theme="pulp"] .ds-divider::after { content: "\2605"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: var(--ds-color-primary); font-size: 16px; line-height: 1; }
+[data-ds-theme="pulp"] .ds-button { font-family: var(--ds-font-display); font-weight: 400; letter-spacing: 0.06em; }
+[data-ds-theme="pulp"] .ds-button[data-variant="solid"] { box-shadow: 3px 3px 0 #20160c; }
+[data-ds-theme="pulp"] .ds-badge { border-radius: 0; font-family: var(--ds-font-display); font-weight: 400; clip-path: polygon(6px 0, 100% 0, calc(100% - 6px) 100%, 0 100%); padding-inline: 10px; }
+[data-ds-theme="pulp"] .ds-progress { height: 12px; border-radius: 0; border: 2px solid #20160c; background: var(--ds-color-surface); }
+[data-ds-theme="pulp"] .ds-progress__bar { border-radius: 0; }
+[data-ds-theme="pulp"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); font-weight: 400; }
+[data-ds-theme="pulp"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; }
+[data-ds-theme="pulp"] .ds-input,
+[data-ds-theme="pulp"] .ds-select__control,
+[data-ds-theme="pulp"] .ds-textarea { border-width: 2px; border-color: #20160c; }

@@ -1,0 +1,26 @@
+/* Clapper personality: clapperboards: striped sticks, chalk slates, film. */
+
+[data-ds-theme="clapper"] { --cl-stripe: repeating-linear-gradient(-45deg, #f2f2f2 0 14px, #141414 14px 28px); background: radial-gradient(ellipse at 50% 0, rgba(255, 255, 255, 0.06), transparent 60%), var(--ds-color-bg); }
+
+[data-ds-theme="clapper"] .ds-heading { text-transform: uppercase; letter-spacing: 0.04em; overflow-wrap: break-word; }
+[data-ds-theme="clapper"] .ds-heading[data-size="6"],
+[data-ds-theme="clapper"] .ds-heading[data-size="5"] { text-shadow: 0 0 1px rgba(255, 255, 255, 0.6); }
+
+[data-ds-theme="clapper"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-6) + 22px); border: 2px solid #3a3a3a; }
+[data-ds-theme="clapper"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; inset: 0 0 auto; height: 18px; background: var(--cl-stripe); border-bottom: 2px solid #141414; }
+[data-ds-theme="clapper"] .ds-card[data-variant="filled"] { background: linear-gradient(rgba(242, 242, 242, 0.35) 0 0) 0 33% / 100% 1px no-repeat, linear-gradient(rgba(242, 242, 242, 0.35) 0 0) 0 66% / 100% 1px no-repeat, linear-gradient(90deg, rgba(242, 242, 242, 0.35) 0 0) 50% 33% / 1px 67% no-repeat, radial-gradient(ellipse at 30% 30%, rgba(255, 255, 255, 0.05), transparent 60%), #232323; }
+
+[data-ds-theme="clapper"] .ds-avatar { background: radial-gradient(circle, transparent 0 62%, rgba(242, 242, 242, 0.85) 64% 68%, transparent 70%), #222222; color: #f2f2f2; font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.5); letter-spacing: 0.06em; }
+
+[data-ds-theme="clapper"] .ds-badge { border-radius: 1px; background: #ffcc00 !important; color: #141414 !important; border: 0 !important; clip-path: polygon(2% 0, 100% 4%, 98% 100%, 0 94%); }
+[data-ds-theme="clapper"] .ds-badge[data-tone="danger"] { background: #ff6b5e !important; }
+[data-ds-theme="clapper"] .ds-badge[data-tone="success"] { background: #6fd38a !important; }
+
+[data-ds-theme="clapper"] .ds-divider { border: 0; height: 12px; background: var(--cl-stripe); }
+[data-ds-theme="clapper"] .ds-progress { height: 18px; border-radius: 0; background: linear-gradient(90deg, #262626 0 4px, transparent 4px) 0 2px / 10px 3px repeat-x, linear-gradient(90deg, #262626 0 4px, transparent 4px) 0 13px / 10px 3px repeat-x, #0a0a0a; }
+[data-ds-theme="clapper"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, #0a0a0a 0 4px, transparent 4px) 0 2px / 10px 3px repeat-x, linear-gradient(90deg, #0a0a0a 0 4px, transparent 4px) 0 13px / 10px 3px repeat-x, var(--_tone); }
+[data-ds-theme="clapper"] .ds-button { text-transform: uppercase; letter-spacing: 0.12em; border-radius: 2px; }
+[data-ds-theme="clapper"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: repeating-linear-gradient(-45deg, #f2f2f2 0 4px, #141414 4px 8px); }
+[data-ds-theme="clapper"] .ds-input,
+[data-ds-theme="clapper"] .ds-select__control,
+[data-ds-theme="clapper"] .ds-textarea { background: #101010; border-radius: 2px; }

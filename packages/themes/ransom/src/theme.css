@@ -1,0 +1,46 @@
+/* Ransom personality: ransom-note collage: torn magazine scraps, mixed cut-outs. */
+
+[data-ds-theme="ransom"] {
+  --rn-jag: polygon(0 2%, 8% 0, 18% 3%, 30% 0, 44% 2%, 58% 0, 72% 3%, 86% 0, 100% 2%, 99% 20%, 100% 40%, 98% 60%, 100% 80%, 99% 100%, 86% 97%, 72% 100%, 58% 98%, 44% 100%, 30% 97%, 16% 100%, 0 98%, 1% 78%, 0 58%, 2% 38%, 0 18%);
+  background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.025) 0 1px, transparent 1px 3px), var(--ds-color-bg);
+}
+
+/* Torn strips behind the big headings. */
+[data-ds-theme="ransom"] .ds-heading[data-size="6"],
+[data-ds-theme="ransom"] .ds-heading[data-size="5"],
+[data-ds-theme="ransom"] .ds-heading[data-size="4"] { width: fit-content; max-width: 100%; padding: 0.06em 0.25em; line-height: 1.1; background: #ffd60a; color: #141414; text-transform: uppercase; overflow-wrap: anywhere; }
+[data-ds-theme="ransom"] .ds-heading[data-size="6"] { transform: rotate(-1deg); }
+[data-ds-theme="ransom"] .ds-heading[data-size="5"] { background: #141414; color: #ffffff; }
+[data-ds-theme="ransom"] .ds-heading[data-size="4"] { background: #f72585; color: #141414; }
+[data-ds-theme="ransom"] .ds-heading[data-size="3"] { font-family: var(--ds-font-body); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+
+/* Snipped scraps at odd angles. */
+[data-ds-theme="ransom"] .ds-button { clip-path: polygon(2% 6%, 98% 0, 100% 92%, 0 100%); }
+[data-ds-theme="ransom"] .ds-button:nth-child(2n) { transform: rotate(1.5deg); }
+[data-ds-theme="ransom"] .ds-button:nth-child(2n + 1) { transform: rotate(-1deg); }
+[data-ds-theme="ransom"] .ds-button:nth-child(3n) { font-family: var(--ds-font-body); }
+[data-ds-theme="ransom"] .ds-button:active:not(:disabled) { transform: scale(var(--ds-press-scale)); }
+
+/* Glued-down cut-outs. */
+[data-ds-theme="ransom"] .ds-card { position: relative; isolation: isolate; background: transparent; border: 0 !important; filter: drop-shadow(3px 4px 0 rgba(0, 0, 0, 0.18)); }
+[data-ds-theme="ransom"] .ds-card::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--ds-color-surface); clip-path: var(--rn-jag); }
+[data-ds-theme="ransom"] .ds-card[data-variant="filled"]::before { background: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.05) 0 1px, transparent 1px 3px), #f4efd9; }
+[data-ds-theme="ransom"] .ds-card[data-variant="outlined"]::before { background: repeating-linear-gradient(90deg, transparent 0 22px, rgba(29, 53, 87, 0.12) 22px 23px), #ffffff; }
+
+/* Cut letters. */
+[data-ds-theme="ransom"] .ds-avatar { border-radius: 0; background: #ffd60a; color: #141414; font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.5); transform: rotate(-4deg); clip-path: polygon(4% 0, 100% 6%, 94% 100%, 0 92%); }
+[data-ds-theme="ransom"] .ds-avatar:nth-child(3n + 2) { background: #141414; color: #ffffff; transform: rotate(3deg); font-family: var(--ds-font-body); }
+[data-ds-theme="ransom"] .ds-avatar:nth-child(3n) { background: #f72585; transform: rotate(-2deg); }
+
+[data-ds-theme="ransom"] .ds-badge { border-radius: 0; background: #141414 !important; color: #ffffff !important; border-color: transparent !important; transform: rotate(-2deg); }
+[data-ds-theme="ransom"] .ds-divider { border: 0; height: 10px; background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.7) 20% 80%, transparent), #d4d4c8; clip-path: polygon(0 20%, 100% 0, 100% 80%, 0 100%); }
+[data-ds-theme="ransom"] .ds-progress { border-radius: 0; height: 12px; clip-path: polygon(0 10%, 100% 0, 100% 90%, 0 100%); }
+[data-ds-theme="ransom"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(90deg, var(--_tone) 0 22px, #ffd60a 22px 26px, var(--_tone) 26px 40px, #f72585 40px 44px); }
+[data-ds-theme="ransom"] .ds-input,
+[data-ds-theme="ransom"] .ds-select__control,
+[data-ds-theme="ransom"] .ds-textarea { border-width: 2px; border-color: #141414; }
+[data-ds-theme="ransom"] .ds-tabs[data-variant="line"] .ds-tabs__tab[data-state="active"] { background: #ffd60a; color: #141414; }
+[data-ds-theme="ransom"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { display: none; }
+[data-ds-theme="ransom"] .ds-tooltip__content { background: #ffd60a; color: #141414; border-radius: 0; transform: translate(-50%, 4px) rotate(-2deg); }
+[data-ds-theme="ransom"] .ds-tooltip:hover .ds-tooltip__content,
+[data-ds-theme="ransom"] .ds-tooltip:focus-within .ds-tooltip__content { transform: translate(-50%, 0) rotate(-2deg); }
