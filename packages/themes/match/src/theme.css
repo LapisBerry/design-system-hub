@@ -1,0 +1,47 @@
+/* Match personality: matchbox labels. Framed label cards, gritty striker strips, match-head avatars, a flaring spinner. */
+
+[data-ds-theme="match"] {
+  --mt-red: var(--ds-color-primary);
+  --mt-teal: var(--ds-color-accent);
+  --mt-ink: var(--ds-color-text);
+  --mt-striker:
+    radial-gradient(circle 0.8px, rgba(0, 0, 0, 0.55) 95%, transparent) 0 0 / 4px 5px,
+    radial-gradient(circle 0.8px, rgba(255, 255, 255, 0.3) 95%, transparent) 2px 2px / 5px 4px,
+    radial-gradient(circle 1px, rgba(0, 0, 0, 0.35) 95%, transparent) 1px 3px / 7px 6px,
+    #6b4a2b;
+}
+
+[data-ds-theme="match"] .ds-heading[data-size="6"],
+[data-ds-theme="match"] .ds-heading[data-size="5"] { text-shadow: 3px 3px 0 color-mix(in srgb, var(--mt-red) 40%, transparent); line-height: 1.04; }
+[data-ds-theme="match"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 120px; height: 10px; margin-top: 0.4em; border-radius: 1px; background: var(--mt-striker); }
+[data-ds-theme="match"] .ds-heading[data-size="2"],
+[data-ds-theme="match"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; font-size: var(--ds-text-n1); color: var(--mt-red); }
+
+/* Outline buttons carry a striker strip on the left. */
+[data-ds-theme="match"] .ds-button[data-variant="outline"] { border-left: 9px solid #6b4a2b; border-image: none; }
+[data-ds-theme="match"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 2px var(--_tone), inset 0 0 0 3px color-mix(in srgb, var(--_on) 50%, transparent); }
+
+/* Framed labels: thick border, fine inner line, striker along the bottom. */
+[data-ds-theme="match"] .ds-card { position: relative; overflow: hidden; }
+[data-ds-theme="match"] .ds-card[data-variant="elevated"],
+[data-ds-theme="match"] .ds-dialog__panel { border: 3px solid var(--mt-ink); box-shadow: inset 0 0 0 4px var(--ds-color-surface), inset 0 0 0 5px var(--mt-ink), var(--ds-shadow-md); }
+[data-ds-theme="match"] .ds-card[data-variant="elevated"] { padding-bottom: calc(var(--ds-space-5) + 10px); }
+[data-ds-theme="match"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: var(--mt-striker); pointer-events: none; }
+[data-ds-theme="match"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(-45deg, transparent 0 12px, color-mix(in srgb, var(--mt-red) 7%, transparent) 12px 24px), var(--ds-color-surface-alt); }
+[data-ds-theme="match"] .ds-card[data-variant="outlined"] { border: 2px solid var(--mt-red); }
+
+/* Match heads. */
+[data-ds-theme="match"] .ds-avatar { background: radial-gradient(circle at 34% 28%, color-mix(in srgb, #fff 32%, var(--mt-red)) 0 8%, var(--mt-red) 44%, color-mix(in srgb, #000 25%, var(--mt-red))); color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.4); }
+[data-ds-theme="match"] .ds-avatar:nth-child(even) { background: radial-gradient(circle at 34% 28%, color-mix(in srgb, #fff 32%, var(--mt-teal)) 0 8%, var(--mt-teal) 44%, color-mix(in srgb, #000 25%, var(--mt-teal))); }
+[data-ds-theme="match"] .ds-badge { border-radius: 2px; border-width: 1.5px; letter-spacing: 0.12em; }
+
+[data-ds-theme="match"] .ds-divider { border: 0; height: 8px; border-radius: 1px; background: var(--mt-striker); }
+[data-ds-theme="match"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--mt-red); }
+[data-ds-theme="match"] .ds-progress { height: 12px; border-radius: 2px; border: 2px solid var(--mt-ink); }
+[data-ds-theme="match"] .ds-progress__bar { border-radius: 0; }
+
+/* The spinner is a match head flaring. */
+[data-ds-theme="match"] .ds-spinner { border: 0; border-radius: 0; background: radial-gradient(circle at 50% 32%, #ffd27a 0 14%, var(--mt-red) 24% 34%, transparent 36%), linear-gradient(#d8b27a, #d8b27a) 50% 100% / 16% 56% no-repeat; animation: mt-flare 1.2s ease-in-out infinite; }
+@keyframes mt-flare { 0%, 100% { filter: drop-shadow(0 0 0 transparent); transform: none; } 50% { filter: drop-shadow(0 -2px 3px #ffb24a); transform: scale(1.08); } }
+[data-ds-theme="match"] .ds-alert { border-width: 2px; border-radius: 3px; }
+[data-ds-theme="match"] .ds-switch__track[data-state="on"] { background: var(--mt-red); }

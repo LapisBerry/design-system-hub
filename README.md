@@ -104,6 +104,38 @@ packages/
     peg/                Letter board: ribbed felt, plastic letters (dark only)
     thermal/            Thermal camera: ironbow heat, blooms (dark only)
     isobar/             Weather map: isobars, fronts, pressure centers
+    batik/              Batik: wax crackle, kawung circles, indigo and soga
+    tessera/            Mosaic: tesserae borders, gold smalti, set stones
+    ukiyo/              Woodblock print: seigaiha waves, bokashi fades
+    lacquer/            Carved lacquer: cinnabar gloss, gold cloud scrolls
+    mudcloth/           Mud cloth: painted dashes, dots and crosses (light only)
+    parquet/            Wood floors: herringbone oak, walnut, brass
+    girih/              Geometric stars: eight-point lattice, interlaced straps
+    solar/              Solarpunk: leaf green, sunlight gold, growing vines
+    tone/               Manga: screentone, speed lines, ink panels (light only)
+    vhs/                Videotape: OSD labels, tracking noise, blue screen (dark only)
+    punch/              Punched cards: manila stock, clipped corners (light only)
+    silent/             Silent film: intertitle frames, grain, iris-in (dark only)
+    mahjong/            Game tiles: ivory faces, jade backs, clack-down presses
+    washi/              Dot-grid journal: washi tape strips (light only)
+    herald/             Heraldry: shields, tinctures, swallowtail banners
+    mint/               Banknote: intaglio lines, rosette seals, serials
+    pulse/              ECG paper: pink grid, heartbeat traces
+    tailor/             Sewing pattern: cut lines, notches, tape measure (light only)
+    detour/             Roadworks: barricade stripes, cones, arrow boards
+    petri/              Microbiology: agar dishes, stained colonies
+    crossword/          Crossword: letter cells, clue numbers (light only)
+    bingo/              Bingo: dauber dots, numbered balls (light only)
+    match/              Matchbox labels: framed art, striker strips (light only)
+    enamel/             Enamel signs: glossy glaze, rolled edges, chips
+    xray/               Radiograph: lightbox glow, film clips (dark only)
+    flash/              Tattoo flash: bold outlines, banner scrolls (light only)
+    varsity/            Letterman: chenille letters, felt patches, rib knit
+    damask/             Flocked wallpaper: damask, gilt frames, velvet
+    ply/                Laser-cut plywood: ply edges, finger joints, etching
+    pool/               Swimming pool: aqua tiles, lane ropes, depth markers
+    teletext/           Broadcast text: eight colors, mosaic blocks (dark only)
+    nile/               Papyrus and faience: cartouches, block friezes (light only)
 apps/
   showcase/             Vite + React gallery, compare view, token docs
 scripts/
@@ -220,6 +252,38 @@ pnpm check:contrast
 | **Peg** | Ribbed black felt, white plastic letters pressed into the grooves, oak-framed cards | Cafes and menus, announcements, event boards, signage | Dark only |
 | **Thermal** | Ironbow heat gradients, heat-bloom hovers, temperature-scale strips, heat-signature avatars, spot-meter crosshairs | Energy and climate data, sensors, fitness, inspection tools | Dark only |
 | **Isobar** | Isobar contours behind the page, stationary-front dividers with triangles and half-moons, pressure-center avatars | Weather and climate, aviation and sailing, agriculture, data journalism | Light, dark |
+| **Batik** | Wax-crackle veins, kawung medallion avatars, parang diagonal dividers, indigo and soga brown | Textile and fashion labels, cultural centers, craft marketplaces | Light, dark |
+| **Tessera** | Tesserae borders, gold smalti glints, set-stone avatars, tile-by-tile progress | Museums, heritage sites, restaurants, interiors | Light, dark |
+| **Ukiyo** | Seigaiha wave fills, bokashi gradient fades, cartouche headings, wave-crest dividers | Travel and hospitality, tea and food, galleries | Light, dark |
+| **Lacquer** | Glossy cinnabar buttons, carved bevels, gold cloud-scroll corners, key-fret dividers | Tea houses, restaurants, luxury gifts, festivals | Light, dark |
+| **Mudcloth** | Hand-painted dash borders, dot and cross rows, zigzag dividers, earth brown and rust | Home goods, interiors, craft markets, cafes | Light only |
+| **Parquet** | Herringbone backdrop, planed-board cards, brass threshold dividers, walnut buttons | Furniture, interiors, real estate, hotels | Light, dark |
+| **Girih** | Eight-point star lattice, star avatars and badges, interlaced strap borders, star-chain dividers | Cultural institutions, architecture, travel, ceramics | Light, dark |
+| **Solar** | Solar-cell fills, vine progress with leaves, a turning-sun spinner, sunbeam hovers | Climate tech, energy dashboards, community gardens | Light, dark |
+| **Tone** | Ink panel borders and gutters, screentone shading, speed-line hovers, sound-effect headings | Comics and webtoons, fan communities, games | Light only |
+| **VHS** | Chroma-bleed headings, PLAY-style OSD labels, drifting tracking noise, REC badges, blue-screen dialogs | Video and streaming tools, retro horror games, music videos | Dark only |
+| **Punch** | Manila cards with clipped corners, column digits, punched-hole progress and checkboxes | Data tools, computing history, batch-job consoles | Light only |
+| **Silent** | Intertitle frames with corner flourishes, flickering grain, iris-in dialogs, vignette avatars | Film archives and festivals, storytelling, period games | Dark only |
+| **Mahjong** | Ivory tiles with jade backs, clack-down presses, bamboo-stick dividers, tile-wall progress | Tile and board games, puzzle apps, game nights | Light, dark |
+| **Washi** | Dot-grid paper, washi tape strips on cards, torn-tape badges, pastel ink checks | Planners, habit trackers, study apps, stationery | Light only |
+| **Herald** | Shield avatars per pale, swallowtail banner badges, chief bands on cards, counterchanged fess dividers | Clubs and guilds, schools and teams, fantasy games | Light, dark |
+| **Mint** | Intaglio hairlines, serial-numbered cards, rosette-seal avatars, microprint dividers | Fintech and banking, payments, certificates | Light, dark |
+| **Pulse** | Millimeter grid paper, heartbeat-trace dividers, blip progress, a beating spinner | Health and fitness, clinics, wearables | Light, dark |
+| **Tailor** | Pattern tissue, dashed cut lines with notches, scissor dividers, tape-measure progress | Sewing and fashion, craft courses, pattern libraries | Light only |
+| **Detour** | Barricade-stripe dividers, diamond work-zone badges, cone avatars, an arrow-board spinner | Status and maintenance pages, field-service tools, logistics | Light, dark |
+| **Petri** | Agar-dish avatars and cards, stained-colony fills, a dividing-cell spinner, fluorescent focus | Biotech, lab notebooks, health research, science teaching | Light, dark |
+| **Crossword** | Letter-cell inputs, corner clue numbers, black-square dividers, highlighter-yellow active states | Puzzles and word games, newsletters, quizzes | Light only |
+| **Bingo** | Dauber-blot checks, numbered-ball avatars and badges, five-color header bands, a rolling-ball spinner | Community events, raffles, classrooms, fundraising | Light only |
+| **Match** | Framed label cards, gritty striker strips, match-head avatars and a flaring spinner | Bars and restaurants, small-batch brands, print shops | Light only |
+| **Enamel** | Glossy signs with rolled edges, corner mounting holes, chipped glaze, domed enamel buttons | Transport heritage, hardware stores, breweries, garages | Light, dark |
+| **X-Ray** | Backlit films on a lightbox, clip tops, lead L and R markers, measuring scales, a scan-sweep spinner | Medical imaging, dental and veterinary tools, inspection | Dark only |
+| **Flash** | Bold black outlines, banner-scroll headings, swallowtail badges, stipple shading, sun avatars | Tattoo and barber shops, music merch, streetwear | Light only |
+| **Varsity** | Chenille headings, felt-patch badges and avatars, rib-knit cuffs and collar-stripe dividers | Schools and alumni, sports clubs, campus life | Light, dark |
+| **Damask** | Damask medallion backdrop, gilt-moulded cards, velvet buttons, oval picture-frame avatars | Boutique hotels, theaters, wine bars, weddings | Light, dark |
+| **Ply** | Stacked ply edges, finger-joint teeth, living-hinge fills, burnt etching, cut-disc avatars | Maker spaces, furniture studios, education kits | Light, dark |
+| **Pool** | Aqua tile backdrop, lane-rope dividers, depth-marker badges, caustic-light hovers | Fitness and swim schools, hotels and resorts, summer events | Light, dark |
+| **Teletext** | Eight flat colors on black, colored header bars, mosaic block graphics, fast-text colored buttons | Info boards, retro TV projects, games, status pages | Dark only |
+| **Nile** | Woven papyrus fibers, cartouche avatars, block-frieze dividers and bands, glazed faience buttons | Museums and education, travel and tours, history games | Light only |
 
 Every theme passes the contrast checks in `packages/core/src/tokens/contrast.ts` (4.5:1 for body text and primary button labels, 3:1 for large text and UI parts) in every mode it supports.
 

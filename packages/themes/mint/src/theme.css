@@ -1,0 +1,36 @@
+/* Mint personality: banknote. Intaglio hairlines, serial numbers, rosette seals, microprint security bands. */
+
+[data-ds-theme="mint"] {
+  --mn-green: var(--ds-color-primary);
+  --mn-plum: var(--ds-color-accent);
+  --mn-hair: repeating-linear-gradient(0deg, color-mix(in srgb, var(--mn-green) 8%, transparent) 0 1px, transparent 1px 3px);
+  --mn-micro: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='8'><text x='0' y='6' font-family='monospace' font-size='5.2' letter-spacing='.4' fill='%231f5a40'>LEGAL·TENDER·NO·</text></svg>");
+}
+[data-ds-theme="mint"][data-ds-mode="dark"] { --mn-micro: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='96' height='8'><text x='0' y='6' font-family='monospace' font-size='5.2' letter-spacing='.4' fill='%237fd0a8'>LEGAL·TENDER·NO·</text></svg>"); }
+
+/* Engraved display: hairline shading inside the big headline. */
+[data-ds-theme="mint"] .ds-heading[data-size="6"] { background: repeating-linear-gradient(0deg, var(--ds-color-text) 0 1.2px, color-mix(in srgb, var(--ds-color-text) 72%, transparent) 1.2px 2.4px); -webkit-background-clip: text; background-clip: text; color: transparent; }
+[data-ds-theme="mint"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 192px; height: 8px; margin-top: 0.4em; background: var(--mn-micro) 0 0 / 96px 8px repeat-x; }
+[data-ds-theme="mint"] .ds-heading[data-size="2"],
+[data-ds-theme="mint"] .ds-heading[data-size="1"] { font-family: var(--ds-font-mono); font-weight: 400; font-size: var(--ds-text-n1); letter-spacing: 0.16em; text-transform: uppercase; color: var(--mn-plum); }
+
+[data-ds-theme="mint"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 2px var(--_tone), inset 0 0 0 3px color-mix(in srgb, var(--_on) 40%, transparent); }
+
+/* Engraved notes with a serial number. */
+[data-ds-theme="mint"] .ds-card { position: relative; }
+[data-ds-theme="mint"] .ds-card[data-variant="elevated"],
+[data-ds-theme="mint"] .ds-dialog__panel { border-color: transparent; background: var(--mn-hair), var(--ds-color-surface); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--mn-green) 50%, transparent), inset 0 0 0 4px var(--ds-color-surface), inset 0 0 0 5px color-mix(in srgb, var(--mn-green) 30%, transparent), var(--ds-shadow-md); }
+[data-ds-theme="mint"] .ds-card[data-variant="elevated"]::after { content: "A 04817263 B"; position: absolute; top: 10px; right: 14px; font-family: var(--ds-font-mono); font-size: 0.68rem; letter-spacing: 0.12em; color: var(--mn-plum); pointer-events: none; }
+[data-ds-theme="mint"] .ds-card[data-variant="filled"] { background: repeating-radial-gradient(circle at 100% 100%, transparent 0 5px, color-mix(in srgb, var(--mn-green) 9%, transparent) 5px 6px), var(--ds-color-surface-alt); }
+[data-ds-theme="mint"] .ds-card[data-variant="outlined"] { border: 1px solid var(--mn-green); outline: 1px solid color-mix(in srgb, var(--mn-green) 40%, transparent); outline-offset: -5px; }
+
+/* Rosette seals. */
+[data-ds-theme="mint"] .ds-avatar { background: radial-gradient(circle, var(--ds-color-surface) 0 52%, transparent 53%), repeating-conic-gradient(color-mix(in srgb, var(--mn-green) 42%, var(--ds-color-surface)) 0 5deg, var(--ds-color-surface) 5deg 10deg); color: var(--mn-green); font-family: var(--ds-font-display); box-shadow: inset 0 0 0 1px var(--mn-green); }
+[data-ds-theme="mint"] .ds-badge { font-family: var(--ds-font-mono); font-weight: 400; border-radius: 2px; }
+
+[data-ds-theme="mint"] .ds-divider { border: 0; height: 12px; background: linear-gradient(var(--mn-green), var(--mn-green)) 0 0 / 100% 1px no-repeat, linear-gradient(var(--mn-green), var(--mn-green)) 0 100% / 100% 1px no-repeat, var(--mn-micro) 0 2px / 96px 8px repeat-x; opacity: 0.85; }
+[data-ds-theme="mint"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: repeating-linear-gradient(90deg, var(--mn-green) 0 1px, transparent 1px 2px); }
+[data-ds-theme="mint"] .ds-progress { height: 10px; border-radius: 2px; }
+[data-ds-theme="mint"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(90deg, var(--_tone) 0 1.5px, color-mix(in srgb, var(--_tone) 62%, var(--ds-color-surface)) 1.5px 3px); }
+[data-ds-theme="mint"] .ds-alert { border-width: 0; border-left: 3px double var(--_tone); border-left-width: 5px; }
+[data-ds-theme="mint"] .ds-spinner { border-style: double; border-width: 4px; }

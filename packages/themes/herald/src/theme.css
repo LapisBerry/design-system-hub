@@ -1,0 +1,49 @@
+/* Herald personality: heraldry. Shield avatars, swallowtail banners, chief bands, a counterchanged fess. */
+
+[data-ds-theme="herald"] {
+  --hr-azure: var(--ds-color-primary);
+  --hr-gules: var(--ds-color-accent);
+  --hr-vert: var(--ds-color-success);
+  --hr-or: #c9a227;
+  --hr-shield: polygon(0 0, 100% 0, 100% 52%, 93% 72%, 76% 88%, 50% 100%, 24% 88%, 7% 72%, 0 52%);
+  --hr-fess:
+    linear-gradient(90deg, var(--hr-azure) 50%, var(--hr-gules) 50%) 0 0 / 40px 50% repeat-x,
+    linear-gradient(90deg, var(--hr-gules) 50%, var(--hr-azure) 50%) 0 100% / 40px 50% repeat-x;
+}
+[data-ds-theme="herald"][data-ds-mode="dark"] { --hr-or: var(--ds-color-warning); }
+
+[data-ds-theme="herald"] .ds-heading[data-size="6"],
+[data-ds-theme="herald"] .ds-heading[data-size="5"] { line-height: 1.05; }
+[data-ds-theme="herald"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 160px; height: 10px; margin-top: 0.35em; background: var(--hr-fess); }
+[data-ds-theme="herald"] .ds-heading[data-size="2"],
+[data-ds-theme="herald"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; font-size: var(--ds-text-n1); color: var(--hr-gules); }
+
+[data-ds-theme="herald"] .ds-button[data-variant="outline"] { border-width: 2px; border-color: var(--ds-color-border-strong); }
+[data-ds-theme="herald"] .ds-button[data-variant="solid"] { box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.2); }
+
+/* Cards carry a chief: a band of tincture across the top. */
+[data-ds-theme="herald"] .ds-card[data-variant="elevated"] { border-color: var(--ds-color-border); border-top: 10px solid var(--hr-azure); }
+[data-ds-theme="herald"] .ds-card[data-variant="filled"] { border-top: 10px solid var(--hr-gules); }
+[data-ds-theme="herald"] .ds-card[data-variant="outlined"] { border: 2px solid var(--ds-color-border-strong); }
+[data-ds-theme="herald"] .ds-dialog__panel { border-top: 12px solid var(--hr-azure); box-shadow: inset 0 3px 0 var(--hr-or), var(--ds-shadow-lg); }
+
+/* Shields, parted per pale, per fess and per bend. */
+[data-ds-theme="herald"] .ds-avatar { border-radius: 0; clip-path: var(--hr-shield); background: linear-gradient(90deg, var(--hr-azure) 50%, var(--hr-gules) 50%); color: var(--ds-color-on-primary); font-family: var(--ds-font-display); padding-bottom: calc(var(--_s) * 0.1); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45); }
+[data-ds-theme="herald"] .ds-avatar:nth-child(3n + 2) { background: linear-gradient(180deg, var(--hr-vert) 50%, var(--hr-azure) 50%); }
+[data-ds-theme="herald"] .ds-avatar:nth-child(3n) { background: linear-gradient(135deg, var(--hr-gules) 50%, var(--hr-vert) 50%); }
+
+/* Swallowtail banners. */
+[data-ds-theme="herald"] .ds-badge { border-radius: 0; border: 0; padding: 0 1em; clip-path: polygon(0 0, 100% 0, calc(100% - 6px) 50%, 100% 100%, 0 100%, 6px 50%); }
+[data-ds-theme="herald"] .ds-badge[data-variant="outline"] { background: color-mix(in srgb, var(--_tone) 14%, var(--ds-color-surface)); }
+
+/* Escutcheon checkboxes. */
+[data-ds-theme="herald"] .ds-choice:not([data-kind="radio"]) .ds-choice__box { border-radius: 0 0 50% 50% / 0 0 60% 60%; }
+
+[data-ds-theme="herald"] .ds-divider { border: 0; height: 10px; background: var(--hr-fess); }
+[data-ds-theme="herald"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--hr-gules); }
+[data-ds-theme="herald"] .ds-progress { height: 12px; border-radius: 0; border: 2px solid var(--ds-color-border-strong); }
+[data-ds-theme="herald"] .ds-progress__bar { border-radius: 0; }
+[data-ds-theme="herald"] .ds-alert { border-radius: 0; border-width: 0; border-left: 6px solid var(--_tone); }
+[data-ds-theme="herald"] .ds-switch__track,
+[data-ds-theme="herald"] .ds-switch__thumb { border-radius: 2px; }
+[data-ds-theme="herald"] .ds-slider__control::-webkit-slider-thumb { border-radius: 0 0 50% 50% / 0 0 60% 60%; background: var(--hr-or); border-color: var(--ds-color-border-strong); }

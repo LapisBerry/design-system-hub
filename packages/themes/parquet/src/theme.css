@@ -1,0 +1,34 @@
+/* Parquet personality: wood floors. Herringbone backdrop, planed-board cards, brass threshold strips, oiled walnut buttons. */
+
+[data-ds-theme="parquet"] {
+  --pq-walnut: var(--ds-color-primary);
+  --pq-brass: linear-gradient(180deg, #ecd28a, #b08a3e 50%, #85661f);
+  --pq-bone: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><g fill='none' stroke='%234a2f1a' stroke-width='1' opacity='.12'><path d='M0 0L20 20M0 10L20 30M0 20L20 40M0 30L10 40M10 0L20 10M40 0L20 20M40 10L20 30M40 20L20 40M40 30L30 40M30 0L20 10'/></g></svg>");
+  --pq-grain: repeating-linear-gradient(92deg, transparent 0 7px, color-mix(in srgb, var(--ds-color-text) 4%, transparent) 7px 8px, transparent 8px 19px, color-mix(in srgb, var(--ds-color-text) 3%, transparent) 19px 21px);
+  background: var(--pq-bone) 0 0 / 40px 40px, var(--ds-color-bg);
+}
+[data-ds-theme="parquet"][data-ds-mode="dark"] { --pq-bone: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='40' height='40'><g fill='none' stroke='%23f3e7d3' stroke-width='1' opacity='.07'><path d='M0 0L20 20M0 10L20 30M0 20L20 40M0 30L10 40M10 0L20 10M40 0L20 20M40 10L20 30M40 20L20 40M40 30L30 40M30 0L20 10'/></g></svg>"); }
+
+[data-ds-theme="parquet"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 120px; height: 6px; margin-top: 0.4em; border-radius: 1px; background: radial-gradient(circle 1.6px, #5a4518 95%, transparent) 6px 50% / 108px 100% repeat-x, var(--pq-brass); }
+
+/* Oiled walnut: a faint grain in every solid control. */
+[data-ds-theme="parquet"] .ds-button[data-variant="solid"] { background-image: repeating-linear-gradient(91deg, transparent 0 6px, rgba(0, 0, 0, 0.07) 6px 7px, transparent 7px 15px), linear-gradient(180deg, rgba(255, 255, 255, 0.1), transparent); }
+
+/* Planed boards. */
+[data-ds-theme="parquet"] .ds-card[data-variant="elevated"],
+[data-ds-theme="parquet"] .ds-dialog__panel { background: var(--pq-grain), var(--ds-color-surface); }
+[data-ds-theme="parquet"] .ds-card[data-variant="filled"] { background: var(--pq-bone) 0 0 / 40px 40px, var(--ds-color-surface-alt); }
+[data-ds-theme="parquet"] .ds-card[data-variant="outlined"] { border: 2px solid color-mix(in srgb, var(--pq-walnut) 60%, var(--ds-color-border)); }
+
+/* End-grain avatars. */
+[data-ds-theme="parquet"] .ds-avatar { background: repeating-radial-gradient(circle at 38% 42%, var(--ds-color-surface-alt) 0 3px, color-mix(in srgb, var(--pq-walnut) 22%, var(--ds-color-surface-alt)) 3px 4px); color: var(--ds-color-text); text-shadow: 0 0 3px var(--ds-color-surface-alt), 0 0 6px var(--ds-color-surface-alt); box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--pq-walnut) 50%, transparent); }
+[data-ds-theme="parquet"] .ds-badge[data-variant="solid"] { border-radius: 2px; }
+
+/* Brass thresholds with screw heads. */
+[data-ds-theme="parquet"] .ds-divider { border: 0; height: 8px; border-radius: 1px; background: radial-gradient(circle 2px, #5a4518 95%, transparent) 10px 50% / 64px 100% repeat-x, var(--pq-brass); }
+[data-ds-theme="parquet"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { background: var(--pq-brass); height: 3px; }
+[data-ds-theme="parquet"] .ds-progress { height: 12px; border-radius: 2px; }
+[data-ds-theme="parquet"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(90deg, var(--_tone) 0 22px, color-mix(in srgb, var(--_tone) 78%, #000) 22px 23px, color-mix(in srgb, var(--_tone) 88%, #fff) 23px 45px, color-mix(in srgb, var(--_tone) 78%, #000) 45px 46px); }
+[data-ds-theme="parquet"] .ds-slider__control::-webkit-slider-thumb { background: var(--pq-brass); border-color: #85661f; }
+[data-ds-theme="parquet"] .ds-switch__thumb { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); }
+[data-ds-theme="parquet"] .ds-alert { border-width: 0; border-left: 4px solid var(--_tone); }

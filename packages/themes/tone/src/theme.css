@@ -1,0 +1,45 @@
+/* Tone personality: manga page. Ink panels with gutters, screentone shading, speed-line hovers, sound-effect headings. */
+
+[data-ds-theme="tone"] {
+  --tn-ink: var(--ds-color-text);
+  --tn-dots: radial-gradient(circle, color-mix(in srgb, var(--tn-ink) 38%, transparent) 1.1px, transparent 1.5px) 0 0 / 6px 6px;
+  --tn-dots-fine: radial-gradient(circle, color-mix(in srgb, var(--tn-ink) 30%, transparent) 0.8px, transparent 1.1px) 0 0 / 4px 4px;
+  --tn-speed: repeating-conic-gradient(from 0deg at 50% 50%, transparent 0 3deg, color-mix(in srgb, var(--tn-ink) 14%, transparent) 3deg 4deg, transparent 4deg 7deg);
+}
+
+/* Sound-effect headings: slanted, with a hard echo. */
+[data-ds-theme="tone"] .ds-heading[data-size="6"],
+[data-ds-theme="tone"] .ds-heading[data-size="5"] { transform: skewX(-7deg); transform-origin: left bottom; text-shadow: 3px 3px 0 var(--ds-color-surface), 5px 5px 0 var(--tn-ink); line-height: 1.08; }
+[data-ds-theme="tone"] .ds-heading[data-size="2"],
+[data-ds-theme="tone"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 800; font-size: var(--ds-text-n1); }
+
+[data-ds-theme="tone"] .ds-button { border-width: 2px; }
+[data-ds-theme="tone"] .ds-button[data-variant="outline"],
+[data-ds-theme="tone"] .ds-button[data-variant="soft"] { border-color: var(--tn-ink); }
+[data-ds-theme="tone"] .ds-button[data-variant="outline"]:hover:not(:disabled),
+[data-ds-theme="tone"] .ds-button[data-variant="ghost"]:hover:not(:disabled) { background: var(--tn-dots-fine), var(--ds-color-surface); }
+
+/* Every card is a panel: heavy ink border, white gutter. */
+[data-ds-theme="tone"] .ds-card { border: 3px solid var(--tn-ink); box-shadow: 0 0 0 4px var(--ds-color-surface); }
+[data-ds-theme="tone"] .ds-card[data-variant="filled"] { background: linear-gradient(var(--ds-color-surface) 0 35%, transparent 100%), var(--tn-dots), var(--ds-color-surface); }
+[data-ds-theme="tone"] .ds-card[data-variant="elevated"] { box-shadow: 0 0 0 4px var(--ds-color-surface), 7px 7px 0 4px var(--tn-ink); }
+[data-ds-theme="tone"] .ds-card[data-interactive]:hover { transform: none; background: radial-gradient(ellipse at center, var(--ds-color-surface) 0 40%, transparent 72%), var(--tn-speed), var(--ds-color-surface); }
+[data-ds-theme="tone"] .ds-dialog__panel { border: 4px solid var(--tn-ink); box-shadow: 10px 10px 0 var(--tn-ink); }
+
+[data-ds-theme="tone"] .ds-avatar { background: var(--tn-dots-fine), var(--ds-color-surface); color: var(--tn-ink); border: 2px solid var(--tn-ink); font-weight: 800; text-shadow: 0 0 3px var(--ds-color-surface), 0 0 3px var(--ds-color-surface); }
+[data-ds-theme="tone"] .ds-badge { border: 2px solid var(--tn-ink); }
+[data-ds-theme="tone"] .ds-badge[data-variant="soft"] { background: var(--tn-dots-fine), var(--ds-color-surface); color: var(--tn-ink); }
+
+/* Speech balloons. */
+[data-ds-theme="tone"] .ds-tooltip__content { background: var(--ds-color-surface); color: var(--tn-ink); border: 2px solid var(--tn-ink); border-radius: 999px; padding: 4px 12px; box-shadow: none; }
+
+[data-ds-theme="tone"] .ds-divider { border: 0; height: 3px; background: var(--tn-ink); }
+[data-ds-theme="tone"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--tn-ink); }
+[data-ds-theme="tone"] .ds-progress { height: 14px; border: 2px solid var(--tn-ink); background: var(--ds-color-surface); }
+[data-ds-theme="tone"] .ds-progress__bar { background: repeating-linear-gradient(-45deg, var(--_tone) 0 4px, color-mix(in srgb, var(--_tone) 45%, var(--ds-color-surface)) 4px 7px); }
+[data-ds-theme="tone"] .ds-alert { border: 2px solid var(--tn-ink); border-left-width: 8px; border-left-color: var(--_tone); background: var(--ds-color-surface); }
+[data-ds-theme="tone"] .ds-input,
+[data-ds-theme="tone"] .ds-select__control,
+[data-ds-theme="tone"] .ds-textarea { border: 2px solid var(--tn-ink); }
+[data-ds-theme="tone"] .ds-switch__track { border-width: 2px; border-color: var(--tn-ink); }
+[data-ds-theme="tone"] .ds-spinner { border-style: dotted; border-width: 3px; }

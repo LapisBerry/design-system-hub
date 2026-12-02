@@ -1,0 +1,62 @@
+/* Tessera personality: mosaic. Tesserae borders, gold smalti, set-stone roundels, tile-by-tile progress. */
+
+[data-ds-theme="tessera"] {
+  --ts-green: var(--ds-color-primary);
+  --ts-gold: var(--ds-color-accent);
+  --ts-terra: var(--ds-color-danger);
+  --ts-grout: var(--ds-color-surface);
+  --ts-tiles:
+    linear-gradient(90deg, var(--ts-grout) 1px, transparent 1px) 0 0 / 7px 7px,
+    linear-gradient(var(--ts-grout) 1px, transparent 1px) 0 0 / 7px 7px,
+    conic-gradient(var(--ts-green) 0 25%, var(--ts-gold) 0 50%, var(--ts-terra) 0 75%, var(--ts-gold) 0) 0 0 / 14px 14px;
+  --ts-row: repeating-linear-gradient(90deg, var(--ts-green) 0 7px, transparent 7px 9px, var(--ts-gold) 9px 16px, transparent 16px 18px, var(--ts-terra) 18px 25px, transparent 25px 27px);
+  background:
+    radial-gradient(circle 1px, color-mix(in srgb, var(--ds-color-text) 10%, transparent) 98%, transparent) 0 0 / 9px 9px,
+    var(--ds-color-bg);
+}
+
+[data-ds-theme="tessera"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 150px; height: 7px; margin-top: 0.35em; background: var(--ts-row); }
+[data-ds-theme="tessera"] .ds-heading[data-size="2"],
+[data-ds-theme="tessera"] .ds-heading[data-size="1"] { font-family: var(--ds-font-display); text-transform: uppercase; letter-spacing: 0.12em; font-size: var(--ds-text-n1); color: var(--ts-green); }
+
+/* Gold smalti: accent buttons glint; solids get a faint tile grid. */
+[data-ds-theme="tessera"] .ds-button[data-variant="solid"] {
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 8px 8px;
+}
+[data-ds-theme="tessera"] .ds-button[data-tone="accent"][data-variant="solid"] {
+  background-image: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.45) 45%, transparent 60%), linear-gradient(90deg, rgba(0, 0, 0, 0.08) 1px, transparent 1px), linear-gradient(rgba(0, 0, 0, 0.08) 1px, transparent 1px);
+  background-size: 260% 100%, 8px 8px, 8px 8px;
+  background-position: 100% 0, 0 0, 0 0;
+  transition: background-position 600ms var(--ds-easing);
+}
+[data-ds-theme="tessera"] .ds-button[data-tone="accent"][data-variant="solid"]:hover:not(:disabled) { background-position: 0 0, 0 0, 0 0; }
+
+/* Panels framed in a band of tesserae. */
+[data-ds-theme="tessera"] .ds-card[data-variant="elevated"],
+[data-ds-theme="tessera"] .ds-dialog__panel { border: 7px solid transparent; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, var(--ts-tiles); background-origin: border-box; }
+[data-ds-theme="tessera"] .ds-card[data-variant="elevated"] { background-clip: padding-box, border-box, border-box, border-box; }
+[data-ds-theme="tessera"] .ds-card[data-variant="filled"] {
+  background:
+    linear-gradient(90deg, color-mix(in srgb, var(--ds-color-surface) 70%, transparent) 1px, transparent 1px) 0 0 / 12px 12px,
+    linear-gradient(color-mix(in srgb, var(--ds-color-surface) 70%, transparent) 1px, transparent 1px) 0 0 / 12px 12px,
+    var(--ds-color-surface-alt);
+}
+[data-ds-theme="tessera"] .ds-card[data-variant="outlined"] { border: 2px solid var(--ts-green); }
+
+/* Set-stone roundels. */
+[data-ds-theme="tessera"] .ds-avatar {
+  background: radial-gradient(circle, var(--ds-color-surface) 0 56%, transparent 57%), repeating-conic-gradient(var(--ts-green) 0 14deg, var(--ts-grout) 14deg 16deg, var(--ts-gold) 16deg 30deg, var(--ts-grout) 30deg 32deg, var(--ts-terra) 32deg 46deg, var(--ts-grout) 46deg 48deg);
+  color: var(--ds-color-text);
+}
+[data-ds-theme="tessera"] .ds-badge { border-radius: 2px; }
+
+[data-ds-theme="tessera"] .ds-divider { border: 0; height: 7px; background: var(--ts-row); }
+[data-ds-theme="tessera"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 5px; background: repeating-linear-gradient(90deg, var(--ts-gold) 0 5px, transparent 5px 7px); }
+[data-ds-theme="tessera"] .ds-progress { height: 12px; border-radius: 2px; }
+[data-ds-theme="tessera"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(90deg, var(--_tone) 0 10px, transparent 10px 12px); }
+[data-ds-theme="tessera"] .ds-spinner { border-style: dotted; border-width: 3px; }
+[data-ds-theme="tessera"] .ds-alert { border-left: 6px solid transparent; border-image: repeating-linear-gradient(180deg, var(--_tone) 0 6px, var(--ts-grout) 6px 8px) 0 0 0 6; }
+[data-ds-theme="tessera"] .ds-slider__control::-webkit-slider-thumb { border-radius: 3px; transform: rotate(45deg); }

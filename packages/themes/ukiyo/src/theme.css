@@ -1,0 +1,37 @@
+/* Ukiyo personality: woodblock print. Seigaiha wave scales, bokashi gradient fades, cartouche labels, wave-crest dividers. */
+
+[data-ds-theme="ukiyo"] {
+  --uk-blue: var(--ds-color-primary);
+  --uk-red: var(--ds-color-accent);
+  --uk-paper: var(--ds-color-surface-alt);
+  --uk-line: color-mix(in srgb, var(--uk-blue) 45%, var(--uk-paper));
+  --uk-scale: radial-gradient(circle at 50% 100%, var(--uk-paper) 0 2px, var(--uk-line) 2px 3px, var(--uk-paper) 3px 5.5px, var(--uk-line) 5.5px 6.5px, var(--uk-paper) 6.5px 9px, var(--uk-line) 9px 10px, var(--uk-paper) 10px 11px, var(--uk-line) 11px 12px, transparent 12.5px);
+  --uk-waves: var(--uk-scale) 0 0 / 24px 12px, var(--uk-scale) 12px 6px / 24px 12px, var(--uk-paper);
+  --uk-crest: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='12'><path d='M0 9c8 0 10-7 18-7 5 0 6 4 3 5-2 1-3-1-2-2M18 2c8 0 14 7 30 7' fill='none' stroke='%231d3f73' stroke-width='1.6' stroke-linecap='round'/></svg>");
+}
+[data-ds-theme="ukiyo"][data-ds-mode="dark"] { --uk-crest: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='12'><path d='M0 9c8 0 10-7 18-7 5 0 6 4 3 5-2 1-3-1-2-2M18 2c8 0 14 7 30 7' fill='none' stroke='%238fb4ee' stroke-width='1.6' stroke-linecap='round'/></svg>"); }
+
+[data-ds-theme="ukiyo"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 144px; height: 12px; margin-top: 0.3em; background: var(--uk-crest) 0 0 / 48px 12px repeat-x; }
+/* Small headings are printed in a cartouche. */
+[data-ds-theme="ukiyo"] .ds-heading[data-size="2"],
+[data-ds-theme="ukiyo"] .ds-heading[data-size="1"] { width: fit-content; padding: 2px 10px; border: 1px solid currentColor; outline: 1px solid currentColor; outline-offset: 2px; background: var(--ds-color-surface); font-size: var(--ds-text-n1); letter-spacing: 0.12em; color: var(--uk-blue); }
+
+/* Bokashi: color fades out of the top edge like hand-wiped ink. */
+[data-ds-theme="ukiyo"] .ds-button[data-variant="solid"] { background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.16), transparent 70%); }
+[data-ds-theme="ukiyo"] .ds-card[data-variant="elevated"],
+[data-ds-theme="ukiyo"] .ds-dialog__panel { background: linear-gradient(180deg, color-mix(in srgb, var(--uk-blue) 30%, var(--ds-color-surface)) 0, var(--ds-color-surface) 56px); }
+[data-ds-theme="ukiyo"] .ds-card[data-variant="filled"] { background: linear-gradient(var(--ds-color-surface-alt) 0 55%, transparent 100%), var(--uk-waves); }
+[data-ds-theme="ukiyo"] .ds-card[data-variant="outlined"] { border: 2px solid var(--uk-blue); }
+[data-ds-theme="ukiyo"] .ds-card[data-interactive]:hover { border-color: var(--uk-red); }
+
+/* Stamped wave medallions. */
+[data-ds-theme="ukiyo"] .ds-avatar { background: radial-gradient(circle, var(--ds-color-surface) 0 54%, var(--uk-blue) 55% 58%, transparent 59%), var(--uk-waves); color: var(--uk-blue); font-family: var(--ds-font-display); }
+[data-ds-theme="ukiyo"] .ds-badge[data-variant="solid"] { border-radius: 2px; }
+
+[data-ds-theme="ukiyo"] .ds-divider { border: 0; height: 12px; background: var(--uk-crest) 0 0 / 48px 12px repeat-x; }
+[data-ds-theme="ukiyo"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { background: var(--uk-red); height: 3px; }
+[data-ds-theme="ukiyo"] .ds-progress { height: 10px; border-radius: 2px; }
+[data-ds-theme="ukiyo"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, color-mix(in srgb, var(--_tone) 35%, transparent), var(--_tone) 60%); }
+[data-ds-theme="ukiyo"] .ds-alert { border-width: 0; border-top: 3px solid var(--_tone); border-radius: 0; background: linear-gradient(180deg, color-mix(in srgb, var(--_tone) 16%, var(--ds-color-surface)), var(--ds-color-surface)); }
+[data-ds-theme="ukiyo"] .ds-switch__track[data-state="on"] { background: var(--uk-red); border-color: var(--uk-red); }
+[data-ds-theme="ukiyo"] .ds-tooltip__content { border-radius: 0; }

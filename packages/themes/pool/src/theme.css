@@ -1,0 +1,49 @@
+/* Pool personality: swimming pool. Aqua tiles, lane-rope dividers, depth-marker badges, caustic light, a ring-buoy spinner. */
+
+[data-ds-theme="pool"] {
+  --po-aqua: var(--ds-color-primary);
+  --po-red: var(--ds-color-accent);
+  --po-tiles:
+    linear-gradient(color-mix(in srgb, var(--po-aqua) 12%, transparent) 1px, transparent 1px) 0 0 / 18px 18px,
+    linear-gradient(90deg, color-mix(in srgb, var(--po-aqua) 12%, transparent) 1px, transparent 1px) 0 0 / 18px 18px;
+  --po-rope: repeating-linear-gradient(90deg, var(--po-red) 0 13px, transparent 13px 15px, #ffffff 15px 28px, transparent 28px 30px, var(--po-aqua) 30px 43px, transparent 43px 45px, #ffffff 45px 58px, transparent 58px 60px);
+  --po-caustic:
+    radial-gradient(ellipse 34px 18px at 20% 30%, color-mix(in srgb, var(--po-aqua) 22%, transparent), transparent 70%) 0 0 / 120px 90px,
+    radial-gradient(ellipse 26px 14px at 70% 70%, color-mix(in srgb, #ffffff 40%, transparent), transparent 70%) 0 0 / 90px 70px;
+  background: var(--po-tiles), var(--ds-color-bg);
+}
+
+[data-ds-theme="pool"] .ds-heading[data-size="6"],
+[data-ds-theme="pool"] .ds-heading[data-size="5"] { text-transform: uppercase; line-height: 1.02; color: var(--po-aqua); }
+[data-ds-theme="pool"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 180px; height: 10px; margin-top: 0.4em; border-radius: 5px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.5), transparent 60%), var(--po-rope); }
+[data-ds-theme="pool"] .ds-heading[data-size="2"],
+[data-ds-theme="pool"] .ds-heading[data-size="1"] { font-family: var(--ds-font-mono); font-size: var(--ds-text-n1); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ds-color-text-muted); }
+
+[data-ds-theme="pool"] .ds-button[data-variant="solid"] { background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.24), transparent 55%); }
+
+/* Caustic light ripples over cards. */
+[data-ds-theme="pool"] .ds-card { position: relative; overflow: hidden; }
+[data-ds-theme="pool"] .ds-card::after { content: ""; position: absolute; inset: 0; background: var(--po-caustic); opacity: 0; transition: opacity var(--ds-duration-slow) var(--ds-easing); pointer-events: none; }
+[data-ds-theme="pool"] .ds-card[data-variant="elevated"]:hover::after,
+[data-ds-theme="pool"] .ds-card[data-interactive]:hover::after { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { [data-ds-theme="pool"] .ds-card:hover::after { animation: po-caustic 5s linear infinite; } }
+@keyframes po-caustic { to { background-position: 120px 45px, -90px 70px; } }
+[data-ds-theme="pool"] .ds-card[data-variant="filled"] { background: var(--po-tiles), var(--ds-color-surface-alt); }
+[data-ds-theme="pool"] .ds-card[data-variant="outlined"] { border: 2px solid var(--po-aqua); }
+
+/* Tiled depth markers. */
+[data-ds-theme="pool"] .ds-badge { border-radius: 3px; font-family: var(--ds-font-display); font-weight: 800; letter-spacing: 0.06em; }
+[data-ds-theme="pool"] .ds-badge[data-variant="outline"],
+[data-ds-theme="pool"] .ds-badge[data-variant="soft"] { background: linear-gradient(color-mix(in srgb, var(--_tone) 18%, transparent) 1px, transparent 1px) 0 0 / 8px 8px, linear-gradient(90deg, color-mix(in srgb, var(--_tone) 18%, transparent) 1px, transparent 1px) 0 0 / 8px 8px, var(--ds-color-surface); }
+[data-ds-theme="pool"] .ds-avatar { box-shadow: 0 0 0 3px var(--ds-color-surface), 0 0 0 6px var(--po-red); background: color-mix(in srgb, var(--po-aqua) 16%, var(--ds-color-surface)); color: var(--po-aqua); font-family: var(--ds-font-display); font-weight: 800; }
+
+[data-ds-theme="pool"] .ds-divider { border: 0; height: 10px; border-radius: 5px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.45), transparent 60%), var(--po-rope); }
+[data-ds-theme="pool"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 2px; background: var(--po-rope); }
+[data-ds-theme="pool"] .ds-progress { height: 12px; }
+[data-ds-theme="pool"] .ds-progress__bar { background: repeating-linear-gradient(90deg, var(--_tone) 0 20px, color-mix(in srgb, var(--_tone) 72%, #ffffff) 20px 24px); }
+
+/* Ring buoy. */
+[data-ds-theme="pool"] .ds-spinner { border: 0; background: conic-gradient(var(--po-red) 0 25%, #ffffff 0 50%, var(--po-red) 0 75%, #ffffff 0); -webkit-mask: radial-gradient(circle, transparent 0 34%, #000 36%); mask: radial-gradient(circle, transparent 0 34%, #000 36%); animation-duration: 1.4s; }
+[data-ds-theme="pool"] .ds-alert { border-radius: 12px; }
+[data-ds-theme="pool"] .ds-input,
+[data-ds-theme="pool"] .ds-select__control { border-radius: 12px; }

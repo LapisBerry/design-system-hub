@@ -1,0 +1,42 @@
+/* Varsity personality: letterman jacket. Chenille headings, felt-patch badges and avatars, rib-knit cuffs, collar stripes. */
+
+[data-ds-theme="varsity"] {
+  --vs-maroon: var(--ds-color-primary);
+  --vs-gold: var(--ds-color-accent);
+  --vs-rib: repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.16) 0 2px, transparent 2px 5px);
+  --vs-stripes: linear-gradient(var(--vs-maroon) 0 4px, var(--vs-gold) 4px 8px, var(--vs-maroon) 8px 10px, var(--vs-gold) 10px 14px, var(--vs-maroon) 14px);
+  background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--ds-color-text) 2.5%, transparent) 0 2px, transparent 2px 4px), var(--ds-color-bg);
+}
+
+/* Chenille letters: felt outline and a soft fuzz. */
+[data-ds-theme="varsity"] .ds-heading[data-size="6"],
+[data-ds-theme="varsity"] .ds-heading[data-size="5"] {
+  color: var(--vs-maroon);
+  text-shadow: 0 0 1px var(--vs-maroon), 2px 0 0 var(--vs-gold), -2px 0 0 var(--vs-gold), 0 2px 0 var(--vs-gold), 0 -2px 0 var(--vs-gold), 2px 2px 0 var(--vs-gold), -2px -2px 0 var(--vs-gold), 2px -2px 0 var(--vs-gold), -2px 2px 0 var(--vs-gold), 4px 4px 0 var(--ds-color-text);
+  line-height: 1.1;
+}
+[data-ds-theme="varsity"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 160px; height: 18px; margin-top: 0.4em; background: var(--vs-stripes); }
+[data-ds-theme="varsity"] .ds-heading[data-size="2"],
+[data-ds-theme="varsity"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 700; text-transform: uppercase; letter-spacing: 0.14em; font-size: var(--ds-text-n1); color: var(--vs-maroon); }
+
+/* Tackle-twill buttons: a second contrast outline inside. */
+[data-ds-theme="varsity"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 3px var(--_tone), inset 0 0 0 5px color-mix(in srgb, var(--vs-gold) 80%, transparent); }
+[data-ds-theme="varsity"] .ds-button[data-tone="accent"][data-variant="solid"] { box-shadow: inset 0 0 0 3px var(--_tone), inset 0 0 0 5px color-mix(in srgb, var(--vs-maroon) 70%, transparent); }
+
+/* Raised cards wear a rib-knit cuff. */
+[data-ds-theme="varsity"] .ds-card[data-variant="elevated"],
+[data-ds-theme="varsity"] .ds-dialog__panel { border-top: 16px solid transparent; background: var(--vs-rib) 0 0 / 100% 16px no-repeat border-box, var(--vs-stripes) 0 0 / 100% 16px no-repeat border-box, var(--ds-color-surface) padding-box; }
+[data-ds-theme="varsity"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--ds-color-text) 4%, transparent) 0 2px, transparent 2px 4px), var(--ds-color-surface-alt); }
+[data-ds-theme="varsity"] .ds-card[data-variant="outlined"] { border: 2px solid var(--vs-maroon); outline: 2px solid var(--vs-gold); outline-offset: -6px; }
+
+/* Felt patches. */
+[data-ds-theme="varsity"] .ds-avatar { background: var(--vs-maroon); color: var(--ds-color-on-primary); font-family: var(--ds-font-display); box-shadow: inset 0 0 0 3px var(--vs-gold), inset 0 0 0 5px var(--vs-maroon); }
+[data-ds-theme="varsity"] .ds-avatar:nth-child(even) { background: var(--vs-gold); color: var(--ds-color-on-accent); box-shadow: inset 0 0 0 3px var(--vs-maroon), inset 0 0 0 5px var(--vs-gold); }
+[data-ds-theme="varsity"] .ds-badge { border-radius: 999px; box-shadow: 0 0 0 2px var(--ds-color-surface), 0 0 0 3.5px var(--_tone); }
+
+[data-ds-theme="varsity"] .ds-divider { border: 0; height: 10px; background: linear-gradient(var(--vs-maroon) 0 3px, var(--vs-gold) 3px 7px, var(--vs-maroon) 7px); }
+[data-ds-theme="varsity"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 6px; background: linear-gradient(var(--vs-maroon) 0 2px, var(--vs-gold) 2px 4px, var(--vs-maroon) 4px); }
+[data-ds-theme="varsity"] .ds-progress { height: 14px; }
+[data-ds-theme="varsity"] .ds-progress__bar { background: var(--vs-rib), var(--_tone); }
+[data-ds-theme="varsity"] .ds-switch__track[data-state="on"] { background: var(--vs-rib), var(--vs-maroon); }
+[data-ds-theme="varsity"] .ds-alert { border-width: 2px; border-color: var(--_tone); }
