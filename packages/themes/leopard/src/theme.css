@@ -1,0 +1,29 @@
+/* Leopard personality: animal print fashion: leopard rosettes, patent, gold. */
+
+[data-ds-theme="leopard"] {
+  --lp-spots: radial-gradient(ellipse 7px 6px at 25% 30%, #c98a3a 40%, #2a1a0e 46% 70%, transparent 74%) 0 0 / 44px 40px, radial-gradient(ellipse 6px 7px at 75% 70%, #c98a3a 40%, #2a1a0e 46% 70%, transparent 74%) 0 0 / 44px 40px, radial-gradient(ellipse 3px 4px at 55% 25%, #2a1a0e 90%, transparent) 0 0 / 44px 40px, radial-gradient(ellipse 4px 3px at 15% 80%, #2a1a0e 90%, transparent) 0 0 / 44px 40px, #e7b46a;
+  --lp-gold: linear-gradient(135deg, #b8862b, #f5dc96 40%, #c99a3a 60%, #f0d080);
+  background: var(--ds-color-bg);
+}
+
+[data-ds-theme="leopard"] .ds-heading[data-size="6"],
+[data-ds-theme="leopard"] .ds-heading[data-size="5"] { font-weight: 700; letter-spacing: -0.01em; }
+
+[data-ds-theme="leopard"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface) 86%, transparent) 0 0) 16px 16px / calc(100% - 32px) calc(100% - 32px) no-repeat, var(--lp-spots); }
+[data-ds-theme="leopard"] .ds-card[data-variant="elevated"] { border-top: 3px solid transparent; border-image: var(--lp-gold) 3; }
+
+[data-ds-theme="leopard"] .ds-avatar { background: radial-gradient(circle, #3d2314 0 64%, transparent 65%), var(--lp-spots); background-size: 100% 100%, 22px 20px, 22px 20px, 22px 20px, 22px 20px, auto; color: #f5dc96; font-family: var(--ds-font-display); font-weight: 700; }
+
+[data-ds-theme="leopard"] .ds-button[data-variant="solid"][data-tone="primary"] { background-image: linear-gradient(rgba(255, 255, 255, 0.28), transparent 45%, rgba(255, 255, 255, 0.06) 55%, transparent); box-shadow: inset 0 0 0 1px #e2a03f; }
+[data-ds-theme="leopard"] .ds-button { letter-spacing: 0.14em; }
+
+[data-ds-theme="leopard"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 7px 4px, transparent 50%, #c99a3a 56% 92%, transparent 96%) 0 50% / 12px 10px repeat-x, radial-gradient(ellipse 4px 6px, transparent 40%, #f0d080 50% 90%, transparent 94%) 6px 50% / 12px 10px repeat-x; }
+[data-ds-theme="leopard"] .ds-badge { border-radius: 2px; }
+[data-ds-theme="leopard"] .ds-badge[data-variant="solid"][data-tone="accent"] { background: var(--lp-gold) !important; }
+[data-ds-theme="leopard"] .ds-progress { height: 6px; border-radius: 0; }
+[data-ds-theme="leopard"] .ds-progress__bar { border-radius: 0; background: var(--lp-gold); }
+[data-ds-theme="leopard"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; background: var(--lp-gold); }
+[data-ds-theme="leopard"] .ds-switch__thumb { background: var(--lp-gold) !important; }
+[data-ds-theme="leopard"] .ds-input,
+[data-ds-theme="leopard"] .ds-select__control,
+[data-ds-theme="leopard"] .ds-textarea { border-width: 0 0 1px; border-radius: 0; background: transparent; }

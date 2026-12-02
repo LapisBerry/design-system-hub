@@ -1,0 +1,21 @@
+/* Kaleido personality: kaleidoscopes: mirrored discs, reflected triangles. */
+
+[data-ds-theme="kaleido"] { --kd-disc: conic-gradient(from 0deg, #6a00f4 0 30deg, #ff006e 30deg 60deg, #ffbe0b 60deg 90deg, #ff006e 90deg 120deg, #6a00f4 120deg 150deg, #3a86ff 150deg 180deg, #6a00f4 180deg 210deg, #ff006e 210deg 240deg, #ffbe0b 240deg 270deg, #ff006e 270deg 300deg, #6a00f4 300deg 330deg, #3a86ff 330deg 360deg); background: var(--ds-color-bg); }
+
+[data-ds-theme="kaleido"] .ds-heading[data-size="6"],
+[data-ds-theme="kaleido"] .ds-heading[data-size="5"] { background: linear-gradient(90deg, #6a00f4, #ff006e 50%, #e07b00); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+[data-ds-theme="kaleido"] .ds-avatar { background: radial-gradient(circle, #ffffff 0 22%, transparent 24%), radial-gradient(circle, transparent 0 58%, rgba(255, 255, 255, 0.6) 60% 62%, transparent 64%), var(--kd-disc); color: #1f1430; font-family: var(--ds-font-display); }
+[data-ds-theme="kaleido"] .ds-avatar > span { font-size: calc(var(--_s) * 0.3); }
+
+[data-ds-theme="kaleido"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 82%, transparent) 0 0), conic-gradient(from 30deg at 50% 50%, #6a00f4 0 60deg, #ff006e 0 120deg, #ffbe0b 0 180deg, #6a00f4 0 240deg, #ff006e 0 300deg, #3a86ff 0) 0 0 / 40px 40px; }
+[data-ds-theme="kaleido"] .ds-card[data-variant="elevated"] { border: 8px solid transparent; background: linear-gradient(var(--ds-color-surface) 0 0) padding-box, conic-gradient(from 45deg, #6a00f4 0 25%, #ff006e 0 50%, #6a00f4 0 75%, #ff006e 0) 0 0 / 16px 16px border-box; }
+
+[data-ds-theme="kaleido"] .ds-divider { border: 0; height: 12px; background: linear-gradient(135deg, #6a00f4 25%, transparent 25%) 0 0 / 16px 12px repeat-x, linear-gradient(225deg, #6a00f4 25%, transparent 25%) 0 0 / 16px 12px repeat-x, linear-gradient(45deg, #ff006e 25%, transparent 25%) 0 0 / 16px 12px repeat-x, linear-gradient(-45deg, #ff006e 25%, transparent 25%) 0 0 / 16px 12px repeat-x; }
+[data-ds-theme="kaleido"] .ds-spinner { border: 0; background: var(--kd-disc); -webkit-mask: radial-gradient(circle, transparent 0 30%, #000 32%); mask: radial-gradient(circle, transparent 0 30%, #000 32%); }
+[data-ds-theme="kaleido"] .ds-progress { height: 12px; background: var(--ds-color-surface-alt); }
+[data-ds-theme="kaleido"] .ds-progress__bar { background: linear-gradient(90deg, #6a00f4, #ff006e, #ffbe0b, #3a86ff); }
+[data-ds-theme="kaleido"] .ds-button { border-radius: 999px; font-family: var(--ds-font-display); font-weight: 400; }
+[data-ds-theme="kaleido"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="kaleido"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 4px; background: linear-gradient(90deg, #6a00f4, #ff006e, #ffbe0b); }
+[data-ds-theme="kaleido"] .ds-switch__thumb { background: radial-gradient(circle, #ffffff 0 30%, transparent 34%), var(--kd-disc) !important; }

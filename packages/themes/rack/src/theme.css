@@ -1,0 +1,23 @@
+/* Rack personality: server racks: mounting ears, vent grilles, status LEDs. */
+
+[data-ds-theme="rack"] { background: linear-gradient(90deg, #1a1f26 0 14px, transparent 14px calc(100% - 14px), #1a1f26 0), var(--ds-color-bg); }
+@keyframes rack-blink { 0%, 60% { opacity: 1; } 61%, 100% { opacity: 0.2; } }
+
+[data-ds-theme="rack"] .ds-card[data-variant="elevated"] { border: 0; border-left: 16px solid transparent; border-right: 16px solid transparent; background: linear-gradient(var(--ds-color-surface) 0 0) padding-box, radial-gradient(circle 2.5px, #0b0e12 90%, transparent) 0 0 / 16px 22px, linear-gradient(#3a434e, #2a323b) border-box; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), var(--ds-shadow-md); }
+[data-ds-theme="rack"] .ds-card[data-variant="filled"] { background: radial-gradient(circle 2px, #0b0e12 90%, transparent) 0 0 / 7px 7px, #222a33; }
+
+[data-ds-theme="rack"] .ds-avatar { position: relative; overflow: visible; border-radius: 3px; background: repeating-linear-gradient(transparent 0 3px, rgba(0, 0, 0, 0.4) 3px 4px), linear-gradient(#3a434e, #262d35); color: #e8edf2; font-family: var(--ds-font-display); font-weight: 700; box-shadow: inset 0 0 0 1px #5a6573; }
+[data-ds-theme="rack"] .ds-avatar::after { content: ""; position: absolute; right: 4px; bottom: 4px; width: 5px; height: 5px; border-radius: 50%; background: #39d353; box-shadow: 0 0 4px #39d353; animation: rack-blink 0.9s steps(1) infinite; }
+
+[data-ds-theme="rack"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); }
+[data-ds-theme="rack"] .ds-badge::before { content: ""; width: 6px; height: 6px; margin-right: 5px; border-radius: 50%; background: currentColor; box-shadow: 0 0 4px currentColor; display: inline-block; }
+
+[data-ds-theme="rack"] .ds-divider { border: 0; height: 14px; background: linear-gradient(#39d353 0 0) 0 1px / 100% 2px no-repeat, linear-gradient(#5ab0ff 0 0) 0 5px / 100% 2px no-repeat, linear-gradient(#ffb020 0 0) 0 9px / 100% 2px no-repeat, linear-gradient(#ff6b6b 0 0) 0 13px / 100% 1px no-repeat; opacity: 0.75; border-radius: 2px; }
+[data-ds-theme="rack"] .ds-progress { height: 10px; border-radius: 0; background: linear-gradient(90deg, transparent 0 7px, #0b0e12 7px 10px) 0 0 / 10px 100%, #232a32; }
+[data-ds-theme="rack"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, transparent 0 7px, #0b0e12 7px 10px) 0 0 / 10px 100%, var(--_tone); box-shadow: 0 0 8px -1px var(--_tone); }
+[data-ds-theme="rack"] .ds-button { border-radius: 2px; font-family: var(--ds-font-display); }
+[data-ds-theme="rack"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); }
+[data-ds-theme="rack"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; box-shadow: 0 0 6px var(--ds-color-primary); }
+[data-ds-theme="rack"] .ds-input,
+[data-ds-theme="rack"] .ds-select__control,
+[data-ds-theme="rack"] .ds-textarea { border-radius: 2px; background: #0b0e12; font-family: var(--ds-font-display); }

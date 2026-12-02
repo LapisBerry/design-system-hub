@@ -1,0 +1,27 @@
+/* QR personality: qR codes: finder squares, module tiles, timing patterns. */
+
+[data-ds-theme="qr"] {
+  background: var(--ds-color-bg);
+}
+
+[data-ds-theme="qr"] .ds-card[data-variant="elevated"] { position: relative; border: 2px solid #111111; padding-top: calc(var(--ds-space-6) + 18px); }
+[data-ds-theme="qr"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: 8px; left: 8px; width: 22px; height: 22px; background: linear-gradient(#111 0 0) 50% 50% / 42% 42% no-repeat, linear-gradient(#fff 0 0) 50% 50% / 72% 72% no-repeat, #111; }
+[data-ds-theme="qr"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; top: 8px; right: 8px; width: 22px; height: 22px; background: linear-gradient(#111 0 0) 50% 50% / 42% 42% no-repeat, linear-gradient(#fff 0 0) 50% 50% / 72% 72% no-repeat, #111; }
+[data-ds-theme="qr"] .ds-card[data-variant="filled"] { background: linear-gradient(rgba(242, 242, 242, 0.9) 0 0), conic-gradient(#111 0 25%, transparent 0 50%, #111 0 75%, transparent 0) 0 0 / 12px 12px, #ffffff; }
+
+[data-ds-theme="qr"] .ds-avatar { border-radius: 0; background: linear-gradient(#ffffff 0 0) 50% 50% / 64% 44% no-repeat, conic-gradient(#111 0 25%, #fff 0 50%, #111 0 75%, #fff 0) 0 0 / 25% 25%, conic-gradient(#fff 0 25%, #111 0 50%, #fff 0 75%, #111 0) 12.5% 0 / 37.5% 37.5%; color: #111111; font-family: var(--ds-font-display); box-shadow: 0 0 0 2px #111111; }
+
+[data-ds-theme="qr"] .ds-divider { border: 0; height: 6px; background: linear-gradient(90deg, #111 50%, transparent 50%) 0 0 / 12px 6px repeat-x; }
+[data-ds-theme="qr"] .ds-progress { height: 12px; border-radius: 0; background: #ffffff; box-shadow: inset 0 0 0 2px #111111; padding: 3px; }
+[data-ds-theme="qr"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, var(--_tone) 0 6px, transparent 6px) 0 0 / 8px 100%; }
+[data-ds-theme="qr"] .ds-badge { border-radius: 0; font-family: var(--ds-font-display); }
+[data-ds-theme="qr"] .ds-badge::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 5px; box-shadow: 0 0 0 1.5px currentColor; background: radial-gradient(currentColor 0 0) 50% 50% / 2px 2px no-repeat; }
+[data-ds-theme="qr"] .ds-button { border-radius: 0; font-family: var(--ds-font-display); }
+[data-ds-theme="qr"] .ds-button[data-variant="solid"] { box-shadow: 4px 4px 0 var(--ds-color-accent); }
+[data-ds-theme="qr"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); }
+[data-ds-theme="qr"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: linear-gradient(90deg, #111 50%, transparent 50%) 0 0 / 8px 4px; }
+[data-ds-theme="qr"] .ds-switch__track,
+[data-ds-theme="qr"] .ds-switch__thumb { border-radius: 0; }
+[data-ds-theme="qr"] .ds-input,
+[data-ds-theme="qr"] .ds-select__control,
+[data-ds-theme="qr"] .ds-textarea { border-radius: 0; border-width: 2px; border-color: #111111; }

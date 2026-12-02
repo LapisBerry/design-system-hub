@@ -1,0 +1,29 @@
+/* Gumball personality: gumball machines: glass globes, glossy candy balls. */
+
+[data-ds-theme="gumball"] {
+  --gb: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.85) 0 12%, transparent 30%);
+  background: var(--gb) 6% 12% / 22px 22px no-repeat, radial-gradient(circle closest-side, #ffb703 92%, transparent) 6% 12% / 22px 22px no-repeat, var(--gb) 92% 22% / 18px 18px no-repeat, radial-gradient(circle closest-side, #1e88e5 92%, transparent) 92% 22% / 18px 18px no-repeat, var(--gb) 84% 88% / 26px 26px no-repeat, radial-gradient(circle closest-side, #43aa8b 92%, transparent) 84% 88% / 26px 26px no-repeat, var(--gb) 14% 90% / 16px 16px no-repeat, radial-gradient(circle closest-side, #d81b55 92%, transparent) 14% 90% / 16px 16px no-repeat, var(--ds-color-bg);
+}
+
+[data-ds-theme="gumball"] .ds-heading[data-size="6"],
+[data-ds-theme="gumball"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="gumball"] .ds-card[data-variant="elevated"] { border-radius: 48% 48% 14px 14px / 56px 56px 14px 14px; padding-top: calc(var(--ds-space-6) + 18px); border: 3px solid rgba(255, 255, 255, 0.9); border-bottom: 14px solid var(--ds-color-primary); background: radial-gradient(ellipse 30% 20% at 25% 12%, rgba(255, 255, 255, 0.9), transparent), linear-gradient(160deg, rgba(30, 136, 229, 0.06), transparent 50%), var(--ds-color-surface); box-shadow: 0 0 0 1px var(--ds-color-border), var(--ds-shadow-md); }
+[data-ds-theme="gumball"] .ds-card[data-variant="filled"] { background: var(--gb) 0 0 / 28px 28px, radial-gradient(circle, rgba(216, 27, 85, 0.18) 0 44%, transparent 47%) 0 0 / 28px 28px, var(--ds-color-surface-alt); }
+
+[data-ds-theme="gumball"] .ds-avatar { background: var(--gb), radial-gradient(circle at 60% 70%, rgba(0, 0, 0, 0.18), transparent 65%), var(--ds-color-primary); color: #ffffff; font-family: var(--ds-font-display); }
+[data-ds-theme="gumball"] .ds-avatar:nth-child(4n+2) { background: var(--gb), radial-gradient(circle at 60% 70%, rgba(0, 0, 0, 0.18), transparent 65%), #1e88e5; }
+[data-ds-theme="gumball"] .ds-avatar:nth-child(4n+3) { background: var(--gb), radial-gradient(circle at 60% 70%, rgba(0, 0, 0, 0.18), transparent 65%), #ffb703; color: #26141c; }
+[data-ds-theme="gumball"] .ds-avatar:nth-child(4n) { background: var(--gb), radial-gradient(circle at 60% 70%, rgba(0, 0, 0, 0.18), transparent 65%), #2e8a6b; }
+
+[data-ds-theme="gumball"] .ds-button { border-radius: 999px; font-family: var(--ds-font-display); font-weight: 400; letter-spacing: 0.06em; }
+[data-ds-theme="gumball"] .ds-button[data-variant="solid"] { box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.2), inset 0 3px 0 rgba(255, 255, 255, 0.3); }
+
+[data-ds-theme="gumball"] .ds-divider { border: 0; height: 12px; border-radius: 6px; background: linear-gradient(#26141c 0 0) 50% 50% / 40px 3px no-repeat, linear-gradient(#e8e8ec, #a5a6ad 50%, #e8e8ec); }
+[data-ds-theme="gumball"] .ds-progress { height: 16px; background: var(--ds-color-surface-alt); box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.15); }
+[data-ds-theme="gumball"] .ds-progress__bar { background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.7) 0 10%, transparent 30%) 0 0 / 16px 16px, radial-gradient(circle, var(--_tone) 0 46%, transparent 50%) 0 0 / 16px 16px; }
+[data-ds-theme="gumball"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="gumball"] .ds-switch__thumb { background: var(--gb), #ffffff !important; }
+[data-ds-theme="gumball"] .ds-input,
+[data-ds-theme="gumball"] .ds-select__control,
+[data-ds-theme="gumball"] .ds-textarea { border-radius: 16px; border-width: 2px; }

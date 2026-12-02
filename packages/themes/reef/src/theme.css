@@ -1,0 +1,23 @@
+/* Reef personality: coral reefs: caustics, anemones, coral branches. */
+
+[data-ds-theme="reef"] { background: radial-gradient(ellipse 60px 30px at 20% 30%, transparent 70%, rgba(15, 118, 110, 0.07) 80%, transparent 90%) 0 0 / 160px 110px, radial-gradient(ellipse 50px 40px at 70% 70%, transparent 70%, rgba(15, 118, 110, 0.06) 80%, transparent 90%) 0 0 / 140px 130px, linear-gradient(rgba(15, 118, 110, 0.06), transparent 50%), var(--ds-color-bg); }
+
+[data-ds-theme="reef"] .ds-heading[data-size="6"],
+[data-ds-theme="reef"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="reef"] .ds-avatar { background: radial-gradient(circle, var(--ds-color-accent) 0 52%, transparent 54%), repeating-conic-gradient(#f9a8d4 0 9deg, #ec4899 9deg 18deg); color: #ffffff; font-family: var(--ds-font-display); -webkit-mask: radial-gradient(circle, #000 0 62%, transparent 63%), repeating-conic-gradient(#000 0 9deg, transparent 9deg 18deg); mask: radial-gradient(circle, #000 0 62%, transparent 63%), repeating-conic-gradient(#000 0 9deg, transparent 9deg 18deg); }
+[data-ds-theme="reef"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, var(--ds-color-primary) 0 52%, transparent 54%), repeating-conic-gradient(#5eead4 0 9deg, #0f766e 9deg 18deg); }
+
+[data-ds-theme="reef"] .ds-card[data-variant="elevated"] { position: relative; overflow: hidden; }
+[data-ds-theme="reef"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; right: -6px; bottom: -6px; width: 70px; height: 70px; background: radial-gradient(circle 8px at 30% 20%, #f472b6 96%, transparent), radial-gradient(circle 7px at 70% 30%, #f472b6 96%, transparent), radial-gradient(circle 6px at 52% 8%, #f472b6 96%, transparent), linear-gradient(60deg, transparent 46%, #ec4899 46% 56%, transparent 56%) 0 0 / 50% 100% no-repeat, linear-gradient(-60deg, transparent 46%, #ec4899 46% 56%, transparent 56%) 100% 0 / 50% 100% no-repeat, linear-gradient(90deg, transparent 44%, #ec4899 44% 56%, transparent 56%) 0 40% / 100% 60% no-repeat; opacity: 0.55; }
+[data-ds-theme="reef"] .ds-card[data-variant="filled"] { background: repeating-radial-gradient(ellipse 120% 40% at 50% 120%, transparent 0 10px, rgba(180, 120, 80, 0.1) 10px 12px), #f8e2c8; }
+
+[data-ds-theme="reef"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 50% 100% at 50% 100%, transparent 60%, color-mix(in srgb, var(--ds-color-primary) 40%, transparent) 64% 80%, transparent 84%) 0 0 / 24px 10px repeat-x; }
+[data-ds-theme="reef"] .ds-progress { height: 12px; background: color-mix(in srgb, var(--ds-color-primary) 12%, var(--ds-color-surface)); }
+[data-ds-theme="reef"] .ds-progress__bar { background: radial-gradient(circle 2.5px, transparent 60%, rgba(255, 255, 255, 0.8) 70% 100%, transparent) 0 0 / 14px 12px, var(--_tone); }
+[data-ds-theme="reef"] .ds-button { border-radius: 999px; font-family: var(--ds-font-display); font-weight: 400; }
+[data-ds-theme="reef"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="reef"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 4px; background: var(--ds-color-accent); }
+[data-ds-theme="reef"] .ds-input,
+[data-ds-theme="reef"] .ds-select__control,
+[data-ds-theme="reef"] .ds-textarea { border-radius: 14px; }

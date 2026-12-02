@@ -195,6 +195,38 @@ import { morse } from "@dsh/theme-morse";
 import { exam } from "@dsh/theme-exam";
 import { viewfinder } from "@dsh/theme-viewfinder";
 import { alchemy } from "@dsh/theme-alchemy";
+import { jingle } from "@dsh/theme-jingle";
+import { pulp } from "@dsh/theme-pulp";
+import { quilling } from "@dsh/theme-quilling";
+import { gumball } from "@dsh/theme-gumball";
+import { scratch } from "@dsh/theme-scratch";
+import { floppy } from "@dsh/theme-floppy";
+import { clapper } from "@dsh/theme-clapper";
+import { testcard } from "@dsh/theme-testcard";
+import { pennant } from "@dsh/theme-pennant";
+import { reef } from "@dsh/theme-reef";
+import { seaglass } from "@dsh/theme-seaglass";
+import { leopard } from "@dsh/theme-leopard";
+import { obsidian } from "@dsh/theme-obsidian";
+import { macrame } from "@dsh/theme-macrame";
+import { fuse } from "@dsh/theme-fuse";
+import { apothecary } from "@dsh/theme-apothecary";
+import { firehouse } from "@dsh/theme-firehouse";
+import { aisle } from "@dsh/theme-aisle";
+import { pegboard } from "@dsh/theme-pegboard";
+import { streamline } from "@dsh/theme-streamline";
+import { grunge } from "@dsh/theme-grunge";
+import { rattan } from "@dsh/theme-rattan";
+import { plasma } from "@dsh/theme-plasma";
+import { kaleido } from "@dsh/theme-kaleido";
+import { sparkler } from "@dsh/theme-sparkler";
+import { breadboard } from "@dsh/theme-breadboard";
+import { rack } from "@dsh/theme-rack";
+import { filament } from "@dsh/theme-filament";
+import { qr } from "@dsh/theme-qr";
+import { corduroy } from "@dsh/theme-corduroy";
+import { cocoa } from "@dsh/theme-cocoa";
+import { lowpoly } from "@dsh/theme-lowpoly";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -213,6 +245,9 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   agit, copier, portolan, glasshouse, rouge, score, disco, dossier, triplicate, whiteboard, seal, rune,
   links, piste, tackle, alley, silks, fresco, cave, impasto, fizz, suds, motel, exhibit,
   domino, wrap, camo, rain, morse, exam, viewfinder, alchemy,
+  jingle, pulp, quilling, gumball, scratch, floppy, clapper, testcard, pennant, reef, seaglass, leopard,
+  obsidian, macrame, fuse, apothecary, firehouse, aisle, pegboard, streamline, grunge, rattan, plasma, kaleido,
+  sparkler, breadboard, rack, filament, qr, corduroy, cocoa, lowpoly,
 ];
 let failures = 0;
 

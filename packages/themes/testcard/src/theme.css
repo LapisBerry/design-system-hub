@@ -1,0 +1,26 @@
+/* Testcard personality: test cards: colour bars, convergence grids, step wedges. */
+
+[data-ds-theme="testcard"] {
+  --tc-bars: linear-gradient(90deg, #c0c0c0 0 14.28%, #c0c000 0 28.57%, #00c0c0 0 42.85%, #00c000 0 57.14%, #c000c0 0 71.42%, #c00000 0 85.71%, #0000c0 0);
+  background: var(--ds-color-bg);
+}
+
+[data-ds-theme="testcard"] .ds-heading[data-size="6"],
+[data-ds-theme="testcard"] .ds-heading[data-size="5"] { font-weight: 900; }
+
+[data-ds-theme="testcard"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at 50% 50%, transparent 0 38%, rgba(242, 242, 242, 0.12) 38.5% 39.5%, transparent 40%), linear-gradient(90deg, rgba(242, 242, 242, 0.08) 0 1px, transparent 1px) 0 0 / 28px 28px, linear-gradient(rgba(242, 242, 242, 0.08) 0 1px, transparent 1px) 0 0 / 28px 28px, var(--ds-color-surface); border: 1px solid #333333; }
+[data-ds-theme="testcard"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, #111 0 16.6%, #333 0 33.3%, #555 0 50%, #777 0 66.6%, #999 0 83.3%, #bbb 0) 0 100% / 100% 10px no-repeat, var(--ds-color-surface-alt); }
+
+[data-ds-theme="testcard"] .ds-avatar { background: linear-gradient(#f2f2f2 0 0) 50% 50% / 100% 1px no-repeat, linear-gradient(#f2f2f2 0 0) 50% 50% / 1px 100% no-repeat, radial-gradient(circle, transparent 0 62%, #f2f2f2 64% 67%, transparent 69%), #262626; color: #00c8ff; font-family: var(--ds-font-display); font-weight: 700; }
+[data-ds-theme="testcard"] .ds-avatar > span { padding: 0 3px; background: #121212; }
+
+[data-ds-theme="testcard"] .ds-divider { border: 0; height: 12px; background: var(--tc-bars); }
+[data-ds-theme="testcard"] .ds-progress { height: 10px; border-radius: 0; background: #0a0a0a; }
+[data-ds-theme="testcard"] .ds-progress__bar { border-radius: 0; background: var(--tc-bars); background-size: 140px 100%; }
+[data-ds-theme="testcard"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); font-weight: 700; letter-spacing: 0.08em; }
+[data-ds-theme="testcard"] .ds-button { font-family: var(--ds-font-display); font-weight: 700; letter-spacing: 0.08em; border-radius: 2px; }
+[data-ds-theme="testcard"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: var(--tc-bars); }
+[data-ds-theme="testcard"] .ds-input,
+[data-ds-theme="testcard"] .ds-select__control,
+[data-ds-theme="testcard"] .ds-textarea { background: #0d0d0d; border-radius: 2px; }
+[data-ds-theme="testcard"] .ds-spinner { border: 0; background: conic-gradient(#c0c0c0 0 14%, #c0c000 0 28%, #00c0c0 0 43%, #00c000 0 57%, #c000c0 0 71%, #c00000 0 86%, #0000c0 0); -webkit-mask: radial-gradient(circle, transparent 0 46%, #000 48%); mask: radial-gradient(circle, transparent 0 46%, #000 48%); }

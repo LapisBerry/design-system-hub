@@ -1,0 +1,26 @@
+/* Sparkler personality: fireworks and sparklers: starbursts, fuses, light script. */
+
+[data-ds-theme="sparkler"] {
+  background: radial-gradient(circle 2px at 14% 18%, #fff, transparent), radial-gradient(circle 46px at 14% 18%, transparent 20%, var(--ds-color-bg) 100%), repeating-conic-gradient(from 0deg at 14% 18%, rgba(255, 209, 102, 0.4) 0 1.5deg, transparent 1.5deg 15deg), var(--ds-color-bg);
+}
+@keyframes sparkler-spit { 50% { box-shadow: 0 0 6px 2px #ffd166, 4px -3px 0 -1px #fff, -2px 4px 0 -1px #ffd166; } }
+
+[data-ds-theme="sparkler"] .ds-heading[data-size="6"],
+[data-ds-theme="sparkler"] .ds-heading[data-size="5"] { color: #fff6dc; font-weight: 400; text-shadow: 0 0 6px rgba(255, 209, 102, 0.9), 0 0 18px rgba(255, 209, 102, 0.5); }
+
+[data-ds-theme="sparkler"] .ds-avatar { background: radial-gradient(circle, #131630 0 34%, transparent 36%), repeating-conic-gradient(#ffd166 0 4deg, transparent 4deg 15deg), radial-gradient(circle, #3a2a10, #131630 70%); color: #ffd166; font-weight: 700; box-shadow: 0 0 12px -2px rgba(255, 209, 102, 0.5); }
+[data-ds-theme="sparkler"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, #131630 0 34%, transparent 36%), repeating-conic-gradient(#ef476f 0 4deg, transparent 4deg 15deg), radial-gradient(circle, #3a1020, #131630 70%); color: #ff9fb3; }
+
+[data-ds-theme="sparkler"] .ds-card[data-variant="elevated"] { border: 1px solid #2a2e52; }
+[data-ds-theme="sparkler"] .ds-card[data-variant="filled"] { background: radial-gradient(circle 1px, rgba(255, 209, 102, 0.6) 96%, transparent) 0 0 / 23px 19px, radial-gradient(circle 1px, rgba(239, 71, 111, 0.6) 96%, transparent) 9px 7px / 31px 27px, var(--ds-color-surface-alt); }
+
+[data-ds-theme="sparkler"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle 1.2px, #fff 96%, transparent) 0 0 / 9px 5px, linear-gradient(90deg, transparent, rgba(255, 209, 102, 0.4) 30%, #ffd166 80%, #ffffff); -webkit-mask: linear-gradient(transparent 30%, #000 30% 70%, transparent 70%), radial-gradient(circle 1.4px, #000 96%, transparent) 0 0 / 9px 5px; mask: linear-gradient(transparent 30%, #000 30% 70%, transparent 70%), radial-gradient(circle 1.4px, #000 96%, transparent) 0 0 / 9px 5px; }
+[data-ds-theme="sparkler"] .ds-progress { height: 6px; overflow: visible; background: #262a4a; }
+[data-ds-theme="sparkler"] .ds-progress__bar { position: relative; background: linear-gradient(90deg, #3a2e1a, #8a6a2a 60%, #ffd166); }
+[data-ds-theme="sparkler"] .ds-progress__bar::after { content: ""; position: absolute; right: -3px; top: -2px; width: 10px; height: 10px; border-radius: 50%; background: #ffffff; box-shadow: 0 0 6px 2px #ffd166; animation: sparkler-spit 0.4s steps(2) infinite; }
+[data-ds-theme="sparkler"] .ds-button[data-variant="solid"] { background-image: radial-gradient(circle 1px, rgba(255, 255, 255, 0.6) 96%, transparent); background-size: 9px 8px; box-shadow: 0 0 14px -3px var(--_bg); }
+[data-ds-theme="sparkler"] .ds-badge[data-variant="solid"] { box-shadow: 0 0 8px -1px var(--_tone); }
+[data-ds-theme="sparkler"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; box-shadow: 0 0 8px var(--ds-color-primary); }
+[data-ds-theme="sparkler"] .ds-input,
+[data-ds-theme="sparkler"] .ds-select__control,
+[data-ds-theme="sparkler"] .ds-textarea { background: #0e1026; }

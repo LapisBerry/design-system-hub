@@ -191,6 +191,38 @@ import { morse } from "@dsh/theme-morse";
 import { exam } from "@dsh/theme-exam";
 import { viewfinder } from "@dsh/theme-viewfinder";
 import { alchemy } from "@dsh/theme-alchemy";
+import { jingle } from "@dsh/theme-jingle";
+import { pulp } from "@dsh/theme-pulp";
+import { quilling } from "@dsh/theme-quilling";
+import { gumball } from "@dsh/theme-gumball";
+import { scratch } from "@dsh/theme-scratch";
+import { floppy } from "@dsh/theme-floppy";
+import { clapper } from "@dsh/theme-clapper";
+import { testcard } from "@dsh/theme-testcard";
+import { pennant } from "@dsh/theme-pennant";
+import { reef } from "@dsh/theme-reef";
+import { seaglass } from "@dsh/theme-seaglass";
+import { leopard } from "@dsh/theme-leopard";
+import { obsidian } from "@dsh/theme-obsidian";
+import { macrame } from "@dsh/theme-macrame";
+import { fuse } from "@dsh/theme-fuse";
+import { apothecary } from "@dsh/theme-apothecary";
+import { firehouse } from "@dsh/theme-firehouse";
+import { aisle } from "@dsh/theme-aisle";
+import { pegboard } from "@dsh/theme-pegboard";
+import { streamline } from "@dsh/theme-streamline";
+import { grunge } from "@dsh/theme-grunge";
+import { rattan } from "@dsh/theme-rattan";
+import { plasma } from "@dsh/theme-plasma";
+import { kaleido } from "@dsh/theme-kaleido";
+import { sparkler } from "@dsh/theme-sparkler";
+import { breadboard } from "@dsh/theme-breadboard";
+import { rack } from "@dsh/theme-rack";
+import { filament } from "@dsh/theme-filament";
+import { qr } from "@dsh/theme-qr";
+import { corduroy } from "@dsh/theme-corduroy";
+import { cocoa } from "@dsh/theme-cocoa";
+import { lowpoly } from "@dsh/theme-lowpoly";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -385,6 +417,38 @@ import "@dsh/theme-morse/theme.css";
 import "@dsh/theme-exam/theme.css";
 import "@dsh/theme-viewfinder/theme.css";
 import "@dsh/theme-alchemy/theme.css";
+import "@dsh/theme-jingle/theme.css";
+import "@dsh/theme-pulp/theme.css";
+import "@dsh/theme-quilling/theme.css";
+import "@dsh/theme-gumball/theme.css";
+import "@dsh/theme-scratch/theme.css";
+import "@dsh/theme-floppy/theme.css";
+import "@dsh/theme-clapper/theme.css";
+import "@dsh/theme-testcard/theme.css";
+import "@dsh/theme-pennant/theme.css";
+import "@dsh/theme-reef/theme.css";
+import "@dsh/theme-seaglass/theme.css";
+import "@dsh/theme-leopard/theme.css";
+import "@dsh/theme-obsidian/theme.css";
+import "@dsh/theme-macrame/theme.css";
+import "@dsh/theme-fuse/theme.css";
+import "@dsh/theme-apothecary/theme.css";
+import "@dsh/theme-firehouse/theme.css";
+import "@dsh/theme-aisle/theme.css";
+import "@dsh/theme-pegboard/theme.css";
+import "@dsh/theme-streamline/theme.css";
+import "@dsh/theme-grunge/theme.css";
+import "@dsh/theme-rattan/theme.css";
+import "@dsh/theme-plasma/theme.css";
+import "@dsh/theme-kaleido/theme.css";
+import "@dsh/theme-sparkler/theme.css";
+import "@dsh/theme-breadboard/theme.css";
+import "@dsh/theme-rack/theme.css";
+import "@dsh/theme-filament/theme.css";
+import "@dsh/theme-qr/theme.css";
+import "@dsh/theme-corduroy/theme.css";
+import "@dsh/theme-cocoa/theme.css";
+import "@dsh/theme-lowpoly/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -580,6 +644,38 @@ export const THEMES: ThemeDefinition[] = [
   exam,
   viewfinder,
   alchemy,
+  jingle,
+  pulp,
+  quilling,
+  gumball,
+  scratch,
+  floppy,
+  clapper,
+  testcard,
+  pennant,
+  reef,
+  seaglass,
+  leopard,
+  obsidian,
+  macrame,
+  fuse,
+  apothecary,
+  firehouse,
+  aisle,
+  pegboard,
+  streamline,
+  grunge,
+  rattan,
+  plasma,
+  kaleido,
+  sparkler,
+  breadboard,
+  rack,
+  filament,
+  qr,
+  corduroy,
+  cocoa,
+  lowpoly,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

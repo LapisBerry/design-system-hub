@@ -1,0 +1,31 @@
+/* Firehouse personality: vintage fire engines: gold pinstripes, shields, chrome. */
+
+[data-ds-theme="firehouse"] {
+  --fh-gold: linear-gradient(135deg, #8a6a14, #f5dc96 35%, #c99a2a 55%, #f0d27a 75%, #8a6a14);
+  --fh-plate: repeating-linear-gradient(45deg, transparent 0 6px, rgba(255, 255, 255, 0.06) 6px 8px, transparent 8px 14px), repeating-linear-gradient(-45deg, transparent 0 6px, rgba(0, 0, 0, 0.25) 6px 8px, transparent 8px 14px), linear-gradient(160deg, #3a3434, #221c1c);
+  background: radial-gradient(ellipse at 50% 0, rgba(255, 90, 79, 0.1), transparent 55%), var(--ds-color-bg);
+}
+
+[data-ds-theme="firehouse"] .ds-heading[data-size="6"],
+[data-ds-theme="firehouse"] .ds-heading[data-size="5"] { background: var(--fh-gold); -webkit-background-clip: text; background-clip: text; color: transparent; font-size: calc(var(--ds-text-6) * 0.8); }
+[data-ds-theme="firehouse"] .ds-heading[data-size="5"] { font-size: calc(var(--ds-text-5) * 0.85); }
+[data-ds-theme="firehouse"] .ds-heading { overflow-wrap: break-word; }
+
+[data-ds-theme="firehouse"] .ds-card[data-variant="elevated"] { border: 0; box-shadow: inset 0 0 0 6px var(--ds-color-surface), inset 0 0 0 7px #e0b84a, inset 0 0 0 10px var(--ds-color-surface), inset 0 0 0 11px rgba(224, 184, 74, 0.5), var(--ds-shadow-md); padding: calc(var(--ds-space-6) + 6px); }
+[data-ds-theme="firehouse"] .ds-card[data-variant="filled"] { background: var(--fh-plate); }
+
+[data-ds-theme="firehouse"] .ds-avatar { border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%; background: radial-gradient(circle, #ff5a4f 0 52%, transparent 54%), var(--fh-gold); color: #ffffff; font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.26); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+
+[data-ds-theme="firehouse"] .ds-button[data-variant="solid"] { background-image: linear-gradient(rgba(255, 255, 255, 0.35), transparent 45%); box-shadow: inset 0 0 0 1px #e0b84a; }
+[data-ds-theme="firehouse"] .ds-button { letter-spacing: 0.1em; text-transform: uppercase; }
+
+[data-ds-theme="firehouse"] .ds-divider { border: 0; height: 8px; border-radius: 4px; background: linear-gradient(#f5f5f5, #8a8a8a 45%, #e0e0e0 55%, #5a5a5a); box-shadow: 0 2px 3px rgba(0, 0, 0, 0.6); }
+[data-ds-theme="firehouse"] .ds-progress { height: 14px; border-radius: 0; background: linear-gradient(#8a8a8a 0 0) 0 0 / 100% 2px no-repeat, linear-gradient(#8a8a8a 0 0) 0 100% / 100% 2px no-repeat, linear-gradient(90deg, #5a5a5a 0 3px, transparent 3px) 0 0 / 14px 100%, #0c0909; }
+[data-ds-theme="firehouse"] .ds-progress__bar { border-radius: 0; background: linear-gradient(#f5f5f5 0 0) 0 0 / 100% 2px no-repeat, linear-gradient(#f5f5f5 0 0) 0 100% / 100% 2px no-repeat, linear-gradient(90deg, #f5f5f5 0 3px, transparent 3px) 0 0 / 14px 100%, var(--_tone); }
+[data-ds-theme="firehouse"] .ds-badge { border-radius: 2px; }
+[data-ds-theme="firehouse"] .ds-badge[data-variant="solid"][data-tone="accent"] { background: var(--fh-gold) !important; }
+[data-ds-theme="firehouse"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: var(--fh-gold); }
+[data-ds-theme="firehouse"] .ds-switch__thumb { background: linear-gradient(#f5f5f5, #9a9a9a) !important; }
+[data-ds-theme="firehouse"] .ds-input,
+[data-ds-theme="firehouse"] .ds-select__control,
+[data-ds-theme="firehouse"] .ds-textarea { background: #100d0d; }

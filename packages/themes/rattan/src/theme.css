@@ -1,0 +1,26 @@
+/* Rattan personality: rattan furniture: cane webbing, woven discs, bindings. */
+
+[data-ds-theme="rattan"] {
+  --rt-cane: repeating-linear-gradient(0deg, transparent 0 5px, rgba(160, 110, 50, 0.45) 5px 7px, transparent 7px 12px), repeating-linear-gradient(90deg, transparent 0 5px, rgba(160, 110, 50, 0.45) 5px 7px, transparent 7px 12px), repeating-linear-gradient(45deg, transparent 0 7px, rgba(120, 80, 30, 0.35) 7px 8.5px, transparent 8.5px 17px), repeating-linear-gradient(-45deg, transparent 0 7px, rgba(120, 80, 30, 0.35) 7px 8.5px, transparent 8.5px 17px);
+  background: linear-gradient(115deg, rgba(74, 124, 89, 0.06) 0 20%, transparent 20%), var(--ds-color-bg);
+}
+
+[data-ds-theme="rattan"] .ds-heading[data-size="6"],
+[data-ds-theme="rattan"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="rattan"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 75%, transparent) 0 0), var(--rt-cane), #e8d3a8; }
+[data-ds-theme="rattan"] .ds-card[data-variant="elevated"] { border: 6px solid transparent; background: linear-gradient(var(--ds-color-surface) 0 0) padding-box, repeating-linear-gradient(90deg, #b88a4a 0 3px, #d6b47a 3px 6px) border-box; border-radius: 18px; }
+
+[data-ds-theme="rattan"] .ds-avatar { background: repeating-radial-gradient(circle, #c99a58 0 1.5px, #a7743a 1.5px 3px); color: #241c14; font-family: var(--ds-font-display); }
+[data-ds-theme="rattan"] .ds-avatar > span { padding: 0 calc(var(--_s) * 0.1); border-radius: 999px; background: #fcf7ea; font-size: calc(var(--_s) * 0.3); }
+
+[data-ds-theme="rattan"] .ds-divider { border: 0; height: 10px; border-radius: 5px; background: repeating-linear-gradient(70deg, #b88a4a 0 3px, #d6b47a 3px 5px); }
+[data-ds-theme="rattan"] .ds-progress { height: 10px; background: var(--ds-color-surface-alt); }
+[data-ds-theme="rattan"] .ds-progress__bar { background: repeating-linear-gradient(60deg, transparent 0 4px, rgba(255, 255, 255, 0.25) 4px 6px), repeating-linear-gradient(-60deg, transparent 0 4px, rgba(0, 0, 0, 0.12) 4px 6px), var(--_tone); }
+[data-ds-theme="rattan"] .ds-button { border-radius: 999px; letter-spacing: 0.12em; }
+[data-ds-theme="rattan"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="rattan"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 2px; background: repeating-linear-gradient(70deg, #b88a4a 0 2px, #d6b47a 2px 4px); }
+[data-ds-theme="rattan"] .ds-switch__thumb { background: repeating-radial-gradient(circle, #e0bd80 0 1px, #b88a4a 1px 2px) !important; }
+[data-ds-theme="rattan"] .ds-input,
+[data-ds-theme="rattan"] .ds-select__control,
+[data-ds-theme="rattan"] .ds-textarea { border-radius: 12px; }
