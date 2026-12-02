@@ -1,0 +1,23 @@
+/* Barn personality: red barns: Z-braced doors, planks, hay bales, fences. */
+
+[data-ds-theme="barn"] { --bn-plank: repeating-linear-gradient(90deg, transparent 0 30px, rgba(0, 0, 0, 0.18) 30px 32px); background: var(--ds-color-bg); }
+
+[data-ds-theme="barn"] .ds-heading[data-size="6"],
+[data-ds-theme="barn"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="barn"] .ds-card[data-variant="elevated"] { border: 8px solid #f6efe2; box-shadow: 0 0 0 1px var(--ds-color-border), var(--ds-shadow-md); background: linear-gradient(to top right, transparent calc(50% - 5px), rgba(125, 31, 26, 0.055) calc(50% - 5px) calc(50% + 5px), transparent calc(50% + 5px)), var(--ds-color-surface); }
+[data-ds-theme="barn"] .ds-card[data-variant="filled"] { background: var(--bn-plank), repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 7px), #8a2a22; color: #fbf1e4; }
+
+[data-ds-theme="barn"] .ds-avatar { background: repeating-radial-gradient(circle, #e2b85a 0 2px, #c99a3a 2px 3px, #ecca72 3px 4px); color: #231a14; font-family: var(--ds-font-display); box-shadow: inset 0 0 0 2px #a67c2a; }
+[data-ds-theme="barn"] .ds-avatar > span { padding: 0 3px; background: #faf4ea; border-radius: 3px; }
+
+[data-ds-theme="barn"] .ds-divider { border: 0; height: 22px; background: linear-gradient(#8a6a4a 0 0) 0 5px / 100% 4px no-repeat, linear-gradient(#8a6a4a 0 0) 0 14px / 100% 4px no-repeat, linear-gradient(90deg, #6a4a2a 0 6px, transparent 6px) 0 0 / 70px 100%; }
+[data-ds-theme="barn"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); text-transform: none; letter-spacing: 0; transform: rotate(-1.5deg); }
+[data-ds-theme="barn"] .ds-progress { height: 14px; border-radius: 7px 7px 2px 2px; background: linear-gradient(90deg, rgba(0, 0, 0, 0.1) 0 1px, transparent 1px) 0 0 / 12px 100%, #d8d2c6; }
+[data-ds-theme="barn"] .ds-progress__bar { border-radius: 7px 0 0 2px; }
+[data-ds-theme="barn"] .ds-button { border-radius: 3px; }
+[data-ds-theme="barn"] .ds-button[data-variant="solid"][data-tone="primary"] { box-shadow: inset 0 0 0 3px #7d1f1a, inset 0 0 0 4px rgba(255, 255, 255, 0.6); }
+[data-ds-theme="barn"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; }
+[data-ds-theme="barn"] .ds-input,
+[data-ds-theme="barn"] .ds-select__control,
+[data-ds-theme="barn"] .ds-textarea { border-radius: 3px; }

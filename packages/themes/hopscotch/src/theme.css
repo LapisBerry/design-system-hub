@@ -1,0 +1,25 @@
+/* Hopscotch personality: playground chalk: asphalt grit, chalk boxes, smudges. */
+
+[data-ds-theme="hopscotch"] { --hs-chalk: rgba(255, 255, 255, 0.85); background: radial-gradient(circle 0.8px, rgba(26, 32, 38, 0.18) 96%, transparent) 0 0 / 5px 6px, radial-gradient(circle 0.8px, rgba(255, 255, 255, 0.6) 96%, transparent) 2px 3px / 7px 5px, var(--ds-color-bg); }
+
+[data-ds-theme="hopscotch"] .ds-heading[data-size="6"],
+[data-ds-theme="hopscotch"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="hopscotch"] .ds-card[data-variant="elevated"] { position: relative; border: 3px solid color-mix(in srgb, var(--ds-color-primary) 70%, white); border-radius: 4px 10px 6px 12px / 12px 4px 10px 6px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.5), var(--ds-shadow-sm); }
+[data-ds-theme="hopscotch"] .ds-card[data-variant="elevated"]::after { content: "1"; position: absolute; top: 4px; right: 10px; font: 400 26px/1 var(--ds-font-display); color: color-mix(in srgb, var(--ds-color-accent) 80%, white); }
+[data-ds-theme="hopscotch"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 40% 30% at 70% 30%, rgba(255, 93, 143, 0.15), transparent), radial-gradient(ellipse 30% 40% at 20% 80%, rgba(29, 111, 165, 0.12), transparent), var(--ds-color-surface-alt); }
+
+[data-ds-theme="hopscotch"] .ds-avatar { background: radial-gradient(circle, color-mix(in srgb, var(--ds-color-accent) 75%, white) 0 58%, transparent 66%), radial-gradient(circle, transparent 0 66%, var(--hs-chalk) 68% 76%, transparent 80%); color: #1a2026; font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.44); }
+[data-ds-theme="hopscotch"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, color-mix(in srgb, var(--ds-color-primary) 60%, white) 0 58%, transparent 66%), radial-gradient(circle, transparent 0 66%, var(--hs-chalk) 68% 76%, transparent 80%); }
+
+[data-ds-theme="hopscotch"] .ds-divider { border: 0; height: 26px; background: linear-gradient(90deg, var(--ds-color-text-muted) 0 2px, transparent 2px) 0 0 / 26px 100%, linear-gradient(var(--ds-color-text-muted) 0 0) 0 0 / 100% 2px no-repeat, linear-gradient(var(--ds-color-text-muted) 0 0) 0 100% / 100% 2px no-repeat; opacity: 0.6; }
+[data-ds-theme="hopscotch"] .ds-progress { height: 10px; background: transparent; border: 2px dashed var(--ds-color-border); }
+[data-ds-theme="hopscotch"] .ds-progress__bar { background: radial-gradient(circle 1px, rgba(255, 255, 255, 0.6) 96%, transparent) 0 0 / 4px 4px, var(--_tone); filter: blur(0.3px); }
+[data-ds-theme="hopscotch"] .ds-button { border-radius: 12px 6px 14px 8px / 8px 14px 6px 12px; font-family: var(--ds-font-display); font-size: 1.1em; letter-spacing: 0.02em; }
+[data-ds-theme="hopscotch"] .ds-button[data-variant="solid"] { box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5), 0 0 6px rgba(255, 255, 255, 0.6); }
+[data-ds-theme="hopscotch"] .ds-badge { border-radius: 10px 4px 10px 4px; font-family: var(--ds-font-display); font-size: 0.95em; }
+[data-ds-theme="hopscotch"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); font-size: 1.05em; }
+[data-ds-theme="hopscotch"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; border-radius: 3px; background: var(--ds-color-accent); }
+[data-ds-theme="hopscotch"] .ds-input,
+[data-ds-theme="hopscotch"] .ds-select__control,
+[data-ds-theme="hopscotch"] .ds-textarea { border-width: 2px; border-radius: 10px 4px 12px 6px / 6px 12px 4px 10px; }

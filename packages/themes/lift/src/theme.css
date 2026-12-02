@@ -1,0 +1,26 @@
+/* Lift personality: elevator panels: brushed bronze, brass call buttons, floor lamps. */
+
+[data-ds-theme="lift"] { --lf-brass: linear-gradient(135deg, #f4dc9c, #c9a24e 45%, #8a6a24 60%, #e2c27a); --lf-screw: radial-gradient(circle 3px, #c9a24e 60%, #5a4620 90%, transparent); background: var(--ds-color-bg); }
+
+[data-ds-theme="lift"] .ds-heading { text-transform: uppercase; }
+[data-ds-theme="lift"] .ds-heading[data-size="6"],
+[data-ds-theme="lift"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="lift"] .ds-card[data-variant="elevated"] { border: 1px solid #5a5248; background: var(--lf-screw) 10px 10px / 6px 6px no-repeat, var(--lf-screw) calc(100% - 10px) 10px / 6px 6px no-repeat, var(--lf-screw) 10px calc(100% - 10px) / 6px 6px no-repeat, var(--lf-screw) calc(100% - 10px) calc(100% - 10px) / 6px 6px no-repeat, repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px), var(--ds-color-surface); }
+[data-ds-theme="lift"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(92deg, rgba(0, 0, 0, 0.12) 0 2px, transparent 2px 9px, rgba(255, 220, 170, 0.04) 9px 11px, transparent 11px 17px), linear-gradient(#4a3426, #3a281d); }
+[data-ds-theme="lift"] .ds-card[data-variant="outline"] { border-color: #8a7f70; }
+
+[data-ds-theme="lift"] .ds-avatar { background: radial-gradient(circle at 40% 35%, #fff2c8, #e2c27a 40%, #8a6a24 80%); color: #2a2622; font-family: var(--ds-font-display); box-shadow: 0 0 0 calc(var(--_s) * 0.06) #1c1916, 0 0 0 calc(var(--_s) * 0.1) #c9a24e, 0 0 12px 2px rgba(240, 192, 96, 0.4); }
+
+[data-ds-theme="lift"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); letter-spacing: 0.14em; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.3); }
+[data-ds-theme="lift"] .ds-divider { border: 0; height: 6px; border-radius: 3px; background: var(--lf-brass); box-shadow: 0 2px 3px rgba(0, 0, 0, 0.5); }
+[data-ds-theme="lift"] .ds-progress { height: 14px; border-radius: 7px; background: radial-gradient(circle 4px, #4d463e 80%, transparent) 0 50% / 14px 14px repeat-x, #1c1916; }
+[data-ds-theme="lift"] .ds-progress__bar { border-radius: 7px; background: radial-gradient(circle 4px, #fff2c8 20%, var(--_tone) 70%, transparent) 0 50% / 14px 14px repeat-x; filter: drop-shadow(0 0 4px var(--_tone)); }
+[data-ds-theme="lift"] .ds-button { border-radius: 999px; text-transform: uppercase; letter-spacing: 0.12em; font-family: var(--ds-font-display); }
+[data-ds-theme="lift"] .ds-button[data-variant="solid"] { background-image: var(--lf-brass); color: #2a2622; box-shadow: 0 0 0 2px #1c1916, 0 0 10px -2px rgba(240, 192, 96, 0.6); }
+[data-ds-theme="lift"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); text-transform: uppercase; letter-spacing: 0.1em; }
+[data-ds-theme="lift"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: var(--lf-brass); box-shadow: 0 0 6px rgba(240, 192, 96, 0.6); }
+[data-ds-theme="lift"] .ds-switch__thumb { background: var(--lf-brass); }
+[data-ds-theme="lift"] .ds-input,
+[data-ds-theme="lift"] .ds-select__control,
+[data-ds-theme="lift"] .ds-textarea { border-radius: 3px; background-color: #2a2622; }

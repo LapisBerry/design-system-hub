@@ -1,0 +1,26 @@
+/* Rotary personality: rotary telephones: finger dials, Bakelite, coiled cords. */
+
+[data-ds-theme="rotary"] { --rt-gloss: radial-gradient(ellipse 60% 30% at 30% 10%, rgba(255, 255, 255, 0.55), transparent); background: var(--ds-color-bg); }
+
+[data-ds-theme="rotary"] .ds-heading[data-size="6"],
+[data-ds-theme="rotary"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="rotary"] .ds-avatar { background: radial-gradient(circle, #fffaf5 0 34%, #4a4a4a 36% 38%, transparent 40%), radial-gradient(ellipse 9% 9% at 50% 12%, #fffaf5 90%, transparent), radial-gradient(ellipse 9% 9% at 80% 26%, #fffaf5 90%, transparent), radial-gradient(ellipse 9% 9% at 88% 56%, #fffaf5 90%, transparent), radial-gradient(ellipse 9% 9% at 70% 84%, #fffaf5 90%, transparent), radial-gradient(ellipse 9% 9% at 38% 88%, #fffaf5 90%, transparent), radial-gradient(ellipse 9% 9% at 14% 66%, #fffaf5 90%, transparent), radial-gradient(ellipse 9% 9% at 16% 34%, #fffaf5 90%, transparent), var(--rt-gloss), var(--ds-color-primary); color: #2a1a1f; font-weight: 700; }
+[data-ds-theme="rotary"] .ds-avatar > span { font-size: calc(var(--_s) * 0.22); }
+
+[data-ds-theme="rotary"] .ds-card[data-variant="elevated"] { position: relative; border-radius: 28px; background: var(--rt-gloss), var(--ds-color-surface); }
+[data-ds-theme="rotary"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; right: -10px; bottom: 30px; width: 14px; height: 60px; background: repeating-linear-gradient(transparent 0 2px, #4a4a4a 2px 4px, transparent 4px 6px); border-radius: 7px; opacity: 0.8; }
+[data-ds-theme="rotary"] .ds-card[data-variant="filled"] { border-radius: 28px; background: var(--rt-gloss), color-mix(in srgb, var(--ds-color-primary) 12%, var(--ds-color-surface-alt)); }
+
+[data-ds-theme="rotary"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 4px 5px, transparent 60%, #4a4a4a 66% 90%, transparent 96%) 0 50% / 6px 10px repeat-x; }
+[data-ds-theme="rotary"] .ds-button { border-radius: 999px 999px 999px 999px / 70% 70% 30% 30%; }
+[data-ds-theme="rotary"] .ds-button[data-variant="solid"] { background-image: linear-gradient(rgba(255, 255, 255, 0.28), transparent 50%); }
+[data-ds-theme="rotary"] .ds-badge { border-radius: 999px; background-image: linear-gradient(rgba(255, 255, 255, 0.25), transparent); }
+[data-ds-theme="rotary"] .ds-progress { height: 10px; background: var(--ds-color-surface-alt); }
+[data-ds-theme="rotary"] .ds-progress__bar { background: var(--rt-gloss), var(--_tone); }
+[data-ds-theme="rotary"] .ds-spinner { border: 0; background: radial-gradient(ellipse 12% 12% at 50% 15%, transparent 90%, currentColor), conic-gradient(currentColor 0 300deg, transparent 0); -webkit-mask: radial-gradient(circle, transparent 0 40%, #000 42%); mask: radial-gradient(circle, transparent 0 40%, #000 42%); }
+[data-ds-theme="rotary"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 4px; }
+[data-ds-theme="rotary"] .ds-input,
+[data-ds-theme="rotary"] .ds-select__control,
+[data-ds-theme="rotary"] .ds-textarea { border-radius: 999px; }
+[data-ds-theme="rotary"] .ds-textarea { border-radius: 20px; }

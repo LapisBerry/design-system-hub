@@ -223,6 +223,38 @@ import { qr } from "@dsh/theme-qr";
 import { corduroy } from "@dsh/theme-corduroy";
 import { cocoa } from "@dsh/theme-cocoa";
 import { lowpoly } from "@dsh/theme-lowpoly";
+import { morpho } from "@dsh/theme-morpho";
+import { photobooth } from "@dsh/theme-photobooth";
+import { hopscotch } from "@dsh/theme-hopscotch";
+import { snowglobe } from "@dsh/theme-snowglobe";
+import { burrow } from "@dsh/theme-burrow";
+import { zipper } from "@dsh/theme-zipper";
+import { balloon } from "@dsh/theme-balloon";
+import { goban } from "@dsh/theme-goban";
+import { almanac } from "@dsh/theme-almanac";
+import { runway } from "@dsh/theme-runway";
+import { screenplay } from "@dsh/theme-screenplay";
+import { cargo } from "@dsh/theme-cargo";
+import { deck } from "@dsh/theme-deck";
+import { barn } from "@dsh/theme-barn";
+import { jukebox } from "@dsh/theme-jukebox";
+import { hello } from "@dsh/theme-hello";
+import { karaoke } from "@dsh/theme-karaoke";
+import { cloisonne } from "@dsh/theme-cloisonne";
+import { rosette } from "@dsh/theme-rosette";
+import { rotary } from "@dsh/theme-rotary";
+import { abacus } from "@dsh/theme-abacus";
+import { spine } from "@dsh/theme-spine";
+import { cutout } from "@dsh/theme-cutout";
+import { bonsai } from "@dsh/theme-bonsai";
+import { vista } from "@dsh/theme-vista";
+import { blocks } from "@dsh/theme-blocks";
+import { paintby } from "@dsh/theme-paintby";
+import { vend } from "@dsh/theme-vend";
+import { lift } from "@dsh/theme-lift";
+import { amphora } from "@dsh/theme-amphora";
+import { toile } from "@dsh/theme-toile";
+import { loom } from "@dsh/theme-loom";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -449,6 +481,38 @@ import "@dsh/theme-qr/theme.css";
 import "@dsh/theme-corduroy/theme.css";
 import "@dsh/theme-cocoa/theme.css";
 import "@dsh/theme-lowpoly/theme.css";
+import "@dsh/theme-morpho/theme.css";
+import "@dsh/theme-photobooth/theme.css";
+import "@dsh/theme-hopscotch/theme.css";
+import "@dsh/theme-snowglobe/theme.css";
+import "@dsh/theme-burrow/theme.css";
+import "@dsh/theme-zipper/theme.css";
+import "@dsh/theme-balloon/theme.css";
+import "@dsh/theme-goban/theme.css";
+import "@dsh/theme-almanac/theme.css";
+import "@dsh/theme-runway/theme.css";
+import "@dsh/theme-screenplay/theme.css";
+import "@dsh/theme-cargo/theme.css";
+import "@dsh/theme-deck/theme.css";
+import "@dsh/theme-barn/theme.css";
+import "@dsh/theme-jukebox/theme.css";
+import "@dsh/theme-hello/theme.css";
+import "@dsh/theme-karaoke/theme.css";
+import "@dsh/theme-cloisonne/theme.css";
+import "@dsh/theme-rosette/theme.css";
+import "@dsh/theme-rotary/theme.css";
+import "@dsh/theme-abacus/theme.css";
+import "@dsh/theme-spine/theme.css";
+import "@dsh/theme-cutout/theme.css";
+import "@dsh/theme-bonsai/theme.css";
+import "@dsh/theme-vista/theme.css";
+import "@dsh/theme-blocks/theme.css";
+import "@dsh/theme-paintby/theme.css";
+import "@dsh/theme-vend/theme.css";
+import "@dsh/theme-lift/theme.css";
+import "@dsh/theme-amphora/theme.css";
+import "@dsh/theme-toile/theme.css";
+import "@dsh/theme-loom/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -676,6 +740,38 @@ export const THEMES: ThemeDefinition[] = [
   corduroy,
   cocoa,
   lowpoly,
+  morpho,
+  photobooth,
+  hopscotch,
+  snowglobe,
+  burrow,
+  zipper,
+  balloon,
+  goban,
+  almanac,
+  runway,
+  screenplay,
+  cargo,
+  deck,
+  barn,
+  jukebox,
+  hello,
+  karaoke,
+  cloisonne,
+  rosette,
+  rotary,
+  abacus,
+  spine,
+  cutout,
+  bonsai,
+  vista,
+  blocks,
+  paintby,
+  vend,
+  lift,
+  amphora,
+  toile,
+  loom,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

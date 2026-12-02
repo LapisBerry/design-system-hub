@@ -227,6 +227,38 @@ import { qr } from "@dsh/theme-qr";
 import { corduroy } from "@dsh/theme-corduroy";
 import { cocoa } from "@dsh/theme-cocoa";
 import { lowpoly } from "@dsh/theme-lowpoly";
+import { morpho } from "@dsh/theme-morpho";
+import { photobooth } from "@dsh/theme-photobooth";
+import { hopscotch } from "@dsh/theme-hopscotch";
+import { snowglobe } from "@dsh/theme-snowglobe";
+import { burrow } from "@dsh/theme-burrow";
+import { zipper } from "@dsh/theme-zipper";
+import { balloon } from "@dsh/theme-balloon";
+import { goban } from "@dsh/theme-goban";
+import { almanac } from "@dsh/theme-almanac";
+import { runway } from "@dsh/theme-runway";
+import { screenplay } from "@dsh/theme-screenplay";
+import { cargo } from "@dsh/theme-cargo";
+import { deck } from "@dsh/theme-deck";
+import { barn } from "@dsh/theme-barn";
+import { jukebox } from "@dsh/theme-jukebox";
+import { hello } from "@dsh/theme-hello";
+import { karaoke } from "@dsh/theme-karaoke";
+import { cloisonne } from "@dsh/theme-cloisonne";
+import { rosette } from "@dsh/theme-rosette";
+import { rotary } from "@dsh/theme-rotary";
+import { abacus } from "@dsh/theme-abacus";
+import { spine } from "@dsh/theme-spine";
+import { cutout } from "@dsh/theme-cutout";
+import { bonsai } from "@dsh/theme-bonsai";
+import { vista } from "@dsh/theme-vista";
+import { blocks } from "@dsh/theme-blocks";
+import { paintby } from "@dsh/theme-paintby";
+import { vend } from "@dsh/theme-vend";
+import { lift } from "@dsh/theme-lift";
+import { amphora } from "@dsh/theme-amphora";
+import { toile } from "@dsh/theme-toile";
+import { loom } from "@dsh/theme-loom";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -248,6 +280,9 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   jingle, pulp, quilling, gumball, scratch, floppy, clapper, testcard, pennant, reef, seaglass, leopard,
   obsidian, macrame, fuse, apothecary, firehouse, aisle, pegboard, streamline, grunge, rattan, plasma, kaleido,
   sparkler, breadboard, rack, filament, qr, corduroy, cocoa, lowpoly,
+  morpho, photobooth, hopscotch, snowglobe, burrow, zipper, balloon, goban, almanac, runway, screenplay, cargo,
+  deck, barn, jukebox, hello, karaoke, cloisonne, rosette, rotary, abacus, spine, cutout, bonsai,
+  vista, blocks, paintby, vend, lift, amphora, toile, loom,
 ];
 let failures = 0;
 

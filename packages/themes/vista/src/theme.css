@@ -1,0 +1,24 @@
+/* Vista personality: park posters: sunset bands, layered ridges, pine silhouettes. */
+
+[data-ds-theme="vista"] { background: var(--ds-color-bg); }
+
+[data-ds-theme="vista"] .ds-heading { text-transform: uppercase; letter-spacing: 0.03em; overflow-wrap: break-word; }
+[data-ds-theme="vista"] .ds-heading[data-size="6"],
+[data-ds-theme="vista"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="vista"] .ds-card[data-variant="elevated"] { border: 4px solid var(--ds-color-primary); box-shadow: 0 0 0 3px var(--ds-color-surface), 0 0 0 5px var(--ds-color-primary), var(--ds-shadow-md); padding-top: calc(var(--ds-space-6) + 44px); background: conic-gradient(from 135deg at 30% 10px, #1f4e4a 0 90deg, transparent 0) 0 0 / 100% 44px no-repeat, conic-gradient(from 140deg at 70% 16px, #3f6f62 0 80deg, transparent 0) 0 0 / 100% 44px no-repeat, linear-gradient(#f2b356 0 14px, #e8875a 14px 26px, #d1603d 26px 44px) 0 0 / 100% 44px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="vista"] .ds-card[data-variant="filled"] { padding-bottom: calc(var(--ds-space-6) + 22px); background: conic-gradient(from 150deg at 50% 0, rgba(31, 78, 74, 0.55) 0 60deg, transparent 0) 0 100% / 18px 22px repeat-x, conic-gradient(from 150deg at 50% 0, rgba(31, 78, 74, 0.4) 0 60deg, transparent 0) 9px 100% / 18px 16px repeat-x, var(--ds-color-surface-alt); }
+[data-ds-theme="vista"] .ds-card[data-variant="outline"] { border: 2px solid var(--ds-color-primary); }
+
+[data-ds-theme="vista"] .ds-avatar { background: radial-gradient(circle at 50% 62%, #f2b356 0 24%, transparent 25%), conic-gradient(from 135deg at 50% 52%, #1f4e4a 0 90deg, transparent 0), linear-gradient(#e8875a, #d1603d); color: #ffffff; font-family: var(--ds-font-display); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55); }
+
+[data-ds-theme="vista"] .ds-badge { border-radius: 2px; clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 0 100%); padding-right: 14px; letter-spacing: 0.08em; font-weight: 700; }
+[data-ds-theme="vista"] .ds-divider { border: 0; height: 12px; background: conic-gradient(from 135deg at 50% 2px, #1f4e4a 0 90deg, transparent 0) 0 0 / 28px 12px repeat-x, conic-gradient(from 135deg at 50% 6px, #3f6f62 0 90deg, transparent 0) 14px 0 / 28px 12px repeat-x; }
+[data-ds-theme="vista"] .ds-progress { height: 12px; border-radius: 0; border: 2px solid var(--ds-color-primary); background: var(--ds-color-surface); }
+[data-ds-theme="vista"] .ds-progress__bar { border-radius: 0; background: linear-gradient(#f2b356 0 33%, #e8875a 0 66%, #d1603d 0); }
+[data-ds-theme="vista"] .ds-button { border-radius: 2px; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; }
+[data-ds-theme="vista"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); text-transform: uppercase; letter-spacing: 0.06em; }
+[data-ds-theme="vista"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: linear-gradient(90deg, #f2b356, #d1603d); }
+[data-ds-theme="vista"] .ds-input,
+[data-ds-theme="vista"] .ds-select__control,
+[data-ds-theme="vista"] .ds-textarea { border-radius: 2px; }

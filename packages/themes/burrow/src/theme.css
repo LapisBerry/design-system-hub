@@ -1,0 +1,23 @@
+/* Burrow personality: underground burrows: soil layers, arched chambers, roots. */
+
+[data-ds-theme="burrow"] { background: radial-gradient(ellipse 6px 4px, rgba(196, 178, 156, 0.18) 90%, transparent) 0 0 / 61px 47px, radial-gradient(ellipse 4px 3px, rgba(196, 178, 156, 0.14) 90%, transparent) 23px 31px / 43px 53px, linear-gradient(#3a2a1c 0 6%, transparent 6% 30%, rgba(0, 0, 0, 0.12) 30% 31%, transparent 31% 62%, rgba(0, 0, 0, 0.12) 62% 63%, transparent 63%), var(--ds-color-bg); }
+
+[data-ds-theme="burrow"] .ds-heading[data-size="6"],
+[data-ds-theme="burrow"] .ds-heading[data-size="5"] { color: #f6d9a8; text-shadow: 0 0 12px rgba(224, 164, 88, 0.35); }
+
+[data-ds-theme="burrow"] .ds-card[data-variant="elevated"] { border-radius: 120px 120px 16px 16px / 70px 70px 16px 16px; padding-top: calc(var(--ds-space-6) + 18px); background: radial-gradient(ellipse 70% 50% at 50% 30%, rgba(224, 164, 88, 0.16), transparent), var(--ds-color-surface); border: 4px solid #4a3828; box-shadow: inset 0 0 0 1px #6a5238, var(--ds-shadow-md); }
+[data-ds-theme="burrow"] .ds-card[data-variant="filled"] { background: linear-gradient(#4a3828 0 0) 0 0 / 100% 6px no-repeat, var(--ds-color-surface-alt); }
+
+[data-ds-theme="burrow"] .ds-avatar { background: radial-gradient(circle, transparent 0 60%, #5a4028 62% 72%, transparent 74%), radial-gradient(circle at 50% 50%, #e0a458 0 6%, transparent 8%) 70% 55% / 100% 100% no-repeat, #2f8a4a; color: #f3e8da; font-family: var(--ds-font-display); box-shadow: inset 0 0 0 2px #3a2a1c; }
+[data-ds-theme="burrow"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, transparent 0 60%, #5a4028 62% 72%, transparent 74%), #b5652a; }
+
+[data-ds-theme="burrow"] .ds-divider { border: 0; height: 14px; background: linear-gradient(170deg, transparent 45%, #6a5238 46% 54%, transparent 55%) 0 0 / 40px 14px repeat-x, linear-gradient(10deg, transparent 45%, #6a5238 46% 54%, transparent 55%) 20px 0 / 40px 14px repeat-x, linear-gradient(#6a5238 0 0) 0 0 / 100% 2px no-repeat; }
+[data-ds-theme="burrow"] .ds-progress { height: 14px; border-radius: 999px; background: #1e160f; box-shadow: inset 0 2px 3px rgba(0, 0, 0, 0.6); }
+[data-ds-theme="burrow"] .ds-progress__bar { border-radius: 999px; background: radial-gradient(ellipse 60% 50% at 100% 50%, rgba(255, 255, 255, 0.35), transparent), var(--_tone); }
+[data-ds-theme="burrow"] .ds-badge { border-radius: 3px; background-image: repeating-linear-gradient(90deg, transparent 0 6px, rgba(0, 0, 0, 0.08) 6px 7px); }
+[data-ds-theme="burrow"] .ds-button { border-radius: 999px; }
+[data-ds-theme="burrow"] .ds-button[data-variant="solid"] { box-shadow: 0 0 14px -4px var(--_bg); }
+[data-ds-theme="burrow"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; border-radius: 3px; }
+[data-ds-theme="burrow"] .ds-input,
+[data-ds-theme="burrow"] .ds-select__control,
+[data-ds-theme="burrow"] .ds-textarea { border-radius: 14px; background: #231a13; }

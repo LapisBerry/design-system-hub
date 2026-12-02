@@ -1,0 +1,24 @@
+/* Spine personality: bookshelves: spines, cloth bands, marbled endpapers. */
+
+[data-ds-theme="spine"] { background: var(--ds-color-bg); }
+
+[data-ds-theme="spine"] .ds-heading { font-weight: 600; letter-spacing: 0.04em; }
+[data-ds-theme="spine"] .ds-heading[data-size="6"],
+[data-ds-theme="spine"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="spine"] .ds-card[data-variant="elevated"] { border-left: 18px solid var(--ds-color-accent); border-radius: 2px 6px 6px 2px; box-shadow: inset 4px 0 6px -4px rgba(0, 0, 0, 0.35), var(--ds-shadow-md); }
+[data-ds-theme="spine"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface) 82%, transparent) 0 0), radial-gradient(ellipse 30% 20% at 20% 30%, #8e3b46 0 40%, transparent 60%), radial-gradient(ellipse 26% 30% at 70% 60%, #2c3e50 0 40%, transparent 60%), radial-gradient(ellipse 20% 16% at 40% 80%, #c9a227 0 40%, transparent 60%), repeating-radial-gradient(ellipse at 30% 40%, #e8d6b8 0 6px, #d4bf9a 6px 9px); }
+
+[data-ds-theme="spine"] .ds-avatar { border-radius: 2px; background: linear-gradient(#c9a227 0 0) 0 18% / 100% 2px no-repeat, linear-gradient(#c9a227 0 0) 0 82% / 100% 2px no-repeat, repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.04) 0 1px, transparent 1px 3px), var(--ds-color-primary); color: #ecd28a; font-family: var(--ds-font-display); font-weight: 700; }
+[data-ds-theme="spine"] .ds-avatar:nth-child(2n) { background: linear-gradient(#c9a227 0 0) 0 18% / 100% 2px no-repeat, linear-gradient(#c9a227 0 0) 0 82% / 100% 2px no-repeat, var(--ds-color-accent); }
+
+[data-ds-theme="spine"] .ds-divider { border: 0; height: 28px; background: linear-gradient(#2c3e50 0 0) 0 100% / 12px 100% no-repeat, linear-gradient(#8e3b46 0 0) 14px 100% / 10px 80% no-repeat, linear-gradient(#3e6b35 0 0) 26px 100% / 16px 92% no-repeat, linear-gradient(#c9a227 0 0) 44px 100% / 8px 70% no-repeat, linear-gradient(#5a4a7a 0 0) 54px 100% / 12px 96% no-repeat, linear-gradient(#2c3e50 0 0) 68px 100% / 9px 84% no-repeat, linear-gradient(#a0522d 0 0) 79px 100% / 14px 76% no-repeat, linear-gradient(#6b7a8a 0 0) 0 100% / 100% 2px no-repeat; }
+[data-ds-theme="spine"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-mono); background: #fffdf6 !important; color: var(--ds-color-text) !important; border: 1px solid var(--ds-color-border) !important; text-transform: none; letter-spacing: 0; }
+[data-ds-theme="spine"] .ds-progress { height: 8px; border-radius: 0; background: var(--ds-color-surface-alt); }
+[data-ds-theme="spine"] .ds-progress__bar { border-radius: 0; clip-path: polygon(0 0, 100% 0, calc(100% - 5px) 50%, 100% 100%, 0 100%); }
+[data-ds-theme="spine"] .ds-button { letter-spacing: 0.1em; border-radius: 2px; }
+[data-ds-theme="spine"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); font-size: 1.05em; }
+[data-ds-theme="spine"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: var(--ds-color-accent); }
+[data-ds-theme="spine"] .ds-input,
+[data-ds-theme="spine"] .ds-select__control,
+[data-ds-theme="spine"] .ds-textarea { border-radius: 2px; }

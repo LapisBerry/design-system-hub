@@ -1,0 +1,28 @@
+/* Deck personality: skateboards: grip tape decks, wheels, stickers. */
+
+[data-ds-theme="deck"] { --dk-grip: radial-gradient(circle 0.7px, rgba(255, 255, 255, 0.22) 96%, transparent) 0 0 / 3px 3px, radial-gradient(circle 0.6px, rgba(255, 255, 255, 0.14) 96%, transparent) 1px 2px / 4px 3px, #0c0d10; background: radial-gradient(circle 0.7px, rgba(255, 255, 255, 0.05) 96%, transparent) 0 0 / 4px 4px, var(--ds-color-bg); }
+
+[data-ds-theme="deck"] .ds-heading[data-size="6"],
+[data-ds-theme="deck"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); text-shadow: 3px 3px 0 #000; }
+
+[data-ds-theme="deck"] .ds-card[data-variant="elevated"] { border-radius: 60px; border: 0; padding-top: calc(var(--ds-space-6) + 18px); background: linear-gradient(var(--ds-color-surface) 0 0) 0 14px / 100% 100% no-repeat, var(--dk-grip); box-shadow: 0 0 0 2px #2c2f36, var(--ds-shadow-md); }
+[data-ds-theme="deck"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 92%, transparent) 0 0), var(--dk-grip); border-radius: 24px; }
+
+[data-ds-theme="deck"] .ds-avatar { background: radial-gradient(circle, #9aa0a8 0 18%, #4a4f57 20% 26%, transparent 28%), radial-gradient(circle at 40% 35%, color-mix(in srgb, var(--ds-color-accent) 70%, white), var(--ds-color-accent) 70%); color: #16181c; font-family: var(--ds-font-display); }
+[data-ds-theme="deck"] .ds-avatar > span { padding: 0 2px; background: var(--ds-color-accent); border-radius: 3px; }
+[data-ds-theme="deck"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, #9aa0a8 0 18%, #4a4f57 20% 26%, transparent 28%), radial-gradient(circle at 40% 35%, #ffa57a, var(--ds-color-primary) 70%); }
+[data-ds-theme="deck"] .ds-avatar:nth-child(2n) > span { background: var(--ds-color-primary); }
+
+[data-ds-theme="deck"] .ds-divider { border: 0; height: 10px; border-radius: 5px; background: radial-gradient(circle 2.5px, #16181c 90%, transparent) 0 50% / 40px 10px repeat-x, linear-gradient(#d0d4da, #7a808a); }
+[data-ds-theme="deck"] .ds-badge { border-radius: 6px; transform: rotate(-3deg); border: 2px solid #f1f2f4 !important; font-family: var(--ds-font-display); font-weight: 400; }
+[data-ds-theme="deck"] .ds-badge:nth-child(2n) { transform: rotate(2deg); }
+[data-ds-theme="deck"] .ds-button { font-family: var(--ds-font-display); font-weight: 400; letter-spacing: 0.04em; border-radius: 10px; }
+[data-ds-theme="deck"] .ds-button[data-variant="solid"] { box-shadow: 0 4px 0 #000; }
+[data-ds-theme="deck"] .ds-button[data-variant="solid"]:active:not(:disabled) { box-shadow: 0 1px 0 #000; transform: translateY(3px); }
+[data-ds-theme="deck"] .ds-progress { height: 14px; border-radius: 14px 14px 2px 2px / 14px 14px 2px 2px; background: #0c0d10; }
+[data-ds-theme="deck"] .ds-progress__bar { border-radius: inherit; }
+[data-ds-theme="deck"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); font-weight: 400; }
+[data-ds-theme="deck"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--ds-color-accent); }
+[data-ds-theme="deck"] .ds-input,
+[data-ds-theme="deck"] .ds-select__control,
+[data-ds-theme="deck"] .ds-textarea { border-radius: 10px; background: #111317; }

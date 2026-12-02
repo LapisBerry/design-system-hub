@@ -1,0 +1,24 @@
+/* Cargo personality: shipping containers: corrugated doors, codes, stacks. */
+
+[data-ds-theme="cargo"] { --cg-corr: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.35) 0 4px, rgba(0, 0, 0, 0.035) 4px 8px, transparent 8px 12px); background: var(--ds-color-bg); }
+
+[data-ds-theme="cargo"] .ds-heading { text-transform: uppercase; font-weight: 800; }
+[data-ds-theme="cargo"] .ds-heading[data-size="6"],
+[data-ds-theme="cargo"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="cargo"] .ds-card[data-variant="elevated"] { border: 3px solid #8a96a3; background: linear-gradient(90deg, transparent 10px, #6b7784 10px 14px, transparent 14px calc(100% - 14px), #6b7784 calc(100% - 14px) calc(100% - 10px), transparent 0), var(--cg-corr), var(--ds-color-surface); }
+[data-ds-theme="cargo"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 84%, transparent) 0 0), linear-gradient(#1d4f91 0 33%, #e05a1b 0 66%, #2e7d32 0) 0 0 / 100% 100%, var(--cg-corr); background-blend-mode: normal; }
+
+[data-ds-theme="cargo"] .ds-avatar { background: radial-gradient(circle, transparent 0 60%, rgba(0, 0, 0, 0.25) 62% 64%, transparent 66%), var(--ds-color-accent); color: #ffffff; font-family: var(--ds-font-display); font-weight: 800; font-size: calc(var(--_s) * 0.42); }
+[data-ds-theme="cargo"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, transparent 0 60%, rgba(0, 0, 0, 0.25) 62% 64%, transparent 66%), var(--ds-color-primary); }
+
+[data-ds-theme="cargo"] .ds-badge { border-radius: 0; font-family: var(--ds-font-display); font-weight: 700; letter-spacing: 0.08em; font-size: 0.95em; }
+[data-ds-theme="cargo"] .ds-divider { border: 0; height: 10px; background: repeating-linear-gradient(-45deg, #16202b 0 8px, #f2c14e 8px 16px); }
+[data-ds-theme="cargo"] .ds-progress { height: 14px; border-radius: 0; background: #c5cfd8; }
+[data-ds-theme="cargo"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, transparent calc(100% - 2px), #16202b 0) 0 0 / 30px 100%, var(--cg-corr), var(--_tone); }
+[data-ds-theme="cargo"] .ds-button { border-radius: 2px; text-transform: uppercase; font-family: var(--ds-font-display); font-weight: 700; letter-spacing: 0.1em; font-size: 1.05em; }
+[data-ds-theme="cargo"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); font-weight: 700; font-size: 1.05em; }
+[data-ds-theme="cargo"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--ds-color-accent); }
+[data-ds-theme="cargo"] .ds-input,
+[data-ds-theme="cargo"] .ds-select__control,
+[data-ds-theme="cargo"] .ds-textarea { border-radius: 2px; }

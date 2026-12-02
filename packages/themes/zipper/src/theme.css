@@ -1,0 +1,27 @@
+/* Zipper personality: zip fasteners: interlocking teeth, pulls, canvas. */
+
+[data-ds-theme="zipper"] {
+  --zp-teeth: linear-gradient(90deg, #8a9096 0 50%, transparent 50%) 0 0 / 6px 50% repeat-x, linear-gradient(90deg, transparent 50%, #6b7177 50%) 0 100% / 6px 50% repeat-x;
+  background: repeating-linear-gradient(45deg, rgba(27, 34, 40, 0.02) 0 1px, transparent 1px 3px), var(--ds-color-bg);
+}
+
+[data-ds-theme="zipper"] .ds-heading { text-transform: uppercase; }
+[data-ds-theme="zipper"] .ds-heading[data-size="6"],
+[data-ds-theme="zipper"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="zipper"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-6) + 12px); background: linear-gradient(#2f4858 0 0) 0 4px / 100% 10px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="zipper"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; left: 0; right: 0; top: 6px; height: 6px; background: var(--zp-teeth); }
+[data-ds-theme="zipper"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(0deg, rgba(27, 34, 40, 0.04) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(27, 34, 40, 0.04) 0 1px, transparent 1px 3px), var(--ds-color-surface-alt); outline: 1.5px dashed color-mix(in srgb, var(--ds-color-primary) 60%, transparent); outline-offset: -8px; }
+
+[data-ds-theme="zipper"] .ds-avatar { background: radial-gradient(circle, transparent 0 26%, #8a9096 28% 36%, transparent 38%) 50% 14% / 40% 40% no-repeat, linear-gradient(160deg, #d0d4d8, #7d838a 50%, #b8bcc0); color: #1b2228; font-family: var(--ds-font-display); font-weight: 700; border-radius: 30% 30% 46% 46%; }
+[data-ds-theme="zipper"] .ds-avatar > span { margin-top: 22%; }
+
+[data-ds-theme="zipper"] .ds-divider { border: 0; height: 8px; position: relative; background: var(--zp-teeth); }
+[data-ds-theme="zipper"] .ds-divider::after { content: ""; position: absolute; left: 30%; top: -4px; width: 14px; height: 16px; border-radius: 3px 3px 6px 6px; background: linear-gradient(160deg, #d0d4d8, #6b7177); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); }
+[data-ds-theme="zipper"] .ds-progress { height: 10px; border-radius: 0; background: linear-gradient(90deg, #c8cdd2 0 50%, transparent 50%) 0 0 / 6px 50% repeat-x, linear-gradient(90deg, transparent 50%, #c8cdd2 50%) 0 100% / 6px 50% repeat-x, #2f4858; }
+[data-ds-theme="zipper"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, #8a9096 0 50%, var(--_tone) 50%) 0 0 / 6px 100%; }
+[data-ds-theme="zipper"] .ds-button { border-radius: 4px; text-transform: uppercase; letter-spacing: 0.08em; font-family: var(--ds-font-display); font-weight: 600; font-size: 1.05em; }
+[data-ds-theme="zipper"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.18); }
+[data-ds-theme="zipper"] .ds-badge { border-radius: 3px; }
+[data-ds-theme="zipper"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: linear-gradient(90deg, #8a9096 0 50%, var(--ds-color-primary) 50%) 0 0 / 6px 4px; }
+[data-ds-theme="zipper"] .ds-switch__thumb { background: linear-gradient(160deg, #e0e4e8, #8a9096) !important; }
