@@ -1,0 +1,34 @@
+/* Copier personality: photocopied zines: toner speckle, staples, fluoro pink. */
+
+[data-ds-theme="copier"] {
+  --cp-toner: radial-gradient(circle 0.7px at 20% 30%, rgba(0, 0, 0, 0.35) 98%, transparent) 0 0 / 7px 9px, radial-gradient(circle 0.6px at 70% 60%, rgba(0, 0, 0, 0.25) 98%, transparent) 0 0 / 11px 8px, linear-gradient(90deg, transparent 0 12%, rgba(0, 0, 0, 0.04) 12% 13%, transparent 13% 64%, rgba(0, 0, 0, 0.05) 64% 66%, transparent 66%);
+  background: var(--cp-toner), var(--ds-color-bg);
+}
+@keyframes copier-jolt { 50% { transform: translate(2px, -1px); } }
+
+[data-ds-theme="copier"] .ds-heading[data-size="6"],
+[data-ds-theme="copier"] .ds-heading[data-size="5"] { width: fit-content; max-width: 100%; background: #141414; color: #ffffff; padding: 0.05em 0.25em; box-shadow: 6px 6px 0 #ff4f9a; transform: rotate(-1.5deg); }
+[data-ds-theme="copier"] .ds-heading[data-size="4"] { background: linear-gradient(transparent 55%, #ff4f9a 55% 90%, transparent 90%); width: fit-content; }
+
+[data-ds-theme="copier"] .ds-card { position: relative; background: var(--cp-toner), var(--ds-color-surface); border: 2px solid #141414 !important; }
+[data-ds-theme="copier"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; top: 10px; left: 50%; width: 34px; height: 6px; margin-left: -17px; border: 2px solid #8a8a88; border-bottom: 0; background: linear-gradient(#d8d8d6, #9a9a98); }
+[data-ds-theme="copier"] .ds-card[data-variant="filled"] { background: var(--cp-toner), var(--cp-toner), var(--ds-color-surface-alt); }
+
+[data-ds-theme="copier"] .ds-button[data-variant="solid"] { box-shadow: 3px 3px 0 #ff4f9a; }
+[data-ds-theme="copier"] .ds-button:active:not(:disabled) { animation: copier-jolt 0.12s steps(2) 2; }
+[data-ds-theme="copier"] .ds-button[data-variant="outline"] { border-width: 2px; }
+
+[data-ds-theme="copier"] .ds-avatar { border-radius: 0; background: radial-gradient(circle 1.6px, #141414 96%, transparent) 0 0 / 4px 4px, #ff4f9a; color: #ffffff; font-family: var(--ds-font-display); text-shadow: 0 0 0 #000, 2px 0 #141414, -2px 0 #141414, 0 2px #141414, 0 -2px #141414; border: 2px solid #141414; }
+[data-ds-theme="copier"] .ds-divider { border: 0; height: 8px; background: linear-gradient(90deg, transparent, rgba(0, 0, 0, 0.8) 6%, rgba(0, 0, 0, 0.55) 40%, rgba(0, 0, 0, 0.85) 70%, transparent 98%); filter: blur(0.6px); }
+[data-ds-theme="copier"] .ds-badge { border-radius: 0; background: #141414 !important; color: #ffffff !important; border-color: #141414 !important; }
+[data-ds-theme="copier"] .ds-badge[data-tone="accent"] { background: #ff4f9a !important; color: #141414 !important; }
+[data-ds-theme="copier"] .ds-progress { height: 14px; border-radius: 0; border: 2px solid #141414; background: var(--ds-color-surface); }
+[data-ds-theme="copier"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(-45deg, #141414 0 3px, transparent 3px 6px), var(--_tone); }
+[data-ds-theme="copier"] .ds-input,
+[data-ds-theme="copier"] .ds-select__control,
+[data-ds-theme="copier"] .ds-textarea { border: 2px solid #141414; background: var(--cp-toner), var(--ds-color-surface); }
+[data-ds-theme="copier"] .ds-tabs[data-variant="line"] .ds-tabs__tab[data-state="active"] { background: #141414; color: #ffffff; }
+[data-ds-theme="copier"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: #ff4f9a; }
+[data-ds-theme="copier"] .ds-switch__track { border-radius: 0; border-width: 2px; }
+[data-ds-theme="copier"] .ds-switch__thumb { border-radius: 0; }
+[data-ds-theme="copier"] .ds-tooltip__content { background: #ff4f9a; color: #141414; border: 2px solid #141414; }

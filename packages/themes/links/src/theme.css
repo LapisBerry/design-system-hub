@@ -1,0 +1,22 @@
+/* Links personality: golf clubs: fairway stripes, argyle, dimpled balls. */
+
+[data-ds-theme="links"] { background: linear-gradient(90deg, rgba(31, 95, 58, 0.035) 50%, transparent 50%) 0 0 / 160px 100%, var(--ds-color-bg); }
+
+[data-ds-theme="links"] .ds-heading[data-size="6"],
+[data-ds-theme="links"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="links"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(45deg, transparent 0 20px, rgba(255, 255, 255, 0.7) 20px 21px, transparent 21px 28px), repeating-linear-gradient(-45deg, transparent 0 20px, rgba(255, 255, 255, 0.7) 20px 21px, transparent 21px 28px), conic-gradient(from 45deg, color-mix(in srgb, var(--ds-color-accent) 30%, var(--ds-color-surface-alt)) 0 25%, var(--ds-color-surface-alt) 0 50%, color-mix(in srgb, var(--ds-color-primary) 14%, var(--ds-color-surface-alt)) 0 75%, var(--ds-color-surface-alt) 0) 0 0 / 56px 56px; }
+[data-ds-theme="links"] .ds-card[data-variant="elevated"] { border-top: 4px solid var(--ds-color-primary); }
+
+[data-ds-theme="links"] .ds-avatar { background: radial-gradient(circle 1.6px, rgba(0, 0, 0, 0.12) 96%, transparent) 0 0 / 6px 6px, radial-gradient(circle at 35% 30%, #ffffff, #e6ebe2 70%, #c9d1c4); color: var(--ds-color-primary); font-weight: 900; box-shadow: 0 2px 3px rgba(21, 36, 26, 0.25); }
+
+[data-ds-theme="links"] .ds-button { border-radius: 999px; }
+[data-ds-theme="links"] .ds-button[data-variant="solid"] { background-image: linear-gradient(90deg, rgba(255, 255, 255, 0.08) 50%, transparent 50%); background-size: 20px 100%; }
+
+[data-ds-theme="links"] .ds-progress { position: relative; height: 10px; overflow: visible; background: var(--ds-color-surface-alt); }
+[data-ds-theme="links"] .ds-progress::after { content: ""; position: absolute; right: 2px; bottom: 50%; width: 14px; height: 24px; background: linear-gradient(#c62828 0 0) 2px 0 / 12px 9px no-repeat, linear-gradient(var(--ds-color-text) 0 0) 0 0 / 2px 100% no-repeat; clip-path: polygon(0 0, 100% 20%, 15% 40%, 15% 100%, 0 100%); }
+[data-ds-theme="links"] .ds-progress__bar { background: linear-gradient(90deg, rgba(255, 255, 255, 0.12) 50%, transparent 50%) 0 0 / 16px 100%, var(--_tone); }
+[data-ds-theme="links"] .ds-divider { border: 0; height: 10px; background: linear-gradient(var(--ds-color-border) 0 0) 0 100% / 100% 1px no-repeat, linear-gradient(90deg, transparent 0 46%, var(--ds-color-text-muted) 46% 54%, transparent 54%) 0 0 / 28px 9px repeat-x; }
+[data-ds-theme="links"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="links"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; border-radius: 3px; }
+[data-ds-theme="links"] .ds-switch__thumb { background: radial-gradient(circle 1px, rgba(0, 0, 0, 0.2) 96%, transparent) 0 0 / 4px 4px, #ffffff !important; }

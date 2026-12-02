@@ -168,6 +168,38 @@ packages/
     ransom/             Ransom-note collage: torn magazine scraps, mixed cut-outs (light only)
     gilt/               Sign-painter gold leaf: outlined, shaded, on glass (dark only)
     psych/              Psychedelic posters: vibrating rings, melting shapes
+    agit/               Constructivist posters: diagonals, red wedges, slabs (light only)
+    copier/             Photocopied zines: toner speckle, staples, fluoro pink (light only)
+    portolan/           Sea charts: rhumb lines, wind roses, degree borders (light only)
+    glasshouse/         Victorian glasshouse: glazing bars, arched panes, ferns
+    rouge/              Cosmetics: powder compacts, lipstick bullets, swatches
+    score/              Sheet music: staves, note heads, dynamics markings
+    disco/              Disco: mirror balls, light spots, lit dance floors (dark only)
+    dossier/            Classified files: manila folders, stamps, redaction bars (light only)
+    triplicate/         Carbon-copy forms: stacked pink and yellow copies (light only)
+    whiteboard/         Dry-erase boards: marker strokes, magnets, smudges (light only)
+    seal/               Wax seals and letters: puddled seals, envelope flaps
+    rune/               Runestones: granite speckle, carved slabs, amethyst (light only)
+    links/              Golf clubs: fairway stripes, argyle, dimpled balls (light only)
+    piste/              Ski resorts: corduroy snow, trail signs, lift tickets
+    tackle/             Tackle boxes: compartments, bobbers, lures, reels (light only)
+    alley/              Neon bowling: lane arrows, swirled balls, neon script (dark only)
+    silks/              Racecourses: jockey silks, caps, saddlecloths, rails (light only)
+    fresco/             Renaissance frescoes: lime plaster, halos, painted borders (light only)
+    cave/               Cave paintings: rock walls, ochre hands, tally marks (light only)
+    impasto/            Thick oil paint: ridged strokes, paint blobs, canvas (light only)
+    fizz/               Soda fountains: rising bubbles, bottle caps, wave labels (light only)
+    suds/               Laundromats: porthole avatars, soap bubbles, clotheslines (light only)
+    motel/              Roadside motels: arrow signs, key fobs, starbursts (light only)
+    exhibit/            Museum galleries: matted frames, wall labels, velvet ropes (light only)
+    domino/             Domino tables: ivory tiles, pips, green baize (dark only)
+    wrap/               Packaging: bubble wrap, FRAGILE tape, squishy buttons (light only)
+    camo/               Military surplus: camo blobs, stencils, dog tags (light only)
+    rain/               Rainy windows: streaks, droplets, umbrellas, ripples
+    morse/              Telegraph offices: Morse dividers, ticker tape, keys (light only)
+    exam/               Answer sheets: timing marks, pencil bubbles, red pen (light only)
+    viewfinder/         Camera viewfinders: focus brackets, REC dot, thirds grid (dark only)
+    alchemy/            Alchemy: squared-circle sigils, astrolabes, gilt, flasks (dark only)
 apps/
   showcase/             Vite + React gallery, compare view, token docs
 scripts/
@@ -348,6 +380,38 @@ pnpm check:contrast
 | **Ransom** | Torn-paper heading strips in clashing colours, snipped scrap buttons at odd angles, jagged glued-down cards, cut-letter avatars | Zines and music, fashion and editorial campaigns, creative studios | Light only |
 | **Gilt** | Burnished gold-leaf headings with outline and shade, gilded buttons with a light sweep, bevelled glass cards, pinstripe flourishes | Barbers and bars, tattoo studios, craft brands, storefronts | Dark only |
 | **Psych** | Vibrating concentric-ring fills and avatars, stacked echo-outline headings, melting liquid buttons, wavy ribbon dividers | Music and festivals, art events, record shops, bold brands | Light, dark |
+| **Agit** | Diagonal red wedges across cards, skewed block buttons, circle-and-bar avatars, wedge dividers, slanted charging progress | Campaigns and activism, editorial features, events | Light only |
+| **Copier** | Toner speckle and drum streaks, stapled page cards, cut-paste black heading blocks with fluoro highlight, halftone stamp avatars | Zines and punk scenes, indie labels, DIY events, activists | Light only |
+| **Portolan** | Rhumb lines radiating across the page, compass-rose avatars, degree-tick chart borders, league-scale dividers, a compass-needle spinner | Travel and exploration, maritime history, fantasy maps, games | Light only |
+| **Glasshouse** | Iron glazing-bar grid with condensation, arched-pane cards in white iron frames, misted fern-shadow fills, flowerpot avatars, vine progress | Garden centres, botanical gardens, plant care, wellness | Light, dark |
+| **Rouge** | Powder-compact avatars with mirror sheen, slant-tipped lipstick buttons, powder-dusted fills, shade-swatch badges, lipstick-swipe dividers | Beauty and cosmetics, salons, fashion, gifting | Light, dark |
+| **Score** | Five-line staves in fills and dividers, note-head avatars with stems, dynamics-style italic badges, a staff progress bar, metronome spinner | Music schools, orchestras and choirs, composers, concerts | Light, dark |
+| **Disco** | Faceted mirror-ball avatars, scattered light spots, glitter-sweep buttons, underlit dance-floor cards, light-tile dividers, chasing-light progress | Nightlife and parties, music events, celebrations, social apps | Dark only |
+| **Dossier** | Manila folder cards with tabs, red stamped headings, redaction bars, rubber-stamp badges, paper-clipped cards, mugshot avatars | Mystery and spy games, investigative journalism, security tools | Light only |
+| **Triplicate** | Cards stacked over pink and yellow copies, boxed form fields, rubber-stamp avatars, tear-here perforations, carbon-smudge progress | Admin tools, invoicing and receipts, logistics, back office | Light only |
+| **Whiteboard** | Half-erased smudges on the page, magnet-pinned cards, hand-lettered headings, wobbly drawn button outlines, tapering marker dividers | Brainstorming, classrooms, team retros, planning | Light only |
+| **Seal** | Puddled wax-seal avatars with pressed initials, folded-letter cards with an envelope flap, sealed ribbon dividers, ribbon-tab badges | Invitations and weddings, stationery, private clubs | Light, dark |
+| **Rune** | Granite-speckled page, chiselled slab cards, incised headings, round-topped runestone avatars, groove dividers, glowing amethyst channels | Fantasy games, lore wikis, tabletop campaigns, myth brands | Light only |
+| **Links** | Mown fairway stripes, argyle-knit filled cards, dimpled golf-ball avatars, flagstick progress, a row-of-tees divider | Golf and country clubs, sports booking, resorts, scorekeeping | Light only |
+| **Piste** | Groomed-corduroy page, green circle / blue square / black diamond badges, punched lift-ticket cards, goggle avatars, slalom-gate dividers | Ski resorts, outdoor sports, travel booking, winter events | Light, dark |
+| **Tackle** | Compartment-tray filled cards, red-and-white bobber avatars, scaled lure buttons, fishing-line dividers with a hook, a reel spinner | Outdoor hobbies, fishing and boating, guides, weekend apps | Light only |
+| **Alley** | Blacklit lane with aiming arrows, swirled three-hole bowling-ball avatars, neon-rimmed cards, looping neon script headings, lane-arrow dividers | Bowling and arcades, bars and nightlife, leagues, casual games | Dark only |
+| **Silks** | Jockey-silk bands in quarters, hoops and chevrons, peaked-cap avatars, numbered saddlecloth badges, white-rail dividers, furlong progress | Racing and equestrian, sports info, derby days, fashion | Light only |
+| **Fresco** | Lime plaster with craquelure and giornata patches, painted-border panel cards, gilded-halo avatars, inscriptional caps, fictive-marble dividers | Museums and heritage, art history, churches, cultural tourism | Light only |
+| **Cave** | Mottled ochre-stained rock wall, blown-pigment avatars, daubed headings, charcoal-outlined rock cards, finger-dot dividers, tally progress | Prehistory and archaeology, outdoor adventure, kids, craft | Light only |
+| **Impasto** | Ridged loaded-brush buttons and badges, squeezed paint-blob avatars, canvas-weave fills, fat-face headings, a stroke divider that runs dry | Art studios and classes, galleries, portfolios, craft supplies | Light only |
+| **Fizz** | Rising bubbles through the page, crimped bottle-cap avatars, wave-band label cards, bouncy script headings, bubbly progress | Drinks and snacks, cafés and diners, summer promotions | Light only |
+| **Suds** | Washing-machine porthole avatars, iridescent soap bubbles, peg-hung cards, clothesline dividers, a spin-cycle spinner | Laundry and cleaning, household apps, utilities, booking | Light only |
+| **Motel** | Bulb-ringed arrow-sign buttons, diamond key-fob avatars, sputnik starburst cards, neon script headings, pool-tile fills, boomerang dividers | Travel and hospitality, retro brands, road trips, diners | Light only |
+| **Exhibit** | Matted framed cards, small-caps wall-label fills, framed-miniature avatars, velvet-rope dividers with stanchions, a hairline progress | Museums and galleries, auction houses, portfolios, editorial | Light only |
+| **Domino** | Ivory domino-tile avatars with pips, black lacquer cards with a brass pin, baize fills, half-tile badges, pip-run dividers, tile-by-tile progress | Game nights, board-game cafés, clubs, scorekeeping | Dark only |
+| **Wrap** | Glossy bubble-wrap fills, FRAGILE-taped card corners, plump bubble avatars, buttons that squish on press, packing-tape dividers | Shipping and e-commerce, delivery tracking, moving, launches | Light only |
+| **Camo** | Woodland camo fills, spray-stencilled headings, dog-tag avatars, ammo-box latch cards, webbing-and-buckle dividers, stitched webbing progress | Outdoor and survival gear, airsoft, bootcamps, rugged products | Light only |
+| **Rain** | Diagonal rain streaks, droplet-beaded glass cards, umbrella-from-above avatars, puddle-ripple dividers, a drop-ring spinner | Weather, journaling and meditation, sleep sounds, reading | Light, dark |
+| **Morse** | Morse-code dot-dash dividers, punched ticker-tape progress, telegram-form cards with header bands, telegraph-key avatars, a blinking lamp spinner | Messaging and notifications, archives, puzzle games, comms | Light only |
+| **Exam** | Answer-sheet timing marks down the page, graphite bubble avatars, empty-bubble dividers, red-pen ticks on headings, ruled booklet fills | Education and testing, quizzes, study tools, certification | Light only |
+| **Viewfinder** | Corner focus-bracket cards, rule-of-thirds fills, autofocus-point avatars, blinking REC badges, exposure-scale dividers, battery-meter progress | Photo and video apps, creator tools, camera gear, festivals | Dark only |
+| **Alchemy** | Squared-circle sigil avatars, astrolabe-ring cards, gilded wandering headings, sun-and-moon dividers, bubbling flask progress, a rune-ring spinner | Fantasy and occult games, tarot and astrology, craft spirits | Dark only |
 
 Every theme passes the contrast checks in `packages/core/src/tokens/contrast.ts` (4.5:1 for body text and primary button labels, 3:1 for large text and UI parts) in every mode it supports.
 

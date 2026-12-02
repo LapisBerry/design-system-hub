@@ -1,0 +1,25 @@
+/* Glasshouse personality: victorian glasshouse: glazing bars, arched panes, ferns. */
+
+[data-ds-theme="glasshouse"] {
+  --gh-bar: color-mix(in srgb, var(--ds-color-text) 9%, transparent);
+  --gh-iron: #ffffff;
+  background: linear-gradient(90deg, var(--gh-bar) 0 2px, transparent 2px) 0 0 / 120px 100%, linear-gradient(var(--gh-bar) 0 2px, transparent 2px) 0 0 / 100% 160px, radial-gradient(circle 1.5px, rgba(255, 255, 255, 0.6) 96%, transparent) 0 0 / 17px 23px, var(--ds-color-bg);
+}
+[data-ds-theme="glasshouse"][data-ds-mode="dark"] { --gh-iron: #3a5244; }
+
+[data-ds-theme="glasshouse"] .ds-card[data-variant="elevated"] { border-radius: 120px 120px 12px 12px / 60px 60px 12px 12px; border: 6px solid var(--gh-iron); box-shadow: 0 0 0 1px var(--ds-color-border), inset 0 0 0 1px var(--ds-color-border), var(--ds-shadow-md); background: linear-gradient(160deg, rgba(255, 255, 255, 0.5), transparent 40%), var(--ds-color-surface); padding-top: calc(var(--ds-space-8) + 16px); }
+[data-ds-theme="glasshouse"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 60% 40% at 80% 90%, color-mix(in srgb, var(--ds-color-primary) 18%, transparent), transparent), repeating-linear-gradient(60deg, transparent 0 8px, color-mix(in srgb, var(--ds-color-primary) 7%, transparent) 8px 9px), var(--ds-color-surface-alt); backdrop-filter: blur(6px); }
+
+[data-ds-theme="glasshouse"] .ds-avatar { border-radius: 4px 4px 40% 40% / 4px 4px 30% 30%; background: linear-gradient(#b85c38 0 22%, #9a4a2c 22% 28%, #c56a43 28%); color: #fff4ea; font-weight: 700; box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.12); overflow: visible; position: relative; }
+[data-ds-theme="glasshouse"] .ds-avatar::before { content: ""; position: absolute; left: 50%; bottom: 92%; width: 14px; height: 12px; margin-left: -7px; border-radius: 100% 0; background: #2d6a4f; transform: rotate(-20deg); }
+
+[data-ds-theme="glasshouse"] .ds-divider { border: 0; height: 12px; background: radial-gradient(circle 3px at 50% 3px, var(--ds-color-text-muted) 96%, transparent) 0 0 / 24px 12px repeat-x, linear-gradient(var(--ds-color-text-muted) 0 0) 0 4px / 100% 2px no-repeat, linear-gradient(90deg, var(--ds-color-text-muted) 0 2px, transparent 2px) 11px 4px / 24px 8px repeat-x; opacity: 0.7; }
+[data-ds-theme="glasshouse"] .ds-progress { height: 10px; background: linear-gradient(90deg, var(--ds-color-border) 0 1px, transparent 1px) 0 0 / 14px 100%, var(--ds-color-surface-alt); }
+[data-ds-theme="glasshouse"] .ds-progress__bar { background: radial-gradient(ellipse 4px 3px at 50% 30%, color-mix(in srgb, var(--_tone) 60%, white) 96%, transparent) 0 0 / 14px 10px, var(--_tone); }
+[data-ds-theme="glasshouse"] .ds-button[data-variant="solid"] { background-image: linear-gradient(rgba(255, 255, 255, 0.18), transparent); }
+[data-ds-theme="glasshouse"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="glasshouse"] .ds-input,
+[data-ds-theme="glasshouse"] .ds-select__control,
+[data-ds-theme="glasshouse"] .ds-textarea { background: linear-gradient(160deg, rgba(255, 255, 255, 0.4), transparent 50%), var(--ds-color-surface); }
+[data-ds-theme="glasshouse"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; border-radius: 3px; }
+[data-ds-theme="glasshouse"] .ds-switch__track[data-state="on"] .ds-switch__thumb { border-radius: 100% 0; }

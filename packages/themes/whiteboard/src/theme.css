@@ -1,0 +1,30 @@
+/* Whiteboard personality: dry-erase boards: marker strokes, magnets, smudges. */
+
+[data-ds-theme="whiteboard"] { background: radial-gradient(ellipse 22% 8% at 20% 18%, rgba(27, 127, 79, 0.06), transparent), radial-gradient(ellipse 30% 6% at 74% 46%, rgba(142, 36, 170, 0.05), transparent), radial-gradient(ellipse 18% 10% at 40% 82%, rgba(21, 101, 192, 0.05), transparent), linear-gradient(135deg, rgba(255, 255, 255, 0.6), transparent 40%), var(--ds-color-bg); }
+
+[data-ds-theme="whiteboard"] .ds-heading[data-size="6"],
+[data-ds-theme="whiteboard"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+[data-ds-theme="whiteboard"] .ds-heading[data-size="4"] { background: linear-gradient(100deg, var(--ds-color-accent) 0 90%, transparent) 0 100% / 100% 3px no-repeat; width: fit-content; max-width: 100%; padding-bottom: 2px; }
+
+[data-ds-theme="whiteboard"] .ds-card { position: relative; }
+[data-ds-theme="whiteboard"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: -9px; left: 50%; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.6), transparent 45%), #c62828; box-shadow: 0 2px 3px rgba(0, 0, 0, 0.3); }
+[data-ds-theme="whiteboard"] .ds-card[data-variant="outline"] { border: 2px solid var(--ds-color-text); border-radius: 14px 6px 18px 8px / 8px 16px 6px 14px; }
+
+[data-ds-theme="whiteboard"] .ds-button { border-radius: 16px 6px 14px 8px / 8px 14px 6px 16px; }
+[data-ds-theme="whiteboard"] .ds-button[data-variant="outline"] { border-width: 2px; }
+[data-ds-theme="whiteboard"] .ds-button[data-variant="solid"] { box-shadow: 1px 2px 0 rgba(0, 0, 0, 0.25); }
+
+[data-ds-theme="whiteboard"] .ds-avatar { background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.55), transparent 45%), var(--ds-color-primary); color: #ffffff; font-family: var(--ds-font-display); font-weight: 700; box-shadow: 0 3px 4px rgba(0, 0, 0, 0.25); }
+[data-ds-theme="whiteboard"] .ds-avatar:nth-child(3n+2) { background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.55), transparent 45%), var(--ds-color-accent); }
+[data-ds-theme="whiteboard"] .ds-avatar:nth-child(3n) { background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.55), transparent 45%), #1565c0; }
+
+[data-ds-theme="whiteboard"] .ds-divider { border: 0; height: 4px; border-radius: 4px 1px 1px 4px; background: linear-gradient(90deg, var(--ds-color-text) 60%, color-mix(in srgb, var(--ds-color-text) 30%, transparent)); transform: rotate(-0.4deg); }
+[data-ds-theme="whiteboard"] .ds-progress { height: 12px; border: 2px solid var(--ds-color-text); border-radius: 10px 4px 10px 4px; background: transparent; }
+[data-ds-theme="whiteboard"] .ds-progress__bar { border-radius: 8px 2px 8px 2px; background: repeating-linear-gradient(-55deg, var(--_tone) 0 3px, transparent 3px 6px); }
+[data-ds-theme="whiteboard"] .ds-badge { border-radius: 10px 4px 10px 4px; font-family: var(--ds-font-display); }
+[data-ds-theme="whiteboard"] .ds-input,
+[data-ds-theme="whiteboard"] .ds-select__control,
+[data-ds-theme="whiteboard"] .ds-textarea { border-width: 2px; border-radius: 10px 4px 12px 6px / 6px 12px 4px 10px; }
+[data-ds-theme="whiteboard"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-family: var(--ds-font-display); }
+[data-ds-theme="whiteboard"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; border-radius: 3px; background: var(--ds-color-accent); }
+[data-ds-theme="whiteboard"] .ds-tooltip__content { font-family: var(--ds-font-display); }

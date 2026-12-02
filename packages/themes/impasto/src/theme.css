@@ -1,0 +1,30 @@
+/* Impasto personality: thick oil paint: ridged strokes, paint blobs, canvas. */
+
+[data-ds-theme="impasto"] {
+  --im-ridge: repeating-linear-gradient(-8deg, rgba(255, 255, 255, 0.22) 0 2px, transparent 2px 5px, rgba(0, 0, 0, 0.12) 5px 6px, transparent 6px 9px);
+  --im-weave: repeating-linear-gradient(0deg, rgba(30, 26, 42, 0.05) 0 1px, transparent 1px 3px), repeating-linear-gradient(90deg, rgba(30, 26, 42, 0.05) 0 1px, transparent 1px 3px);
+  background: var(--im-weave), var(--ds-color-bg);
+}
+
+[data-ds-theme="impasto"] .ds-heading[data-size="6"],
+[data-ds-theme="impasto"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); font-weight: 400; }
+
+[data-ds-theme="impasto"] .ds-button { border-radius: 18px 8px 20px 10px / 10px 20px 8px 18px; }
+[data-ds-theme="impasto"] .ds-button[data-variant="solid"] { background-image: var(--im-ridge); box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.15), 0 2px 0 rgba(0, 0, 0, 0.1); }
+[data-ds-theme="impasto"] .ds-badge { border-radius: 12px 4px 12px 4px; background-image: var(--im-ridge); }
+
+[data-ds-theme="impasto"] .ds-avatar { border-radius: 58% 42% 50% 50% / 46% 54% 46% 54%; background: radial-gradient(ellipse 30% 20% at 35% 30%, rgba(255, 255, 255, 0.6), transparent), var(--im-ridge), var(--ds-color-accent); color: #1e1a2a; font-weight: 700; box-shadow: inset -3px -4px 0 rgba(0, 0, 0, 0.12), 0 2px 3px rgba(0, 0, 0, 0.15); }
+[data-ds-theme="impasto"] .ds-avatar:nth-child(3n+2) { background: radial-gradient(ellipse 30% 20% at 35% 30%, rgba(255, 255, 255, 0.5), transparent), var(--im-ridge), var(--ds-color-primary); color: #ffffff; border-radius: 46% 54% 42% 58% / 54% 46% 54% 46%; }
+[data-ds-theme="impasto"] .ds-avatar:nth-child(3n) { background: radial-gradient(ellipse 30% 20% at 35% 30%, rgba(255, 255, 255, 0.5), transparent), var(--im-ridge), #2e8a6a; color: #ffffff; }
+
+[data-ds-theme="impasto"] .ds-card[data-variant="filled"] { background: var(--im-weave), var(--im-weave), var(--ds-color-surface-alt); }
+[data-ds-theme="impasto"] .ds-card[data-variant="elevated"] { border: 1px solid var(--ds-color-border); }
+
+[data-ds-theme="impasto"] .ds-divider { border: 0; height: 10px; border-radius: 10px 40% 40% 10px / 10px 50% 50% 10px; background: var(--im-ridge), linear-gradient(90deg, var(--ds-color-primary) 55%, color-mix(in srgb, var(--ds-color-primary) 40%, transparent) 85%, transparent); }
+[data-ds-theme="impasto"] .ds-progress { height: 12px; border-radius: 6px; background: var(--ds-color-surface-alt); }
+[data-ds-theme="impasto"] .ds-progress__bar { border-radius: 6px 40% 40% 6px / 6px 50% 50% 6px; background: linear-gradient(175deg, rgba(255, 255, 255, 0.35), transparent 40%, rgba(0, 0, 0, 0.12)), var(--_tone); }
+[data-ds-theme="impasto"] .ds-input,
+[data-ds-theme="impasto"] .ds-select__control,
+[data-ds-theme="impasto"] .ds-textarea { border-radius: 10px 4px 12px 6px / 6px 12px 4px 10px; }
+[data-ds-theme="impasto"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 5px; border-radius: 5px 40% 40% 5px; background: var(--im-ridge), var(--ds-color-accent); }
+[data-ds-theme="impasto"] .ds-switch__thumb { background: var(--im-ridge), #ffffff !important; }

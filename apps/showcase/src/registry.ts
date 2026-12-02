@@ -159,6 +159,38 @@ import { copybook } from "@dsh/theme-copybook";
 import { ransom } from "@dsh/theme-ransom";
 import { gilt } from "@dsh/theme-gilt";
 import { psych } from "@dsh/theme-psych";
+import { agit } from "@dsh/theme-agit";
+import { copier } from "@dsh/theme-copier";
+import { portolan } from "@dsh/theme-portolan";
+import { glasshouse } from "@dsh/theme-glasshouse";
+import { rouge } from "@dsh/theme-rouge";
+import { score } from "@dsh/theme-score";
+import { disco } from "@dsh/theme-disco";
+import { dossier } from "@dsh/theme-dossier";
+import { triplicate } from "@dsh/theme-triplicate";
+import { whiteboard } from "@dsh/theme-whiteboard";
+import { seal } from "@dsh/theme-seal";
+import { rune } from "@dsh/theme-rune";
+import { links } from "@dsh/theme-links";
+import { piste } from "@dsh/theme-piste";
+import { tackle } from "@dsh/theme-tackle";
+import { alley } from "@dsh/theme-alley";
+import { silks } from "@dsh/theme-silks";
+import { fresco } from "@dsh/theme-fresco";
+import { cave } from "@dsh/theme-cave";
+import { impasto } from "@dsh/theme-impasto";
+import { fizz } from "@dsh/theme-fizz";
+import { suds } from "@dsh/theme-suds";
+import { motel } from "@dsh/theme-motel";
+import { exhibit } from "@dsh/theme-exhibit";
+import { domino } from "@dsh/theme-domino";
+import { wrap } from "@dsh/theme-wrap";
+import { camo } from "@dsh/theme-camo";
+import { rain } from "@dsh/theme-rain";
+import { morse } from "@dsh/theme-morse";
+import { exam } from "@dsh/theme-exam";
+import { viewfinder } from "@dsh/theme-viewfinder";
+import { alchemy } from "@dsh/theme-alchemy";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -321,6 +353,38 @@ import "@dsh/theme-copybook/theme.css";
 import "@dsh/theme-ransom/theme.css";
 import "@dsh/theme-gilt/theme.css";
 import "@dsh/theme-psych/theme.css";
+import "@dsh/theme-agit/theme.css";
+import "@dsh/theme-copier/theme.css";
+import "@dsh/theme-portolan/theme.css";
+import "@dsh/theme-glasshouse/theme.css";
+import "@dsh/theme-rouge/theme.css";
+import "@dsh/theme-score/theme.css";
+import "@dsh/theme-disco/theme.css";
+import "@dsh/theme-dossier/theme.css";
+import "@dsh/theme-triplicate/theme.css";
+import "@dsh/theme-whiteboard/theme.css";
+import "@dsh/theme-seal/theme.css";
+import "@dsh/theme-rune/theme.css";
+import "@dsh/theme-links/theme.css";
+import "@dsh/theme-piste/theme.css";
+import "@dsh/theme-tackle/theme.css";
+import "@dsh/theme-alley/theme.css";
+import "@dsh/theme-silks/theme.css";
+import "@dsh/theme-fresco/theme.css";
+import "@dsh/theme-cave/theme.css";
+import "@dsh/theme-impasto/theme.css";
+import "@dsh/theme-fizz/theme.css";
+import "@dsh/theme-suds/theme.css";
+import "@dsh/theme-motel/theme.css";
+import "@dsh/theme-exhibit/theme.css";
+import "@dsh/theme-domino/theme.css";
+import "@dsh/theme-wrap/theme.css";
+import "@dsh/theme-camo/theme.css";
+import "@dsh/theme-rain/theme.css";
+import "@dsh/theme-morse/theme.css";
+import "@dsh/theme-exam/theme.css";
+import "@dsh/theme-viewfinder/theme.css";
+import "@dsh/theme-alchemy/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -484,6 +548,38 @@ export const THEMES: ThemeDefinition[] = [
   ransom,
   gilt,
   psych,
+  agit,
+  copier,
+  portolan,
+  glasshouse,
+  rouge,
+  score,
+  disco,
+  dossier,
+  triplicate,
+  whiteboard,
+  seal,
+  rune,
+  links,
+  piste,
+  tackle,
+  alley,
+  silks,
+  fresco,
+  cave,
+  impasto,
+  fizz,
+  suds,
+  motel,
+  exhibit,
+  domino,
+  wrap,
+  camo,
+  rain,
+  morse,
+  exam,
+  viewfinder,
+  alchemy,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

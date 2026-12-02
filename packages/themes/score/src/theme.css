@@ -1,0 +1,27 @@
+/* Score personality: sheet music: staves, note heads, dynamics markings. */
+
+[data-ds-theme="score"] { --sc-staff: repeating-linear-gradient(transparent 0 7px, color-mix(in srgb, var(--ds-color-text) 30%, transparent) 7px 8px); }
+
+[data-ds-theme="score"] .ds-heading { font-weight: 400; }
+[data-ds-theme="score"] .ds-heading[data-size="6"],
+[data-ds-theme="score"] .ds-heading[data-size="5"] { font-style: italic; }
+
+[data-ds-theme="score"] .ds-card[data-variant="filled"] { background: var(--sc-staff) 0 16px / 100% 40px no-repeat, var(--sc-staff) 0 80px / 100% 40px no-repeat, var(--ds-color-surface-alt); }
+[data-ds-theme="score"] .ds-card[data-variant="elevated"] { border: 1px solid var(--ds-color-border); border-left: 4px double var(--ds-color-text); }
+
+[data-ds-theme="score"] .ds-avatar { position: relative; overflow: visible; border-radius: 50%; background: var(--ds-color-text); color: var(--ds-color-bg); transform: rotate(-20deg); font-family: var(--ds-font-display); font-style: italic; border-radius: 50% / 42%; }
+[data-ds-theme="score"] .ds-avatar > span { transform: rotate(20deg); }
+[data-ds-theme="score"] .ds-avatar::after { content: ""; position: absolute; right: 1px; bottom: 50%; width: 2px; height: 120%; background: var(--ds-color-text); }
+[data-ds-theme="score"] .ds-avatar:nth-child(2n) { background: var(--ds-color-surface); color: var(--ds-color-text); box-shadow: inset 0 0 0 2px var(--ds-color-text); }
+
+[data-ds-theme="score"] .ds-divider { border: 0; height: 33px; background: linear-gradient(90deg, var(--ds-color-text) 0 2px, transparent 2px) 100% 0 / 2px 100% no-repeat, linear-gradient(90deg, var(--ds-color-text) 0 2px, transparent 2px) 0 0 / 2px 100% no-repeat, repeating-linear-gradient(transparent 0 7px, color-mix(in srgb, var(--ds-color-text) 45%, transparent) 7px 8px); }
+[data-ds-theme="score"] .ds-badge { font-family: var(--ds-font-display); font-style: italic; font-weight: 700; text-transform: lowercase; letter-spacing: 0.02em; font-size: var(--ds-text-0); border-radius: 2px; }
+[data-ds-theme="score"] .ds-progress { height: 17px; border-radius: 0; background: repeating-linear-gradient(transparent 0 3px, color-mix(in srgb, var(--ds-color-text) 35%, transparent) 3px 4px); }
+[data-ds-theme="score"] .ds-progress__bar { border-radius: 0; background: radial-gradient(ellipse 4px 3px at 50% 50%, var(--_tone) 96%, transparent) 0 0 / 14px 100%; }
+[data-ds-theme="score"] .ds-spinner { border: 0; border-radius: 0; background: linear-gradient(currentColor 0 0) 50% 100% / 2px 90% no-repeat, linear-gradient(transparent 0 30%, currentColor 30% 42%, transparent 42%) 50% 0 / 8px 100% no-repeat; transform-origin: 50% 100%; animation: score-tick 1s ease-in-out infinite alternate; }
+@keyframes score-tick { from { transform: rotate(-30deg); } to { transform: rotate(30deg); } }
+[data-ds-theme="score"] .ds-button { letter-spacing: 0.12em; font-weight: 600; }
+[data-ds-theme="score"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 1px; }
+[data-ds-theme="score"] .ds-input,
+[data-ds-theme="score"] .ds-select__control,
+[data-ds-theme="score"] .ds-textarea { border-width: 0 0 1px; border-radius: 0; background: transparent; }

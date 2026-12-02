@@ -1,0 +1,23 @@
+/* Portolan personality: sea charts: rhumb lines, wind roses, degree borders. */
+
+[data-ds-theme="portolan"] { background: repeating-conic-gradient(from 0deg at 85% 15%, rgba(44, 90, 122, 0.16) 0 0.3deg, transparent 0.3deg 11.25deg), radial-gradient(ellipse at 50% 50%, transparent 55%, rgba(120, 90, 40, 0.18)), var(--ds-color-bg); }
+
+[data-ds-theme="portolan"] .ds-heading[data-size="6"],
+[data-ds-theme="portolan"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+
+[data-ds-theme="portolan"] .ds-card[data-variant="elevated"],
+[data-ds-theme="portolan"] .ds-dialog__panel { border: 8px solid transparent; background: linear-gradient(var(--ds-color-surface) 0 0) padding-box, repeating-linear-gradient(90deg, #22201a 0 10px, #f8f0da 10px 20px) border-box; box-shadow: 0 0 0 1px #22201a, inset 0 0 0 1px #22201a, var(--ds-shadow-md); }
+
+[data-ds-theme="portolan"] .ds-avatar { position: relative; background: conic-gradient(from -22.5deg, transparent 0 10deg, var(--ds-color-accent) 10deg 35deg, transparent 35deg 55deg, var(--ds-color-primary) 55deg 80deg, transparent 80deg 100deg, var(--ds-color-accent) 100deg 125deg, transparent 125deg 145deg, var(--ds-color-primary) 145deg 170deg, transparent 170deg 190deg, var(--ds-color-accent) 190deg 215deg, transparent 215deg 235deg, var(--ds-color-primary) 235deg 260deg, transparent 260deg 280deg, var(--ds-color-accent) 280deg 305deg, transparent 305deg 325deg, var(--ds-color-primary) 325deg 350deg, transparent 350deg); color: var(--ds-color-text); font-family: var(--ds-font-display); }
+[data-ds-theme="portolan"] .ds-avatar > span { display: grid; place-items: center; width: 58%; height: 58%; border-radius: 50%; background: var(--ds-color-surface); border: 1px solid var(--ds-color-text); font-size: calc(var(--_s) * 0.24); }
+
+[data-ds-theme="portolan"] .ds-divider { border: 0; height: 10px; background: linear-gradient(90deg, #22201a 0 1px, transparent 1px) 0 0 / 10% 100%, linear-gradient(90deg, #22201a 50%, #f8f0da 50%) 0 50% / 20% 4px repeat-x; box-shadow: inset 0 0 0 1px #22201a; height: 6px; }
+[data-ds-theme="portolan"] .ds-spinner { border: 0; background: conic-gradient(from -8deg, transparent 0, var(--ds-color-accent) 0 16deg, transparent 16deg 172deg, currentColor 172deg 188deg, transparent 188deg); -webkit-mask: linear-gradient(90deg, transparent 42%, #000 42% 58%, transparent 58%); mask: linear-gradient(90deg, transparent 42%, #000 42% 58%, transparent 58%); animation-duration: 2.4s; }
+[data-ds-theme="portolan"] .ds-progress { height: 8px; border-radius: 0; border: 1px solid #22201a; background: linear-gradient(90deg, #22201a 50%, transparent 50%) 0 0 / 20% 100%; }
+[data-ds-theme="portolan"] .ds-progress__bar { border-radius: 0; opacity: 0.9; }
+[data-ds-theme="portolan"] .ds-button { font-family: var(--ds-font-display); }
+[data-ds-theme="portolan"] .ds-badge { border-radius: 2px; font-style: italic; text-transform: none; }
+[data-ds-theme="portolan"] .ds-input,
+[data-ds-theme="portolan"] .ds-select__control,
+[data-ds-theme="portolan"] .ds-textarea { background: color-mix(in srgb, var(--ds-color-surface) 80%, transparent); }
+[data-ds-theme="portolan"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: linear-gradient(90deg, #22201a 50%, transparent 50%) 0 0 / 8px 3px; }

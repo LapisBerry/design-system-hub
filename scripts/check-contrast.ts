@@ -163,6 +163,38 @@ import { copybook } from "@dsh/theme-copybook";
 import { ransom } from "@dsh/theme-ransom";
 import { gilt } from "@dsh/theme-gilt";
 import { psych } from "@dsh/theme-psych";
+import { agit } from "@dsh/theme-agit";
+import { copier } from "@dsh/theme-copier";
+import { portolan } from "@dsh/theme-portolan";
+import { glasshouse } from "@dsh/theme-glasshouse";
+import { rouge } from "@dsh/theme-rouge";
+import { score } from "@dsh/theme-score";
+import { disco } from "@dsh/theme-disco";
+import { dossier } from "@dsh/theme-dossier";
+import { triplicate } from "@dsh/theme-triplicate";
+import { whiteboard } from "@dsh/theme-whiteboard";
+import { seal } from "@dsh/theme-seal";
+import { rune } from "@dsh/theme-rune";
+import { links } from "@dsh/theme-links";
+import { piste } from "@dsh/theme-piste";
+import { tackle } from "@dsh/theme-tackle";
+import { alley } from "@dsh/theme-alley";
+import { silks } from "@dsh/theme-silks";
+import { fresco } from "@dsh/theme-fresco";
+import { cave } from "@dsh/theme-cave";
+import { impasto } from "@dsh/theme-impasto";
+import { fizz } from "@dsh/theme-fizz";
+import { suds } from "@dsh/theme-suds";
+import { motel } from "@dsh/theme-motel";
+import { exhibit } from "@dsh/theme-exhibit";
+import { domino } from "@dsh/theme-domino";
+import { wrap } from "@dsh/theme-wrap";
+import { camo } from "@dsh/theme-camo";
+import { rain } from "@dsh/theme-rain";
+import { morse } from "@dsh/theme-morse";
+import { exam } from "@dsh/theme-exam";
+import { viewfinder } from "@dsh/theme-viewfinder";
+import { alchemy } from "@dsh/theme-alchemy";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -178,6 +210,9 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   quilt, blinds, skeuo, metro, webring, aero, nixie, vinyl, hifi, picado, cameo, ebru,
   kente, kilim, spore, strata, geode, anatomy, icing, tiki, crate, gambit, pinball, meeple,
   jigsaw, spiro, crayon, tin, copybook, ransom, gilt, psych,
+  agit, copier, portolan, glasshouse, rouge, score, disco, dossier, triplicate, whiteboard, seal, rune,
+  links, piste, tackle, alley, silks, fresco, cave, impasto, fizz, suds, motel, exhibit,
+  domino, wrap, camo, rain, morse, exam, viewfinder, alchemy,
 ];
 let failures = 0;
 

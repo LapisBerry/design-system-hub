@@ -1,0 +1,32 @@
+/* Suds personality: laundromats: porthole avatars, soap bubbles, clotheslines. */
+
+[data-ds-theme="suds"] {
+  --sd-bubble: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.9) 0 8%, transparent 14%), radial-gradient(circle, transparent 58%, rgba(255, 143, 171, 0.35) 64%, rgba(0, 119, 168, 0.3) 70%, transparent 72%);
+  background: var(--sd-bubble) 8% 14% / 60px 60px no-repeat, var(--sd-bubble) 88% 8% / 90px 90px no-repeat, var(--sd-bubble) 76% 78% / 44px 44px no-repeat, var(--sd-bubble) 18% 88% / 70px 70px no-repeat, var(--ds-color-bg);
+}
+@keyframes suds-churn { to { transform: rotate(360deg); } }
+
+[data-ds-theme="suds"] .ds-heading[data-size="6"],
+[data-ds-theme="suds"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); font-weight: 800; }
+
+[data-ds-theme="suds"] .ds-avatar { position: relative; background: radial-gradient(circle, transparent 0 56%, #c9cfe0 57% 66%, #8c93ab 67% 70%, #e7eaf4 71%), radial-gradient(circle at 40% 70%, rgba(255, 255, 255, 0.9) 0 8%, transparent 9%), radial-gradient(circle at 62% 64%, rgba(255, 255, 255, 0.85) 0 10%, transparent 11%), linear-gradient(#bfe3f5 0 55%, #7cc4e8 55%); color: #161a33; font-family: var(--ds-font-display); font-weight: 800; box-shadow: 0 2px 4px rgba(22, 26, 51, 0.25); }
+[data-ds-theme="suds"] .ds-avatar > span { font-size: calc(var(--_s) * 0.26); text-shadow: 0 0 3px #ffffff, 0 0 3px #ffffff; }
+
+[data-ds-theme="suds"] .ds-card[data-variant="elevated"] { position: relative; margin-top: 12px; }
+[data-ds-theme="suds"] .ds-card[data-variant="elevated"]::before,
+[data-ds-theme="suds"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; top: -12px; width: 10px; height: 24px; border-radius: 3px; background: linear-gradient(90deg, #c49a6c 0 45%, #8a6a44 45% 55%, #c49a6c 55%); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3); }
+[data-ds-theme="suds"] .ds-card[data-variant="elevated"]::before { left: 18%; }
+[data-ds-theme="suds"] .ds-card[data-variant="elevated"]::after { right: 18%; }
+[data-ds-theme="suds"] .ds-card[data-variant="filled"] { background: var(--sd-bubble) 90% 20% / 50px 50px no-repeat, var(--sd-bubble) 70% 80% / 30px 30px no-repeat, var(--ds-color-surface-alt); }
+
+[data-ds-theme="suds"] .ds-divider { border: 0; height: 16px; background: radial-gradient(ellipse 100% 60% at 50% 0, transparent 70%, #8c93ab 72% 90%, transparent 92%) 0 0 / 100% 16px no-repeat, linear-gradient(90deg, transparent 0 20%, #c49a6c 20% 22%, transparent 22% 70%, #c49a6c 70% 72%, transparent 72%) 0 2px / 100% 10px no-repeat; }
+[data-ds-theme="suds"] .ds-spinner { border-style: dotted; border-width: 4px; animation-duration: 0.5s; }
+[data-ds-theme="suds"] .ds-badge { border-radius: 999px; box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.12); }
+[data-ds-theme="suds"] .ds-button { border-radius: 999px; }
+[data-ds-theme="suds"] .ds-button[data-variant="solid"] { box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.18), inset 0 2px 0 rgba(255, 255, 255, 0.25); }
+[data-ds-theme="suds"] .ds-progress { height: 12px; background: var(--ds-color-surface-alt); box-shadow: inset 0 1px 2px rgba(22, 26, 51, 0.15); }
+[data-ds-theme="suds"] .ds-progress__bar { background: radial-gradient(circle 3px, rgba(255, 255, 255, 0.6) 90%, transparent) 0 0 / 12px 12px, var(--_tone); }
+[data-ds-theme="suds"] .ds-input,
+[data-ds-theme="suds"] .ds-select__control,
+[data-ds-theme="suds"] .ds-textarea { border-radius: 14px; }
+[data-ds-theme="suds"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 4px; background: var(--ds-color-accent); }

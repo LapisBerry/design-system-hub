@@ -1,0 +1,26 @@
+/* Rune personality: runestones: granite speckle, carved slabs, amethyst. */
+
+[data-ds-theme="rune"] {
+  --rn-speck: radial-gradient(circle 1px at 30% 40%, rgba(27, 33, 29, 0.22) 96%, transparent) 0 0 / 9px 11px, radial-gradient(circle 1px at 70% 20%, rgba(255, 255, 255, 0.5) 96%, transparent) 0 0 / 13px 7px, radial-gradient(circle 1.4px at 50% 80%, rgba(27, 33, 29, 0.14) 96%, transparent) 0 0 / 17px 19px;
+  background: var(--rn-speck), var(--ds-color-bg);
+}
+
+[data-ds-theme="rune"] .ds-heading { color: #26302a; text-shadow: 0 1px 0 rgba(255, 255, 255, 0.75), 0 -1px 0 rgba(0, 0, 0, 0.18); }
+[data-ds-theme="rune"] .ds-heading[data-size="6"],
+[data-ds-theme="rune"] .ds-heading[data-size="5"] { letter-spacing: 0.04em; }
+
+[data-ds-theme="rune"] .ds-card[data-variant="elevated"] { background: var(--rn-speck), var(--ds-color-surface); border: 0; box-shadow: inset 2px 2px 0 rgba(255, 255, 255, 0.7), inset -2px -2px 0 rgba(27, 33, 29, 0.2), var(--ds-shadow-md); }
+[data-ds-theme="rune"] .ds-card[data-variant="filled"] { background: var(--rn-speck), var(--ds-color-surface-alt); box-shadow: inset 2px 2px 4px rgba(27, 33, 29, 0.25), inset -1px -1px 0 rgba(255, 255, 255, 0.6); }
+
+[data-ds-theme="rune"] .ds-avatar { border-radius: 50% 50% 6px 6px / 40% 40% 6px 6px; background: var(--rn-speck), linear-gradient(#9aa196, #7d857a); color: #1b211d; font-family: var(--ds-font-display); text-shadow: 0 1px 0 rgba(255, 255, 255, 0.5); box-shadow: inset 2px 2px 0 rgba(255, 255, 255, 0.4), inset -2px -2px 0 rgba(0, 0, 0, 0.2); }
+
+[data-ds-theme="rune"] .ds-divider { border: 0; height: 4px; border-radius: 2px; background: linear-gradient(rgba(27, 33, 29, 0.35), rgba(255, 255, 255, 0.8)); }
+[data-ds-theme="rune"] .ds-progress { height: 10px; border-radius: 2px; background: var(--ds-color-surface-alt); box-shadow: inset 1px 2px 3px rgba(27, 33, 29, 0.4); }
+[data-ds-theme="rune"] .ds-progress__bar { border-radius: 2px; background: linear-gradient(90deg, color-mix(in srgb, var(--_tone) 70%, black), var(--_tone)); box-shadow: 0 0 8px color-mix(in srgb, var(--_tone) 70%, transparent); }
+[data-ds-theme="rune"] .ds-button[data-variant="solid"] { box-shadow: inset 1px 1px 0 rgba(255, 255, 255, 0.3), inset -1px -2px 0 rgba(0, 0, 0, 0.3); }
+[data-ds-theme="rune"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); text-transform: none; }
+[data-ds-theme="rune"] .ds-input,
+[data-ds-theme="rune"] .ds-select__control,
+[data-ds-theme="rune"] .ds-textarea { background: var(--ds-color-surface); box-shadow: inset 1px 2px 3px rgba(27, 33, 29, 0.18); }
+[data-ds-theme="rune"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: var(--ds-color-accent); box-shadow: 0 0 6px var(--ds-color-accent); }
+[data-ds-theme="rune"] .ds-tooltip__content { background: #2a322c; }
