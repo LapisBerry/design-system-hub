@@ -1,0 +1,36 @@
+/* Jigsaw personality: jigsaw puzzles: knobs and sockets, die-cut edges. */
+
+[data-ds-theme="jigsaw"] { background: radial-gradient(circle 1px, rgba(24, 32, 48, 0.08) 98%, transparent) 0 0 / 10px 10px, var(--ds-color-bg); }
+@keyframes jigsaw-snap { 0% { transform: translate(-3px, -3px) rotate(-1.5deg); } 70% { transform: translate(1px, 1px) rotate(0.4deg); } 100% { transform: none; } }
+
+/* Knob on the right, socket on the left. */
+[data-ds-theme="jigsaw"] .ds-card[data-variant="elevated"] { position: relative; margin-right: 14px; border: 0; }
+[data-ds-theme="jigsaw"] .ds-card[data-variant="elevated"]::before,
+[data-ds-theme="jigsaw"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; top: 50%; width: 26px; height: 26px; margin-top: -13px; border-radius: 50%; }
+[data-ds-theme="jigsaw"] .ds-card[data-variant="elevated"]::before { left: -13px; background: var(--ds-color-bg); box-shadow: inset -3px 0 4px -2px rgba(24, 32, 48, 0.2); }
+[data-ds-theme="jigsaw"] .ds-card[data-variant="elevated"]::after { right: -12px; background: var(--ds-color-surface); box-shadow: 4px 0 6px -3px rgba(24, 32, 48, 0.25); }
+[data-ds-theme="jigsaw"] .ds-card[data-variant="outlined"] { border: 2px dashed var(--ds-color-border); }
+
+[data-ds-theme="jigsaw"] .ds-avatar { border-radius: 6px; -webkit-mask: radial-gradient(circle calc(var(--_s) * 0.16) at 100% 50%, transparent 96%, #000), radial-gradient(circle calc(var(--_s) * 0.16) at 50% 100%, transparent 96%, #000); -webkit-mask-composite: source-in; mask: radial-gradient(circle calc(var(--_s) * 0.16) at 100% 50%, transparent 96%, #000), radial-gradient(circle calc(var(--_s) * 0.16) at 50% 100%, transparent 96%, #000); mask-composite: intersect; background: var(--ds-color-primary); color: var(--ds-color-on-primary); font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.36); padding: 0 calc(var(--_s) * 0.14) calc(var(--_s) * 0.12) 0; }
+[data-ds-theme="jigsaw"] .ds-avatar:nth-child(2n) { background: var(--ds-color-accent); color: var(--ds-color-on-accent); }
+
+/* Die-cut wavy line. */
+[data-ds-theme="jigsaw"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle 6px at 50% 0, transparent 5px, var(--ds-color-border) 5.5px 6.5px, transparent 7px) 0 0 / 24px 10px repeat-x, radial-gradient(circle 6px at 50% 100%, transparent 5px, var(--ds-color-border) 5.5px 6.5px, transparent 7px) 12px 0 / 24px 10px repeat-x; }
+
+[data-ds-theme="jigsaw"] .ds-button:hover:not(:disabled) { animation: jigsaw-snap 0.32s var(--ds-easing-enter); }
+[data-ds-theme="jigsaw"] .ds-button[data-variant="solid"] { box-shadow: 0 2px 0 color-mix(in srgb, var(--_tone) 60%, black); }
+
+/* Interlocking pieces. */
+[data-ds-theme="jigsaw"] .ds-progress { height: 14px; border-radius: 4px; }
+[data-ds-theme="jigsaw"] .ds-progress__bar { border-radius: 4px; background: radial-gradient(circle 4px at 100% 50%, color-mix(in srgb, var(--_tone) 70%, white) 96%, transparent) 0 0 / 28px 14px, repeating-linear-gradient(90deg, var(--_tone) 0 27px, color-mix(in srgb, var(--_tone) 60%, black) 27px 28px); }
+[data-ds-theme="jigsaw"] .ds-badge { border-radius: 4px; }
+[data-ds-theme="jigsaw"] .ds-badge[data-variant="solid"] { -webkit-mask: radial-gradient(circle 3px at 0 50%, transparent 96%, #000); mask: radial-gradient(circle 3px at 0 50%, transparent 96%, #000); padding-left: 0.9em; }
+[data-ds-theme="jigsaw"] .ds-tabs[data-variant="pill"] .ds-tabs__tab[data-state="active"] { box-shadow: 0 2px 0 var(--ds-color-border); }
+[data-ds-theme="jigsaw"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 4px; }
+[data-ds-theme="jigsaw"] .ds-switch__thumb { border-radius: 4px; }
+[data-ds-theme="jigsaw"] .ds-switch__track { border-radius: 6px; }
+[data-ds-theme="jigsaw"] .ds-input,
+[data-ds-theme="jigsaw"] .ds-select__control,
+[data-ds-theme="jigsaw"] .ds-textarea { border-width: 2px; }
+[data-ds-theme="jigsaw"] .ds-spinner { border-radius: 4px; border-width: 3px; }
+[data-ds-theme="jigsaw"] .ds-tooltip__content { font-family: var(--ds-font-display); font-size: var(--ds-text-0); letter-spacing: 0.02em; }

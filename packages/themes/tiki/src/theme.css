@@ -1,0 +1,38 @@
+/* Tiki personality: tiki bar: bamboo frames, carved wood, torchlight. */
+
+[data-ds-theme="tiki"] {
+  --tk-grain: repeating-linear-gradient(94deg, rgba(0, 0, 0, 0.16) 0 2px, transparent 2px 7px, rgba(255, 200, 140, 0.04) 7px 9px, transparent 9px 14px);
+  --tk-bamboo: linear-gradient(90deg, transparent 0 28px, #3a2a12 28px 30px, transparent 30px) 0 0 / 30px 100%, linear-gradient(#e6c27a, #c9a050 45%, #9a7a34);
+  background: radial-gradient(ellipse at 15% 0, rgba(240, 123, 42, 0.18), transparent 45%), radial-gradient(ellipse at 90% 100%, rgba(46, 196, 182, 0.1), transparent 45%), var(--ds-color-bg);
+}
+@keyframes tiki-flicker { 0%, 100% { transform: scale(1, 1); opacity: 1; } 25% { transform: scale(0.94, 1.06); opacity: 0.88; } 50% { transform: scale(1.04, 0.96); } 75% { transform: scale(0.97, 1.08); opacity: 0.92; } }
+
+[data-ds-theme="tiki"] .ds-heading[data-size="6"],
+[data-ds-theme="tiki"] .ds-heading[data-size="5"],
+[data-ds-theme="tiki"] .ds-heading[data-size="4"] { color: #ffb066; text-shadow: 0 2px 0 #5a2a0a, 0 0 18px rgba(240, 123, 42, 0.35); }
+
+[data-ds-theme="tiki"] .ds-card { background: var(--tk-grain), var(--ds-color-surface); }
+[data-ds-theme="tiki"] .ds-card[data-variant="elevated"] { border: 10px solid transparent; background: var(--tk-grain) padding-box, linear-gradient(var(--ds-color-surface) 0 0) padding-box, var(--tk-bamboo) border-box; box-shadow: inset 0 0 0 2px #3a2a12, var(--ds-shadow-md); }
+[data-ds-theme="tiki"] .ds-dialog__panel { border: 10px solid transparent; background: var(--tk-grain) padding-box, linear-gradient(var(--ds-color-surface) 0 0) padding-box, var(--tk-bamboo) border-box; }
+
+/* Chiselled plaques. */
+[data-ds-theme="tiki"] .ds-button[data-variant="solid"] { background-image: var(--tk-grain); box-shadow: inset 2px 2px 0 rgba(255, 255, 255, 0.25), inset -2px -3px 0 rgba(0, 0, 0, 0.35); }
+[data-ds-theme="tiki"] .ds-button[data-variant="solid"]:hover:not(:disabled) { box-shadow: inset 2px 2px 0 rgba(255, 255, 255, 0.25), inset -2px -3px 0 rgba(0, 0, 0, 0.35), 0 0 22px -2px rgba(240, 123, 42, 0.7); }
+[data-ds-theme="tiki"] .ds-button[data-variant="outline"] { border-width: 2px; background-image: var(--tk-grain); }
+
+/* Carved masks. */
+[data-ds-theme="tiki"] .ds-avatar { border-radius: 40% 40% 30% 30% / 30% 30% 22% 22%; width: calc(var(--_s) * 0.82); background: var(--tk-grain), linear-gradient(transparent 0 22%, rgba(0, 0, 0, 0.3) 22% 26%, transparent 26% 70%, rgba(0, 0, 0, 0.3) 70% 74%, transparent 74%), linear-gradient(#a0663a, #6b3f1f); color: #ffd9a0; font-family: var(--ds-font-display); box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.35); }
+[data-ds-theme="tiki"] .ds-avatar:nth-child(2n) { background-color: #2e7c74; }
+
+/* Bamboo pole. */
+[data-ds-theme="tiki"] .ds-divider { border: 0; height: 10px; border-radius: 5px; background: linear-gradient(90deg, transparent 0 58px, #6b4f1a 58px 61px, transparent 61px) 0 0 / 61px 100%, linear-gradient(#f0d08a, #c9a050 50%, #8a6a24); }
+[data-ds-theme="tiki"] .ds-progress { height: 12px; background: var(--tk-grain), #120c07; }
+[data-ds-theme="tiki"] .ds-progress__bar { background: linear-gradient(90deg, transparent 0 38px, rgba(0, 0, 0, 0.35) 38px 40px, transparent 40px) 0 0 / 40px 100%, linear-gradient(color-mix(in srgb, var(--_tone) 70%, white), var(--_tone) 50%, color-mix(in srgb, var(--_tone) 70%, black)); }
+[data-ds-theme="tiki"] .ds-spinner { border: 0; border-radius: 50% 50% 50% 50% / 70% 70% 30% 30%; background: radial-gradient(ellipse at 50% 80%, #fff2b0 0 20%, #ffb33a 40%, #f07b2a 65%, transparent 72%); animation: tiki-flicker 0.5s ease-in-out infinite; }
+[data-ds-theme="tiki"] .ds-badge { border-radius: 3px; background-image: var(--tk-grain); }
+[data-ds-theme="tiki"] .ds-input,
+[data-ds-theme="tiki"] .ds-select__control,
+[data-ds-theme="tiki"] .ds-textarea { background: var(--tk-grain), #140d08; border-width: 2px; }
+[data-ds-theme="tiki"] .ds-switch__track[data-state="on"] { box-shadow: 0 0 12px -2px rgba(240, 123, 42, 0.7); }
+[data-ds-theme="tiki"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 2px; background: linear-gradient(#f0d08a, #9a7a34); }
+[data-ds-theme="tiki"] .ds-tooltip__content { background: #e6c27a; color: #1a120c; }

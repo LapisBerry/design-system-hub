@@ -1,0 +1,49 @@
+/* Aero personality: glossy sky and water: glass panels, wet highlights, bubbles. */
+
+[data-ds-theme="aero"] {
+  --ae-sheen: linear-gradient(rgba(255, 255, 255, 0.75), rgba(255, 255, 255, 0.15) 48%, rgba(255, 255, 255, 0) 52%);
+  background:
+    radial-gradient(circle at 12% 22%, rgba(255, 255, 255, 0.7) 0 18px, transparent 19px),
+    radial-gradient(circle at 84% 14%, rgba(255, 255, 255, 0.45) 0 34px, transparent 35px),
+    radial-gradient(circle at 70% 78%, rgba(255, 255, 255, 0.35) 0 24px, transparent 25px),
+    radial-gradient(ellipse at 50% 120%, rgba(90, 190, 60, 0.35), transparent 50%),
+    linear-gradient(#bfe6f8, var(--ds-color-bg) 55%);
+}
+[data-ds-theme="aero"][data-ds-mode="dark"] {
+  --ae-sheen: linear-gradient(rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.06) 48%, rgba(255, 255, 255, 0) 52%);
+  background:
+    radial-gradient(circle at 12% 22%, rgba(120, 220, 255, 0.14) 0 18px, transparent 19px),
+    radial-gradient(circle at 84% 14%, rgba(120, 220, 255, 0.1) 0 34px, transparent 35px),
+    radial-gradient(circle at 70% 78%, rgba(140, 240, 120, 0.08) 0 24px, transparent 25px),
+    linear-gradient(#062c40, var(--ds-color-bg) 60%);
+}
+
+/* Glass cards with a top sheen. */
+[data-ds-theme="aero"] .ds-card { position: relative; background: color-mix(in srgb, var(--ds-color-surface) 78%, transparent); backdrop-filter: blur(10px) saturate(1.3); border: 1px solid color-mix(in srgb, white 70%, transparent); }
+[data-ds-theme="aero"][data-ds-mode="dark"] .ds-card { border-color: color-mix(in srgb, white 16%, transparent); }
+[data-ds-theme="aero"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; inset: 1px 1px auto; height: 46px; border-radius: inherit; background: linear-gradient(rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0)); pointer-events: none; }
+[data-ds-theme="aero"][data-ds-mode="dark"] .ds-card[data-variant="elevated"]::before { background: linear-gradient(rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0)); }
+[data-ds-theme="aero"] .ds-dialog__panel { background: color-mix(in srgb, var(--ds-color-surface) 86%, transparent); backdrop-filter: blur(14px); }
+
+/* Wet, glossy pills. */
+[data-ds-theme="aero"] .ds-button[data-variant="solid"] { position: relative; overflow: hidden; background-image: linear-gradient(color-mix(in srgb, var(--_tone) 75%, white), var(--_tone) 55%, color-mix(in srgb, var(--_tone) 85%, black)); border: 1px solid color-mix(in srgb, var(--_tone) 70%, black); text-shadow: 0 1px 1px rgba(0, 0, 0, 0.25); }
+[data-ds-theme="aero"] .ds-button[data-variant="solid"]::before { content: ""; position: absolute; left: 8%; right: 8%; top: 1px; height: 48%; border-radius: 999px 999px 40% 40%; background: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.1)); pointer-events: none; }
+[data-ds-theme="aero"] .ds-button[data-variant="outline"],
+[data-ds-theme="aero"] .ds-button[data-variant="soft"] { background-image: var(--ae-sheen); }
+
+/* Glossy orbs. */
+[data-ds-theme="aero"] .ds-avatar { background: radial-gradient(circle at 35% 28%, rgba(255, 255, 255, 0.95) 0 12%, transparent 30%), radial-gradient(circle at 50% 80%, color-mix(in srgb, var(--ds-color-accent) 70%, white), var(--ds-color-primary) 70%); color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4); box-shadow: 0 3px 8px rgba(10, 80, 120, 0.35), inset 0 -3px 6px rgba(0, 0, 0, 0.2); }
+[data-ds-theme="aero"] .ds-switch__track { box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2); }
+[data-ds-theme="aero"] .ds-switch__thumb { background: radial-gradient(circle at 40% 30%, #ffffff 0 25%, #d7eef8 70%) !important; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.35); }
+[data-ds-theme="aero"] .ds-switch__track[data-state="on"] { background-image: linear-gradient(color-mix(in srgb, var(--ds-color-primary) 70%, white), var(--ds-color-primary)); }
+
+/* Aqua gel. */
+[data-ds-theme="aero"] .ds-progress { height: 14px; box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.25); background: color-mix(in srgb, var(--ds-color-surface) 70%, transparent); }
+[data-ds-theme="aero"] .ds-progress__bar { background-image: var(--ae-sheen), linear-gradient(90deg, color-mix(in srgb, var(--_tone) 70%, white), var(--_tone)); box-shadow: inset 0 -2px 3px rgba(0, 0, 0, 0.15); }
+[data-ds-theme="aero"] .ds-badge[data-variant="solid"] { border-radius: 999px; background-image: var(--ae-sheen); }
+[data-ds-theme="aero"] .ds-input,
+[data-ds-theme="aero"] .ds-select__control,
+[data-ds-theme="aero"] .ds-textarea { border-radius: 10px; background-image: linear-gradient(rgba(0, 0, 0, 0.04), transparent 6px); }
+[data-ds-theme="aero"] .ds-tabs[data-variant="pill"] .ds-tabs__tab[data-state="active"] { background-image: var(--ae-sheen); }
+[data-ds-theme="aero"] .ds-divider { border: 0; height: 2px; background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--ds-color-primary) 60%, white), transparent); }
+[data-ds-theme="aero"] .ds-tooltip__content { background: linear-gradient(#ffffff, #e2f2fa); color: #0b2a3a; border: 1px solid #9cc9de; }

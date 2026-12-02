@@ -1,0 +1,49 @@
+/* Webring personality: early personal web: starfield tiles, rainbow rules, hit counters. */
+
+[data-ds-theme="webring"] {
+  --wr-rainbow: linear-gradient(90deg, #ff0000, #ff9900, #ffee00, #00cc44, #0099ff, #6633ff, #ff00cc);
+  --wr-stars: radial-gradient(circle at 6px 8px, rgba(102, 51, 255, 0.35) 0 1px, transparent 1.5px), radial-gradient(circle at 22px 26px, rgba(255, 0, 204, 0.3) 0 1px, transparent 1.5px), radial-gradient(circle at 30px 6px, rgba(0, 153, 255, 0.3) 0 0.8px, transparent 1.2px);
+  background: var(--wr-stars) 0 0 / 36px 36px, var(--ds-color-bg);
+}
+[data-ds-theme="webring"][data-ds-mode="dark"] { --wr-stars: radial-gradient(circle at 6px 8px, #ffffff 0 1px, transparent 1.5px), radial-gradient(circle at 22px 26px, #ffff99 0 0.8px, transparent 1.3px), radial-gradient(circle at 30px 6px, #99ccff 0 0.7px, transparent 1.2px); }
+
+[data-ds-theme="webring"] .ds-heading[data-size="6"],
+[data-ds-theme="webring"] .ds-heading[data-size="5"] { background: var(--wr-rainbow); -webkit-background-clip: text; background-clip: text; color: transparent; font-style: italic; filter: drop-shadow(2px 2px 0 color-mix(in srgb, var(--ds-color-text) 45%, transparent)); text-align: center; }
+[data-ds-theme="webring"] .ds-heading[data-size="4"],
+[data-ds-theme="webring"] .ds-heading[data-size="3"] { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
+[data-ds-theme="webring"] .ds-card { border-style: ridge !important; border-width: 4px !important; border-color: var(--ds-color-border) !important; }
+[data-ds-theme="webring"] .ds-card[data-variant="elevated"] { border-color: color-mix(in srgb, var(--ds-color-primary) 50%, var(--ds-color-border)) !important; }
+[data-ds-theme="webring"] .ds-dialog__panel { border: 4px ridge var(--ds-color-border); }
+
+[data-ds-theme="webring"] .ds-button[data-variant="ghost"],
+[data-ds-theme="webring"] .ds-button[data-variant="soft"] { text-decoration: underline; }
+[data-ds-theme="webring"] .ds-button[data-variant="solid"] { border: 3px outset color-mix(in srgb, var(--_tone) 70%, white); }
+[data-ds-theme="webring"] .ds-button[data-variant="solid"]:active:not(:disabled) { border-style: inset; }
+[data-ds-theme="webring"] .ds-button[data-variant="outline"] { border: 3px ridge var(--_tone); }
+
+/* Rainbow bar. */
+[data-ds-theme="webring"] .ds-divider { border: 0; height: 6px; background: var(--wr-rainbow); box-shadow: 0 2px 0 color-mix(in srgb, var(--ds-color-text) 30%, transparent); }
+
+/* Hit-counter avatars. */
+[data-ds-theme="webring"] .ds-avatar { border-radius: 0; background: #000000; color: #33ff66; font-family: var(--ds-font-mono); font-size: calc(var(--_s) * 0.34); letter-spacing: 0.18em; border: 2px inset #888888; background-image: linear-gradient(90deg, transparent 49%, #333 49% 51%, transparent 51%); }
+
+/* Blinking NEW. */
+[data-ds-theme="webring"] .ds-badge[data-variant="solid"][data-tone="accent"] { animation: webring-blink 1s steps(1, end) infinite; }
+@keyframes webring-blink { 50% { opacity: 0; } }
+[data-ds-theme="webring"] .ds-badge { border-radius: 0; font-weight: 700; }
+
+/* Under construction. */
+[data-ds-theme="webring"] .ds-alert[data-tone="warning"] { border: 0; border-image: repeating-linear-gradient(-45deg, #ffcc00 0 10px, #111111 10px 20px) 8; border-width: 8px; border-style: solid; }
+[data-ds-theme="webring"] .ds-alert { border-radius: 0; border-width: 2px; border-style: dashed; }
+
+[data-ds-theme="webring"] .ds-progress { height: 18px; border-radius: 0; border: 2px inset #999999; background: var(--ds-color-surface); }
+[data-ds-theme="webring"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(-45deg, var(--_tone) 0 8px, color-mix(in srgb, var(--_tone) 55%, white) 8px 16px); }
+[data-ds-theme="webring"] .ds-input,
+[data-ds-theme="webring"] .ds-select__control,
+[data-ds-theme="webring"] .ds-textarea { border: 2px inset #9a9a9a; border-radius: 0; }
+[data-ds-theme="webring"] .ds-tabs[data-variant="line"] .ds-tabs__tab { text-decoration: underline; color: var(--ds-color-primary); }
+[data-ds-theme="webring"] .ds-tabs[data-variant="line"] .ds-tabs__tab[data-state="active"] { color: var(--ds-color-accent); }
+[data-ds-theme="webring"] .ds-tooltip__content { background: #ffffe1; color: #000000; border: 1px solid #000000; border-radius: 0; box-shadow: 2px 2px 0 rgba(0, 0, 0, 0.4); }
+[data-ds-theme="webring"] .ds-spinner { border-radius: 0; border-style: dotted; border-width: 3px; animation-timing-function: steps(8); }
+[data-ds-theme="webring"] .ds-kbd { border-style: outset; }

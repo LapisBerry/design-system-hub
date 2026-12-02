@@ -1,0 +1,50 @@
+/* Copybook personality: penmanship copybooks: guide lines, slant lines, script. */
+
+[data-ds-theme="copybook"] {
+  --cb-blue: rgba(45, 74, 138, 0.35);
+  --cb-red: rgba(179, 38, 30, 0.4);
+  --cb-guides:
+    linear-gradient(var(--cb-blue) 0 0) 0 6px / 100% 1px repeat-x,
+    linear-gradient(90deg, var(--cb-blue) 0 4px, transparent 4px 8px) 0 16px / 8px 1px repeat-x,
+    linear-gradient(var(--cb-red) 0 0) 0 26px / 100% 1px repeat-x,
+    repeating-linear-gradient(55deg, transparent 0 22px, rgba(45, 74, 138, 0.12) 22px 23px);
+  background: var(--ds-color-bg);
+}
+
+[data-ds-theme="copybook"] .ds-heading[data-size="6"],
+[data-ds-theme="copybook"] .ds-heading[data-size="5"],
+[data-ds-theme="copybook"] .ds-heading[data-size="4"] { font-size: calc(var(--ds-text-6) * 1.1); color: var(--ds-color-primary); line-height: 1.2; }
+[data-ds-theme="copybook"] .ds-heading[data-size="5"] { font-size: calc(var(--ds-text-5) * 1.2); }
+[data-ds-theme="copybook"] .ds-heading[data-size="4"] { font-size: calc(var(--ds-text-4) * 1.25); }
+[data-ds-theme="copybook"] .ds-heading[data-size="3"],
+[data-ds-theme="copybook"] .ds-heading[data-size="2"],
+[data-ds-theme="copybook"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 700; }
+
+[data-ds-theme="copybook"] .ds-card[data-variant="filled"] { background: linear-gradient(var(--cb-blue) 0 0) 0 6px / 100% 1px, linear-gradient(90deg, var(--cb-blue) 0 4px, transparent 4px 8px) 0 16px / 8px 1px, linear-gradient(var(--cb-red) 0 0) 0 26px / 100% 1px, repeating-linear-gradient(55deg, transparent 0 22px, rgba(45, 74, 138, 0.12) 22px 23px), var(--ds-color-surface-alt); background-size: 100% 32px, 8px 32px, 100% 32px, auto, auto; }
+[data-ds-theme="copybook"] .ds-card[data-variant="elevated"] { border: 1px solid var(--ds-color-border); border-left: 3px double var(--cb-red); }
+
+/* Baseline inputs with a dashed waist. */
+[data-ds-theme="copybook"] .ds-input,
+[data-ds-theme="copybook"] .ds-select__control,
+[data-ds-theme="copybook"] .ds-textarea { border-width: 0 0 1.5px; border-radius: 0; border-color: var(--ds-color-text); background: linear-gradient(90deg, var(--cb-blue) 0 4px, transparent 4px 8px) 0 50% / 8px 1px repeat-x, transparent; }
+[data-ds-theme="copybook"] .ds-textarea { background: linear-gradient(var(--cb-blue) 0 0) 0 calc(100% - 1px) / 100% 1px, transparent; }
+[data-ds-theme="copybook"] .ds-input:focus-within,
+[data-ds-theme="copybook"] .ds-select__control:focus,
+[data-ds-theme="copybook"] .ds-textarea:focus { box-shadow: 0 1.5px 0 var(--ds-color-danger); }
+
+/* Red-ink marks. */
+[data-ds-theme="copybook"] .ds-choice__box { border-width: 1.5px; border-radius: 0; }
+[data-ds-theme="copybook"] .ds-choice__input:checked + .ds-choice__box { background: var(--ds-color-surface); border-color: var(--ds-color-text); color: var(--ds-color-danger); }
+[data-ds-theme="copybook"] .ds-choice__input:checked + .ds-choice__box svg { stroke-width: 3; }
+[data-ds-theme="copybook"] .ds-field__error { font-style: italic; }
+
+[data-ds-theme="copybook"] .ds-divider { border: 0; height: 12px; background: linear-gradient(var(--cb-blue) 0 0) 0 0 / 100% 1px no-repeat, linear-gradient(90deg, var(--cb-blue) 0 4px, transparent 4px 8px) 0 5px / 8px 1px repeat-x, linear-gradient(var(--cb-red) 0 0) 0 11px / 100% 1px no-repeat; }
+[data-ds-theme="copybook"] .ds-avatar { background: var(--ds-color-surface); color: var(--ds-color-primary); font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.56); border: 1.5px solid var(--ds-color-primary); border-radius: 50% / 60%; padding-top: calc(var(--_s) * 0.06); }
+[data-ds-theme="copybook"] .ds-button { font-style: italic; text-transform: none; }
+[data-ds-theme="copybook"] .ds-button[data-variant="outline"] { border-width: 1.5px; }
+[data-ds-theme="copybook"] .ds-badge { font-style: italic; border-radius: 0; text-transform: none; }
+[data-ds-theme="copybook"] .ds-progress { height: 6px; border-radius: 0; background: linear-gradient(var(--cb-blue) 0 0) 0 50% / 100% 1px no-repeat; }
+[data-ds-theme="copybook"] .ds-progress__bar { border-radius: 3px; height: 3px; margin-top: 1.5px; }
+[data-ds-theme="copybook"] .ds-tabs[data-variant="line"] .ds-tabs__tab { font-style: italic; text-transform: none; font-size: var(--ds-text-0); }
+[data-ds-theme="copybook"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 1.5px; background: var(--ds-color-danger); }
+[data-ds-theme="copybook"] .ds-tooltip__content { font-style: italic; border-radius: 0; }

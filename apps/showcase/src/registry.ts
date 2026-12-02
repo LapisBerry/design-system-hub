@@ -127,6 +127,38 @@ import { ply } from "@dsh/theme-ply";
 import { pool } from "@dsh/theme-pool";
 import { teletext } from "@dsh/theme-teletext";
 import { nile } from "@dsh/theme-nile";
+import { quilt } from "@dsh/theme-quilt";
+import { blinds } from "@dsh/theme-blinds";
+import { skeuo } from "@dsh/theme-skeuo";
+import { metro } from "@dsh/theme-metro";
+import { webring } from "@dsh/theme-webring";
+import { aero } from "@dsh/theme-aero";
+import { nixie } from "@dsh/theme-nixie";
+import { vinyl } from "@dsh/theme-vinyl";
+import { hifi } from "@dsh/theme-hifi";
+import { picado } from "@dsh/theme-picado";
+import { cameo } from "@dsh/theme-cameo";
+import { ebru } from "@dsh/theme-ebru";
+import { kente } from "@dsh/theme-kente";
+import { kilim } from "@dsh/theme-kilim";
+import { spore } from "@dsh/theme-spore";
+import { strata } from "@dsh/theme-strata";
+import { geode } from "@dsh/theme-geode";
+import { anatomy } from "@dsh/theme-anatomy";
+import { icing } from "@dsh/theme-icing";
+import { tiki } from "@dsh/theme-tiki";
+import { crate } from "@dsh/theme-crate";
+import { gambit } from "@dsh/theme-gambit";
+import { pinball } from "@dsh/theme-pinball";
+import { meeple } from "@dsh/theme-meeple";
+import { jigsaw } from "@dsh/theme-jigsaw";
+import { spiro } from "@dsh/theme-spiro";
+import { crayon } from "@dsh/theme-crayon";
+import { tin } from "@dsh/theme-tin";
+import { copybook } from "@dsh/theme-copybook";
+import { ransom } from "@dsh/theme-ransom";
+import { gilt } from "@dsh/theme-gilt";
+import { psych } from "@dsh/theme-psych";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -257,6 +289,38 @@ import "@dsh/theme-ply/theme.css";
 import "@dsh/theme-pool/theme.css";
 import "@dsh/theme-teletext/theme.css";
 import "@dsh/theme-nile/theme.css";
+import "@dsh/theme-quilt/theme.css";
+import "@dsh/theme-blinds/theme.css";
+import "@dsh/theme-skeuo/theme.css";
+import "@dsh/theme-metro/theme.css";
+import "@dsh/theme-webring/theme.css";
+import "@dsh/theme-aero/theme.css";
+import "@dsh/theme-nixie/theme.css";
+import "@dsh/theme-vinyl/theme.css";
+import "@dsh/theme-hifi/theme.css";
+import "@dsh/theme-picado/theme.css";
+import "@dsh/theme-cameo/theme.css";
+import "@dsh/theme-ebru/theme.css";
+import "@dsh/theme-kente/theme.css";
+import "@dsh/theme-kilim/theme.css";
+import "@dsh/theme-spore/theme.css";
+import "@dsh/theme-strata/theme.css";
+import "@dsh/theme-geode/theme.css";
+import "@dsh/theme-anatomy/theme.css";
+import "@dsh/theme-icing/theme.css";
+import "@dsh/theme-tiki/theme.css";
+import "@dsh/theme-crate/theme.css";
+import "@dsh/theme-gambit/theme.css";
+import "@dsh/theme-pinball/theme.css";
+import "@dsh/theme-meeple/theme.css";
+import "@dsh/theme-jigsaw/theme.css";
+import "@dsh/theme-spiro/theme.css";
+import "@dsh/theme-crayon/theme.css";
+import "@dsh/theme-tin/theme.css";
+import "@dsh/theme-copybook/theme.css";
+import "@dsh/theme-ransom/theme.css";
+import "@dsh/theme-gilt/theme.css";
+import "@dsh/theme-psych/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -388,6 +452,38 @@ export const THEMES: ThemeDefinition[] = [
   pool,
   teletext,
   nile,
+  quilt,
+  blinds,
+  skeuo,
+  metro,
+  webring,
+  aero,
+  nixie,
+  vinyl,
+  hifi,
+  picado,
+  cameo,
+  ebru,
+  kente,
+  kilim,
+  spore,
+  strata,
+  geode,
+  anatomy,
+  icing,
+  tiki,
+  crate,
+  gambit,
+  pinball,
+  meeple,
+  jigsaw,
+  spiro,
+  crayon,
+  tin,
+  copybook,
+  ransom,
+  gilt,
+  psych,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

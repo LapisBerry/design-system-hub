@@ -1,0 +1,43 @@
+/* Kilim personality: kilim rugs: stepped diamonds, lozenge borders, wool. */
+
+[data-ds-theme="kilim"] {
+  --km-plum: #6e2a4f;
+  --km-teal: #2e7d73;
+  --km-saffron: #d9932a;
+  --km-wool: #fbf5ee;
+  --km-lozenge: conic-gradient(from 45deg at 50% 50%, var(--km-plum) 0 25%, var(--km-saffron) 0 50%, var(--km-plum) 0 75%, var(--km-teal) 0);
+  --km-steps: polygon(0 6px, 3px 6px, 3px 3px, 6px 3px, 6px 0, calc(100% - 6px) 0, calc(100% - 6px) 3px, calc(100% - 3px) 3px, calc(100% - 3px) 6px, 100% 6px, 100% calc(100% - 6px), calc(100% - 3px) calc(100% - 6px), calc(100% - 3px) calc(100% - 3px), calc(100% - 6px) calc(100% - 3px), calc(100% - 6px) 100%, 6px 100%, 6px calc(100% - 3px), 3px calc(100% - 3px), 3px calc(100% - 6px), 0 calc(100% - 6px));
+  background: repeating-linear-gradient(0deg, rgba(42, 22, 18, 0.025) 0 2px, transparent 2px 4px), var(--ds-color-bg);
+}
+
+/* Row of stepped diamonds. */
+[data-ds-theme="kilim"] .ds-divider { border: 0; height: 14px; background:
+  linear-gradient(45deg, transparent 33%, var(--km-plum) 33% 67%, transparent 67%) 0 0 / 14px 14px repeat-x,
+  linear-gradient(-45deg, transparent 33%, var(--km-plum) 33% 67%, transparent 67%) 0 0 / 14px 14px repeat-x,
+  linear-gradient(var(--km-teal) 0 0) 0 50% / 100% 2px no-repeat; }
+
+/* Lozenge border band. */
+[data-ds-theme="kilim"] .ds-card[data-variant="elevated"] { border: 12px solid transparent; background: linear-gradient(var(--ds-color-surface) 0 0) padding-box, var(--km-lozenge) 0 0 / 12px 12px border-box; box-shadow: var(--ds-shadow-md), inset 0 0 0 2px var(--km-plum); }
+[data-ds-theme="kilim"] .ds-card[data-variant="outlined"] { border: 3px double var(--km-plum); }
+
+[data-ds-theme="kilim"] .ds-button,
+[data-ds-theme="kilim"] .ds-badge,
+[data-ds-theme="kilim"] .ds-tabs[data-variant="pill"] .ds-tabs__tab[data-state="active"] { clip-path: var(--km-steps); }
+[data-ds-theme="kilim"] .ds-button[data-variant="outline"] { box-shadow: inset 0 0 0 2px var(--_tone); }
+[data-ds-theme="kilim"] .ds-badge { padding: 0 0.8em; }
+
+/* Diamond medallions. */
+[data-ds-theme="kilim"] .ds-avatar { border-radius: 0; clip-path: polygon(50% 0, 62% 12%, 62% 20%, 80% 20%, 80% 38%, 88% 38%, 100% 50%, 88% 62%, 80% 62%, 80% 80%, 62% 80%, 62% 88%, 50% 100%, 38% 88%, 38% 80%, 20% 80%, 20% 62%, 12% 62%, 0 50%, 12% 38%, 20% 38%, 20% 20%, 38% 20%, 38% 12%); background: radial-gradient(circle, var(--km-plum) 0 30%, var(--km-saffron) 31% 40%, var(--km-teal) 41%); color: #fff6ea; font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.3); }
+
+[data-ds-theme="kilim"] .ds-progress { height: 12px; border-radius: 0; }
+[data-ds-theme="kilim"] .ds-progress__bar { border-radius: 0; background: linear-gradient(135deg, var(--km-saffron) 25%, transparent 25%) -6px 0 / 12px 12px, linear-gradient(225deg, var(--km-saffron) 25%, transparent 25%) -6px 0 / 12px 12px, var(--_tone); }
+[data-ds-theme="kilim"] .ds-heading[data-size="6"],
+[data-ds-theme="kilim"] .ds-heading[data-size="5"] { color: var(--km-plum); }
+[data-ds-theme="kilim"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 6px; background: linear-gradient(45deg, transparent 33%, var(--km-plum) 33% 67%, transparent 67%) 0 0 / 6px 6px, linear-gradient(-45deg, transparent 33%, var(--km-plum) 33% 67%, transparent 67%) 0 0 / 6px 6px; }
+[data-ds-theme="kilim"] .ds-choice__box { border-radius: 0; }
+[data-ds-theme="kilim"] .ds-switch__track,
+[data-ds-theme="kilim"] .ds-switch__thumb { border-radius: 0; }
+[data-ds-theme="kilim"] .ds-input,
+[data-ds-theme="kilim"] .ds-select__control,
+[data-ds-theme="kilim"] .ds-textarea { border-width: 2px; border-radius: 0; }
+[data-ds-theme="kilim"] .ds-tooltip__content { border-radius: 0; clip-path: var(--km-steps); }

@@ -1,0 +1,38 @@
+/* Kente personality: kente cloth: strip-woven blocks of gold, green, red. */
+
+[data-ds-theme="kente"] {
+  --kt-gold: #f2b705;
+  --kt-green: #1c6b2f;
+  --kt-red: #d71f26;
+  --kt-black: #1b1509;
+  --kt-weft: repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.22) 0 1px, transparent 1px 4px);
+  --kt-strip: var(--kt-weft), linear-gradient(90deg, var(--kt-gold) 0 20%, var(--kt-green) 0 30%, var(--kt-gold) 0 34%, var(--kt-red) 0 50%, var(--kt-black) 0 54%, var(--kt-gold) 0 74%, var(--kt-green) 0 86%, var(--kt-red) 0);
+}
+
+[data-ds-theme="kente"] .ds-heading[data-size="6"],
+[data-ds-theme="kente"] .ds-heading[data-size="5"] { text-transform: uppercase; }
+
+[data-ds-theme="kente"] .ds-divider { border: 0; height: 12px; background: var(--kt-strip); background-size: 100% 100%, 96px 100%; }
+[data-ds-theme="kente"] .ds-card[data-variant="elevated"] { position: relative; overflow: hidden; padding-top: calc(var(--ds-space-8) + 12px); border: 2px solid var(--kt-black); }
+[data-ds-theme="kente"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; inset: 0 0 auto; height: 14px; background: var(--kt-strip); background-size: 100% 100%, 120px 100%; }
+[data-ds-theme="kente"] .ds-card[data-variant="outlined"] { border-width: 2px; }
+[data-ds-theme="kente"] .ds-card[data-variant="filled"] { background: linear-gradient(color-mix(in srgb, var(--ds-color-surface-alt) 92%, transparent) 0 0), var(--kt-strip); background-size: 100% 100%, 100% 100%, 200px 100%; }
+
+/* Woven panels. */
+[data-ds-theme="kente"] .ds-avatar { border-radius: 0; background: var(--kt-weft), linear-gradient(90deg, transparent 0 30%, rgba(0, 0, 0, 0.25) 30% 36%, transparent 36% 64%, rgba(0, 0, 0, 0.25) 64% 70%, transparent 70%), var(--kt-green); color: var(--kt-gold); font-family: var(--ds-font-display); box-shadow: inset 0 0 0 3px var(--kt-gold); }
+[data-ds-theme="kente"] .ds-avatar:nth-child(3n + 2) { background-color: var(--kt-red); color: #fff3c4; }
+[data-ds-theme="kente"] .ds-avatar:nth-child(3n) { background-color: var(--kt-black); }
+
+[data-ds-theme="kente"] .ds-button[data-variant="solid"] { position: relative; overflow: hidden; padding-bottom: 4px; }
+[data-ds-theme="kente"] .ds-button[data-variant="solid"]::after { content: ""; position: absolute; inset: auto 0 0; height: 5px; background: var(--kt-strip); background-size: 100% 100%, 60px 100%; }
+[data-ds-theme="kente"] .ds-button[data-variant="outline"] { border-width: 2px; }
+
+[data-ds-theme="kente"] .ds-progress { height: 14px; border-radius: 0; background: var(--kt-weft), var(--ds-color-surface-alt); }
+[data-ds-theme="kente"] .ds-progress__bar { border-radius: 0; background: var(--kt-weft), repeating-linear-gradient(90deg, var(--_tone) 0 18px, var(--kt-gold) 18px 22px, var(--kt-black) 22px 24px); }
+[data-ds-theme="kente"] .ds-badge { border-radius: 0; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.2); }
+[data-ds-theme="kente"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 5px; background: var(--kt-strip); background-size: 100% 100%, 48px 100%; }
+[data-ds-theme="kente"] .ds-switch__track { border-radius: 2px; }
+[data-ds-theme="kente"] .ds-switch__thumb { border-radius: 1px; }
+[data-ds-theme="kente"] .ds-switch__track[data-state="on"] { background: var(--kt-weft), var(--kt-green); }
+[data-ds-theme="kente"] .ds-choice__box { border-radius: 0; }
+[data-ds-theme="kente"] .ds-alert { border-width: 0 0 0 6px; border-radius: 0; border-image: linear-gradient(var(--kt-gold) 0 33%, var(--kt-green) 0 66%, var(--kt-red) 0) 6; }

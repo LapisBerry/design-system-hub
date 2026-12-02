@@ -1,0 +1,32 @@
+/* Geode personality: geodes: agate bands, amethyst facets, druzy sparkle. */
+
+[data-ds-theme="geode"] {
+  --gd-facets: conic-gradient(from 200deg at 100% 0, #7b3fc4 0 12deg, #b48ae8 12deg 22deg, #5e2b97 22deg 36deg, #d9c2f5 36deg 44deg, #8a52cf 44deg 58deg, #e9dcfa 58deg 64deg, #6a34aa 64deg 80deg, transparent 80deg);
+  --gd-agate: repeating-radial-gradient(circle, #e9e1f1 0 2px, #a98bc9 2px 4px, #f3eff7 4px 5px, #6a4a8a 5px 7px);
+  background: var(--ds-color-bg);
+}
+
+[data-ds-theme="geode"] .ds-heading[data-size="6"],
+[data-ds-theme="geode"] .ds-heading[data-size="5"] { letter-spacing: 0.12em; }
+
+/* Halved geodes. */
+[data-ds-theme="geode"] .ds-avatar { position: relative; background: conic-gradient(from 10deg, #7b3fc4, #d9c2f5, #5e2b97, #b48ae8, #4a1f7a, #e9dcfa, #7b3fc4); color: #ffffff; text-shadow: 0 1px 3px #2a0f4a; font-weight: 800; box-shadow: 0 0 0 3px #e9e1f1, 0 0 0 5px #8f72ad, 0 0 0 7px #d6c7e2, 0 0 0 8px #5a4670; }
+[data-ds-theme="geode"] .ds-avatar:nth-child(2n) { background: conic-gradient(from 10deg, #d98c1f, #ffe1a6, #b86d10, #f5c06b, #8a4f00, #fff0cc, #d98c1f); }
+
+/* Crystal cluster corner and a druzy glint. */
+[data-ds-theme="geode"] .ds-card { position: relative; overflow: hidden; }
+[data-ds-theme="geode"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: 0; right: 0; width: 120px; height: 120px; background: var(--gd-facets); opacity: 0.45; pointer-events: none; -webkit-mask: radial-gradient(circle at 100% 0, #000 40%, transparent 72%); mask: radial-gradient(circle at 100% 0, #000 40%, transparent 72%); }
+[data-ds-theme="geode"] .ds-card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 40%, rgba(255, 255, 255, 0.55) 48%, transparent 56%); transform: translateX(-100%); pointer-events: none; }
+[data-ds-theme="geode"] .ds-card[data-interactive]:hover::after { transform: translateX(100%); transition: transform 0.9s var(--ds-easing); }
+
+/* Faceted buttons. */
+[data-ds-theme="geode"] .ds-button[data-variant="solid"] { background-image: linear-gradient(120deg, rgba(255, 255, 255, 0.22) 0 30%, transparent 30% 55%, rgba(0, 0, 0, 0.12) 55% 75%, rgba(255, 255, 255, 0.08) 75%); clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 8px 100%, 0 50%); padding: 0 calc(var(--_px) + 6px); }
+[data-ds-theme="geode"] .ds-badge { clip-path: polygon(5px 0, calc(100% - 5px) 0, 100% 50%, calc(100% - 5px) 100%, 5px 100%, 0 50%); padding: 0 0.9em; border-radius: 0; }
+
+[data-ds-theme="geode"] .ds-divider { border: 0; height: 12px; background: linear-gradient(135deg, transparent 50%, #b48ae8 50%) 0 0 / 12px 6px repeat-x, linear-gradient(45deg, transparent 50%, #7b3fc4 50%) 6px 0 / 12px 6px repeat-x, linear-gradient(-45deg, transparent 50%, #d9c2f5 50%) 0 6px / 12px 6px repeat-x; opacity: 0.8; }
+[data-ds-theme="geode"] .ds-progress { height: 10px; }
+[data-ds-theme="geode"] .ds-progress__bar { background: repeating-linear-gradient(90deg, var(--_tone) 0 10px, color-mix(in srgb, var(--_tone) 55%, white) 10px 13px, color-mix(in srgb, var(--_tone) 75%, black) 13px 16px); }
+[data-ds-theme="geode"] .ds-spinner { border: 0; background: conic-gradient(#7b3fc4, #d9c2f5, #5e2b97, #b48ae8, #7b3fc4); clip-path: polygon(50% 0, 93% 25%, 93% 75%, 50% 100%, 7% 75%, 7% 25%); animation-duration: 1.2s; }
+[data-ds-theme="geode"] .ds-switch__track[data-state="on"] { background-image: linear-gradient(120deg, rgba(255, 255, 255, 0.25) 0 40%, transparent 40%); }
+[data-ds-theme="geode"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: linear-gradient(90deg, #7b3fc4, #d9c2f5, #d98c1f); }
+[data-ds-theme="geode"] .ds-tooltip__content { clip-path: polygon(6px 0, calc(100% - 6px) 0, 100% 50%, calc(100% - 6px) 100%, 6px 100%, 0 50%); padding: var(--ds-space-1) var(--ds-space-4); border-radius: 0; }

@@ -1,0 +1,34 @@
+/* Spiro personality: spirograph: gel-pen rosettes, gear rings, loops. */
+
+[data-ds-theme="spiro"] {
+  --sg-rosette: repeating-conic-gradient(from 0deg, var(--ds-color-primary) 0 1.4deg, transparent 1.4deg 12deg), repeating-conic-gradient(from 6deg, var(--ds-color-accent) 0 1.4deg, transparent 1.4deg 12deg);
+  --sg-ring: radial-gradient(circle, transparent 0 22%, #000 23% 25%, transparent 26% 46%, #000 47% 49%, transparent 50% 68%, #000 69% 71%, transparent 72%);
+}
+
+/* Rosettes. */
+[data-ds-theme="spiro"] .ds-avatar { position: relative; background: var(--ds-color-surface); color: var(--ds-color-text); font-family: var(--ds-font-display); font-weight: 800; box-shadow: inset 0 0 0 1.5px var(--ds-color-primary); z-index: 0; }
+[data-ds-theme="spiro"] .ds-avatar::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--sg-rosette); -webkit-mask: var(--sg-ring); mask: var(--sg-ring); z-index: -1; }
+[data-ds-theme="spiro"] .ds-card { position: relative; overflow: hidden; }
+[data-ds-theme="spiro"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; right: -60px; top: -60px; width: 170px; height: 170px; border-radius: 50%; background: var(--sg-rosette); -webkit-mask: var(--sg-ring); mask: var(--sg-ring); opacity: 0.6; pointer-events: none; }
+
+/* Gear-ring spinner. */
+[data-ds-theme="spiro"] .ds-spinner { border: 0; background: repeating-conic-gradient(currentColor 0 10deg, transparent 10deg 20deg); -webkit-mask: radial-gradient(circle, transparent 48%, #000 50% 62%, transparent 63% 72%, #000 73%); mask: radial-gradient(circle, transparent 48%, #000 50% 62%, transparent 63% 72%, #000 73%); animation-duration: 1.6s; }
+
+/* Loops and pen lines. */
+[data-ds-theme="spiro"] .ds-divider { border: 0; height: 16px; background: radial-gradient(circle 7px, transparent 5.6px, var(--ds-color-primary) 6px 7px, transparent 7.4px) 0 50% / 10px 16px repeat-x; opacity: 0.75; }
+[data-ds-theme="spiro"] .ds-progress { height: 10px; background: var(--ds-color-surface-alt); }
+[data-ds-theme="spiro"] .ds-progress__bar { background: radial-gradient(circle 6px at 50% 100%, transparent 4px, rgba(255, 255, 255, 0.5) 4.5px 5.5px, transparent 6px) 0 0 / 12px 10px repeat-x, var(--_tone); }
+[data-ds-theme="spiro"] .ds-button[data-variant="outline"] { border-width: 2px; border-style: solid; border-radius: 999px; box-shadow: 2px 2px 0 -0.5px color-mix(in srgb, var(--_tone) 45%, transparent); }
+[data-ds-theme="spiro"] .ds-button[data-variant="solid"] { box-shadow: 0 0 0 2px var(--ds-color-surface), 0 0 0 3px var(--_tone); }
+[data-ds-theme="spiro"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="spiro"] .ds-badge[data-variant="outline"] { border-width: 1.5px; box-shadow: 1.5px 1.5px 0 -0.5px currentColor; }
+[data-ds-theme="spiro"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 6px; background: radial-gradient(circle 3px, transparent 2px, var(--ds-color-primary) 2.4px 3px, transparent 3.4px) 0 0 / 5px 6px repeat-x; }
+[data-ds-theme="spiro"] .ds-switch__thumb { background: repeating-conic-gradient(var(--ds-color-surface) 0 15deg, var(--ds-color-surface-alt) 15deg 30deg) !important; box-shadow: 0 0 0 1px var(--ds-color-text-muted); }
+[data-ds-theme="spiro"] .ds-heading[data-size="6"],
+[data-ds-theme="spiro"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+[data-ds-theme="spiro"] .ds-input,
+[data-ds-theme="spiro"] .ds-select__control,
+[data-ds-theme="spiro"] .ds-textarea { border-radius: 14px; border-width: 1.5px; }
+[data-ds-theme="spiro"] .ds-input:focus-within,
+[data-ds-theme="spiro"] .ds-select__control:focus,
+[data-ds-theme="spiro"] .ds-textarea:focus { box-shadow: 0 0 0 3px color-mix(in srgb, var(--ds-color-accent) 30%, transparent), 0 0 0 6px color-mix(in srgb, var(--ds-color-primary) 15%, transparent); }

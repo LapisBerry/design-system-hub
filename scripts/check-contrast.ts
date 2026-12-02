@@ -131,6 +131,38 @@ import { ply } from "@dsh/theme-ply";
 import { pool } from "@dsh/theme-pool";
 import { teletext } from "@dsh/theme-teletext";
 import { nile } from "@dsh/theme-nile";
+import { quilt } from "@dsh/theme-quilt";
+import { blinds } from "@dsh/theme-blinds";
+import { skeuo } from "@dsh/theme-skeuo";
+import { metro } from "@dsh/theme-metro";
+import { webring } from "@dsh/theme-webring";
+import { aero } from "@dsh/theme-aero";
+import { nixie } from "@dsh/theme-nixie";
+import { vinyl } from "@dsh/theme-vinyl";
+import { hifi } from "@dsh/theme-hifi";
+import { picado } from "@dsh/theme-picado";
+import { cameo } from "@dsh/theme-cameo";
+import { ebru } from "@dsh/theme-ebru";
+import { kente } from "@dsh/theme-kente";
+import { kilim } from "@dsh/theme-kilim";
+import { spore } from "@dsh/theme-spore";
+import { strata } from "@dsh/theme-strata";
+import { geode } from "@dsh/theme-geode";
+import { anatomy } from "@dsh/theme-anatomy";
+import { icing } from "@dsh/theme-icing";
+import { tiki } from "@dsh/theme-tiki";
+import { crate } from "@dsh/theme-crate";
+import { gambit } from "@dsh/theme-gambit";
+import { pinball } from "@dsh/theme-pinball";
+import { meeple } from "@dsh/theme-meeple";
+import { jigsaw } from "@dsh/theme-jigsaw";
+import { spiro } from "@dsh/theme-spiro";
+import { crayon } from "@dsh/theme-crayon";
+import { tin } from "@dsh/theme-tin";
+import { copybook } from "@dsh/theme-copybook";
+import { ransom } from "@dsh/theme-ransom";
+import { gilt } from "@dsh/theme-gilt";
+import { psych } from "@dsh/theme-psych";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -143,6 +175,9 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   batik, tessera, ukiyo, lacquer, mudcloth, parquet, girih, solar, tone, vhs, punch, silent,
   mahjong, washi, herald, mint, pulse, tailor, detour, petri, crossword, bingo, match, enamel,
   xray, flash, varsity, damask, ply, pool, teletext, nile,
+  quilt, blinds, skeuo, metro, webring, aero, nixie, vinyl, hifi, picado, cameo, ebru,
+  kente, kilim, spore, strata, geode, anatomy, icing, tiki, crate, gambit, pinball, meeple,
+  jigsaw, spiro, crayon, tin, copybook, ransom, gilt, psych,
 ];
 let failures = 0;
 
