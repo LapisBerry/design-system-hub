@@ -99,6 +99,38 @@ import { bigtop } from "@dsh/theme-bigtop";
 import { peg } from "@dsh/theme-peg";
 import { thermal } from "@dsh/theme-thermal";
 import { isobar } from "@dsh/theme-isobar";
+import { batik } from "@dsh/theme-batik";
+import { tessera } from "@dsh/theme-tessera";
+import { ukiyo } from "@dsh/theme-ukiyo";
+import { lacquer } from "@dsh/theme-lacquer";
+import { mudcloth } from "@dsh/theme-mudcloth";
+import { parquet } from "@dsh/theme-parquet";
+import { girih } from "@dsh/theme-girih";
+import { solar } from "@dsh/theme-solar";
+import { tone } from "@dsh/theme-tone";
+import { vhs } from "@dsh/theme-vhs";
+import { punch } from "@dsh/theme-punch";
+import { silent } from "@dsh/theme-silent";
+import { mahjong } from "@dsh/theme-mahjong";
+import { washi } from "@dsh/theme-washi";
+import { herald } from "@dsh/theme-herald";
+import { mint } from "@dsh/theme-mint";
+import { pulse } from "@dsh/theme-pulse";
+import { tailor } from "@dsh/theme-tailor";
+import { detour } from "@dsh/theme-detour";
+import { petri } from "@dsh/theme-petri";
+import { crossword } from "@dsh/theme-crossword";
+import { bingo } from "@dsh/theme-bingo";
+import { match } from "@dsh/theme-match";
+import { enamel } from "@dsh/theme-enamel";
+import { xray } from "@dsh/theme-xray";
+import { flash } from "@dsh/theme-flash";
+import { varsity } from "@dsh/theme-varsity";
+import { damask } from "@dsh/theme-damask";
+import { ply } from "@dsh/theme-ply";
+import { pool } from "@dsh/theme-pool";
+import { teletext } from "@dsh/theme-teletext";
+import { nile } from "@dsh/theme-nile";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -108,6 +140,9 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   plain, frontier, acid, flap, abyss, post, cork, darkroom, stud, press, optic, hive,
   sticker, denim, codex, iso, patch, mixtape, hoop, casino, terrazzo, marble, capsule, lino,
   tartan, spray, gingham, syntax, tarot, swatch, kintsugi, labeler, bigtop, peg, thermal, isobar,
+  batik, tessera, ukiyo, lacquer, mudcloth, parquet, girih, solar, tone, vhs, punch, silent,
+  mahjong, washi, herald, mint, pulse, tailor, detour, petri, crossword, bingo, match, enamel,
+  xray, flash, varsity, damask, ply, pool, teletext, nile,
 ];
 let failures = 0;
 

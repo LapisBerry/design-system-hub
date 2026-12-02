@@ -1,0 +1,56 @@
+/* Batik personality: wax-resist batik. Crackle veins, kawung medallions, parang diagonal bands, dye-soaked buttons. */
+
+[data-ds-theme="batik"] {
+  --bt-ink: var(--ds-color-primary);
+  --bt-soga: var(--ds-color-accent);
+  --bt-crackle: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><g fill='none' stroke='%232b3a7a' stroke-width='.8' opacity='.2'><path d='M0 40L60 52 95 30 150 70 210 58 300 90'/><path d='M60 52L70 120 40 190 55 300'/><path d='M150 70L170 160 240 190 300 170'/><path d='M170 160L120 230 140 300'/><path d='M0 210L40 190 120 230 240 260 300 240'/><path d='M210 58L240 0M95 30L88 0M240 190L262 300'/></g></svg>");
+  --bt-kawung:
+    radial-gradient(ellipse 6px 10px at 50% 24%, var(--_k) 92%, transparent) 0 0 / 32px 32px,
+    radial-gradient(ellipse 6px 10px at 50% 76%, var(--_k) 92%, transparent) 0 0 / 32px 32px,
+    radial-gradient(ellipse 10px 6px at 24% 50%, var(--_k) 92%, transparent) 0 0 / 32px 32px,
+    radial-gradient(ellipse 10px 6px at 76% 50%, var(--_k) 92%, transparent) 0 0 / 32px 32px;
+  --bt-parang: repeating-linear-gradient(-45deg, var(--bt-ink) 0 5px, transparent 5px 8px, var(--bt-soga) 8px 11px, transparent 11px 15px);
+  --_k: color-mix(in srgb, var(--bt-soga) 16%, transparent);
+  background: var(--bt-crackle) 0 0 / 300px 300px, var(--ds-color-bg);
+}
+[data-ds-theme="batik"][data-ds-mode="dark"] {
+  --bt-crackle: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><g fill='none' stroke='%23f1e8d6' stroke-width='.8' opacity='.1'><path d='M0 40L60 52 95 30 150 70 210 58 300 90'/><path d='M60 52L70 120 40 190 55 300'/><path d='M150 70L170 160 240 190 300 170'/><path d='M170 160L120 230 140 300'/><path d='M0 210L40 190 120 230 240 260 300 240'/><path d='M210 58L240 0M95 30L88 0M240 190L262 300'/></g></svg>");
+  --_k: color-mix(in srgb, var(--bt-soga) 14%, transparent);
+}
+
+[data-ds-theme="batik"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 132px; height: 10px; margin-top: 0.3em; background: var(--bt-parang); border-radius: 2px; }
+[data-ds-theme="batik"] .ds-heading[data-size="2"],
+[data-ds-theme="batik"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: var(--ds-text-n1); color: var(--bt-soga); }
+
+/* Dye-soaked buttons: a soft resist bloom at the top edge. */
+[data-ds-theme="batik"] .ds-button[data-variant="solid"] { background-image: radial-gradient(120% 90% at 20% 0, rgba(255, 255, 255, 0.16), transparent 60%); }
+[data-ds-theme="batik"] .ds-button[data-variant="outline"] { border-width: 2px; }
+
+/* Cards: undyed cotton; filled cards carry kawung, raised cards a parang hem. */
+[data-ds-theme="batik"] .ds-card[data-variant="filled"] { background: var(--bt-kawung), var(--ds-color-surface-alt); }
+[data-ds-theme="batik"] .ds-card[data-variant="elevated"] { background: var(--bt-parang) 0 100% / 100% 6px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="batik"] .ds-card[data-variant="outlined"] { border: 2px solid var(--bt-ink); }
+[data-ds-theme="batik"] .ds-dialog__panel { background: var(--bt-parang) 0 0 / 100% 6px no-repeat, var(--ds-color-surface); }
+
+/* Kawung medallion avatars. */
+[data-ds-theme="batik"] .ds-avatar {
+  --_kc: color-mix(in srgb, var(--bt-soga) 45%, transparent);
+  --_kt: calc(var(--_s) / 2);
+  background:
+    radial-gradient(circle, var(--ds-color-surface) 0 50%, transparent 51%),
+    radial-gradient(ellipse 18% 30% at 50% 24%, var(--_kc) 92%, transparent) 0 0 / var(--_kt) var(--_kt),
+    radial-gradient(ellipse 18% 30% at 50% 76%, var(--_kc) 92%, transparent) 0 0 / var(--_kt) var(--_kt),
+    radial-gradient(ellipse 30% 18% at 24% 50%, var(--_kc) 92%, transparent) 0 0 / var(--_kt) var(--_kt),
+    radial-gradient(ellipse 30% 18% at 76% 50%, var(--_kc) 92%, transparent) 0 0 / var(--_kt) var(--_kt),
+    color-mix(in srgb, var(--bt-ink) 16%, var(--ds-color-surface));
+  color: var(--bt-ink);
+  box-shadow: inset 0 0 0 2px var(--bt-ink);
+}
+[data-ds-theme="batik"] .ds-badge { border-radius: 3px; }
+
+[data-ds-theme="batik"] .ds-divider { border: 0; height: 10px; background: var(--bt-parang); border-radius: 2px; }
+[data-ds-theme="batik"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 5px; background: var(--bt-parang); }
+[data-ds-theme="batik"] .ds-progress { height: 10px; border-radius: 2px; }
+[data-ds-theme="batik"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(-45deg, var(--_tone) 0 6px, color-mix(in srgb, var(--_tone) 75%, var(--ds-color-surface)) 6px 9px); }
+[data-ds-theme="batik"] .ds-alert { border-width: 0; border-left: 4px solid var(--_tone); }
+[data-ds-theme="batik"] .ds-switch__track[data-state="on"] { background: var(--bt-ink); }

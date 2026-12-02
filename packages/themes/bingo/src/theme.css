@@ -1,0 +1,49 @@
+/* Bingo personality: bingo hall. Dauber blots, numbered balls, five-color header bands, a rolling-ball spinner. */
+
+[data-ds-theme="bingo"] {
+  --bg-dauber: var(--ds-color-primary);
+  --bg-b: #1e74b8;
+  --bg-i: #c0262d;
+  --bg-n: #7a7488;
+  --bg-g: #2a7d3f;
+  --bg-o: #d9730d;
+  --bg-band: linear-gradient(90deg, var(--bg-b) 0 20%, var(--bg-i) 20% 40%, var(--bg-n) 40% 60%, var(--bg-g) 60% 80%, var(--bg-o) 80%);
+  --bg-balls:
+    radial-gradient(circle 5px, var(--bg-b) 92%, transparent) 0 50% / 70px 100% repeat-x,
+    radial-gradient(circle 5px, var(--bg-i) 92%, transparent) 14px 50% / 70px 100% repeat-x,
+    radial-gradient(circle 5px, var(--bg-n) 92%, transparent) 28px 50% / 70px 100% repeat-x,
+    radial-gradient(circle 5px, var(--bg-g) 92%, transparent) 42px 50% / 70px 100% repeat-x,
+    radial-gradient(circle 5px, var(--bg-o) 92%, transparent) 56px 50% / 70px 100% repeat-x;
+}
+
+[data-ds-theme="bingo"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 140px; height: 12px; margin-top: 0.35em; background: var(--bg-balls); }
+
+/* Ball avatars cycling B, I, N, G, O. */
+[data-ds-theme="bingo"] .ds-avatar { --_ball: var(--bg-b); background: radial-gradient(circle, #fff 0 46%, transparent 47%), radial-gradient(circle at 30% 25%, color-mix(in srgb, #fff 45%, var(--_ball)), var(--_ball) 62%); color: #231a33; font-family: var(--ds-font-display); font-weight: 400; font-size: calc(var(--_s) * 0.32); }
+[data-ds-theme="bingo"] .ds-avatar:nth-child(5n + 2) { --_ball: var(--bg-i); }
+[data-ds-theme="bingo"] .ds-avatar:nth-child(5n + 3) { --_ball: var(--bg-n); }
+[data-ds-theme="bingo"] .ds-avatar:nth-child(5n + 4) { --_ball: var(--bg-g); }
+[data-ds-theme="bingo"] .ds-avatar:nth-child(5n) { --_ball: var(--bg-o); }
+[data-ds-theme="bingo"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="bingo"] .ds-badge::before { content: ""; width: 0.55em; height: 0.55em; border-radius: 50%; background: currentColor; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, #fff 60%, transparent); }
+
+[data-ds-theme="bingo"] .ds-button[data-variant="solid"] { box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.18), inset 0 2px 0 rgba(255, 255, 255, 0.25); }
+
+/* Cards carry the five-column band. */
+[data-ds-theme="bingo"] .ds-card[data-variant="elevated"],
+[data-ds-theme="bingo"] .ds-dialog__panel { border-color: var(--ds-color-border); border-top: 0; background: var(--bg-band) 0 0 / 100% 10px no-repeat, var(--ds-color-surface); padding-top: calc(var(--ds-space-5) + 6px); }
+[data-ds-theme="bingo"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, color-mix(in srgb, var(--ds-color-text) 8%, transparent) 2px, transparent 2px) 0 0 / 20% 100%, var(--ds-color-surface-alt); }
+[data-ds-theme="bingo"] .ds-card[data-variant="outlined"] { border: 3px solid var(--bg-dauber); }
+
+/* Dauber blots. */
+[data-ds-theme="bingo"] .ds-choice__box { border-radius: 50%; }
+[data-ds-theme="bingo"] .ds-choice__input:checked + .ds-choice__box,
+[data-ds-theme="bingo"] .ds-choice[data-kind="radio"] .ds-choice__input:checked + .ds-choice__box { background: radial-gradient(circle, color-mix(in srgb, var(--bg-dauber) 90%, transparent) 0 58%, color-mix(in srgb, var(--bg-dauber) 45%, transparent) 60% 70%, transparent 72%); border-color: var(--bg-dauber); box-shadow: none; }
+
+[data-ds-theme="bingo"] .ds-divider { border: 0; height: 12px; background: var(--bg-balls); }
+[data-ds-theme="bingo"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 2px; background: var(--bg-dauber); }
+[data-ds-theme="bingo"] .ds-progress { height: 14px; }
+[data-ds-theme="bingo"] .ds-progress__bar { background: radial-gradient(circle 3px, rgba(255, 255, 255, 0.7) 92%, transparent) 0 50% / 14px 100% repeat-x, var(--_tone); }
+[data-ds-theme="bingo"] .ds-spinner { border: 0; background: radial-gradient(circle, #fff 0 34%, transparent 36%), conic-gradient(var(--bg-b) 0 20%, var(--bg-i) 0 40%, var(--bg-n) 0 60%, var(--bg-g) 0 80%, var(--bg-o) 0); animation-duration: 1.1s; }
+[data-ds-theme="bingo"] .ds-alert { border-radius: 16px; border-width: 2px; }
+[data-ds-theme="bingo"] .ds-slider__control::-webkit-slider-thumb { background: radial-gradient(circle, #fff 0 40%, var(--bg-dauber) 42%); border-color: var(--bg-dauber); }

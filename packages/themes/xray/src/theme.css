@@ -1,0 +1,43 @@
+/* X-Ray personality: radiograph lightbox. Backlit films with clips, lead orientation markers, measuring scales, a scan sweep. */
+
+[data-ds-theme="xray"] {
+  --xr-glow: var(--ds-color-primary);
+  --xr-marker: var(--ds-color-accent);
+  --xr-ticks: repeating-linear-gradient(90deg, color-mix(in srgb, var(--ds-color-text) 30%, transparent) 0 1px, transparent 1px 10px);
+  background: radial-gradient(80% 60% at 50% 0, color-mix(in srgb, var(--xr-glow) 7%, transparent), transparent 70%), var(--ds-color-bg);
+}
+
+[data-ds-theme="xray"] .ds-heading { text-shadow: 0 0 18px color-mix(in srgb, var(--xr-glow) 40%, transparent); }
+[data-ds-theme="xray"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 180px; height: 10px; margin-top: 0.4em; background: var(--xr-ticks) 0 100% / 100% 5px no-repeat, repeating-linear-gradient(90deg, color-mix(in srgb, var(--ds-color-text) 60%, transparent) 0 1px, transparent 1px 50px) 0 0 / 100% 10px no-repeat; }
+[data-ds-theme="xray"] .ds-heading[data-size="2"],
+[data-ds-theme="xray"] .ds-heading[data-size="1"] { font-size: var(--ds-text-n1); letter-spacing: 0.14em; text-transform: uppercase; color: var(--ds-color-text-muted); text-shadow: none; }
+
+[data-ds-theme="xray"] .ds-button[data-variant="solid"] { box-shadow: 0 0 18px -4px color-mix(in srgb, var(--_tone) 70%, transparent); }
+
+/* Films on a lightbox: backlit, with a clip on top. */
+[data-ds-theme="xray"] .ds-card { position: relative; }
+[data-ds-theme="xray"] .ds-card[data-variant="elevated"],
+[data-ds-theme="xray"] .ds-dialog__panel { border: 1px solid color-mix(in srgb, var(--xr-glow) 28%, transparent); background: radial-gradient(ellipse at 50% 40%, color-mix(in srgb, var(--xr-glow) 15%, var(--ds-color-surface)), var(--ds-color-surface) 72%); }
+[data-ds-theme="xray"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: -7px; left: 50%; width: 46px; height: 13px; margin-left: -23px; border-radius: 2px; background: linear-gradient(180deg, #a7b2bf, #56606c); box-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); pointer-events: none; }
+[data-ds-theme="xray"] .ds-card[data-variant="filled"] { background: var(--xr-ticks) 0 100% / 100% 6px no-repeat, var(--ds-color-surface-alt); }
+[data-ds-theme="xray"] .ds-card[data-variant="outlined"] { border: 1px solid color-mix(in srgb, var(--xr-glow) 50%, transparent); }
+[data-ds-theme="xray"] .ds-card[data-interactive]:hover { box-shadow: var(--ds-shadow-lg); border-color: var(--xr-glow); }
+
+/* Lead markers. */
+[data-ds-theme="xray"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-mono); font-weight: 700; }
+[data-ds-theme="xray"] .ds-badge[data-variant="outline"] { border-width: 1.5px; }
+[data-ds-theme="xray"] .ds-avatar { background: radial-gradient(circle at 50% 40%, color-mix(in srgb, var(--xr-glow) 38%, var(--ds-color-surface)) 0, var(--ds-color-surface) 72%); color: var(--ds-color-text); box-shadow: 0 0 0 1px color-mix(in srgb, var(--xr-glow) 45%, transparent), 0 0 14px -3px color-mix(in srgb, var(--xr-glow) 60%, transparent); font-family: var(--ds-font-mono); }
+
+/* Measuring scales on progress and sliders. */
+[data-ds-theme="xray"] .ds-divider { border: 0; height: 6px; background: var(--xr-ticks) 0 100% / 100% 6px no-repeat; }
+[data-ds-theme="xray"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; background: var(--xr-glow); box-shadow: 0 0 8px var(--xr-glow); }
+[data-ds-theme="xray"] .ds-progress { height: 10px; border-radius: 2px; background: var(--xr-ticks), var(--ds-color-surface-alt); overflow: hidden; }
+[data-ds-theme="xray"] .ds-progress__bar { border-radius: 0; box-shadow: 0 0 12px var(--_tone); }
+[data-ds-theme="xray"] .ds-slider__control::-webkit-slider-runnable-track { height: 8px; border-radius: 2px; background: var(--xr-ticks), linear-gradient(to right, var(--ds-color-primary) var(--ds-slider-fill), var(--ds-color-surface-alt) var(--ds-slider-fill)); }
+[data-ds-theme="xray"] .ds-slider__control::-webkit-slider-thumb { margin-top: -5px; border-radius: 2px; width: 10px; background: var(--xr-marker); border-color: var(--xr-marker); }
+
+/* A scan line sweeps up and down. */
+[data-ds-theme="xray"] .ds-spinner { border: 1px solid color-mix(in srgb, currentColor 40%, transparent); border-radius: 2px; background: linear-gradient(transparent 42%, currentColor 46% 54%, transparent 58%) 0 0 / 100% 200%; animation: xr-scan 1.2s ease-in-out infinite alternate; }
+@keyframes xr-scan { from { background-position: 0 100%; } to { background-position: 0 0; } }
+[data-ds-theme="xray"] .ds-alert { border-width: 0; border-left: 2px solid var(--_tone); box-shadow: -6px 0 14px -8px var(--_tone); }
+[data-ds-theme="xray"] .ds-switch__track[data-state="on"] { box-shadow: 0 0 12px -2px var(--xr-glow); }

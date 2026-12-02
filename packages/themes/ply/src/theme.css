@@ -1,0 +1,44 @@
+/* Ply personality: laser-cut plywood. Stacked ply edges, finger-joint teeth, living-hinge slots, burnt etching. */
+
+[data-ds-theme="ply"] {
+  --py-burn: var(--ds-color-border-strong);
+  --py-orange: var(--ds-color-accent);
+  --py-edge: repeating-linear-gradient(180deg, #ead9b8 0 1.5px, #b8955f 1.5px 2.2px);
+  --py-teeth: repeating-linear-gradient(90deg, #c9a874 0 18px, transparent 18px 36px);
+  --py-hinge: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='28'><path d='M3.5 0V20M10.5 14V28M10.5 0V6' stroke='%233a2614' stroke-width='1.2' opacity='.35'/></svg>");
+  background: repeating-linear-gradient(91deg, transparent 0 9px, color-mix(in srgb, var(--ds-color-text) 3%, transparent) 9px 10px, transparent 10px 23px), var(--ds-color-bg);
+}
+[data-ds-theme="ply"][data-ds-mode="dark"] {
+  --py-edge: repeating-linear-gradient(180deg, #4a3d2c 0 1.5px, #2a2119 1.5px 2.2px);
+  --py-teeth: repeating-linear-gradient(90deg, #5a4834 0 18px, transparent 18px 36px);
+  --py-hinge: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='14' height='28'><path d='M3.5 0V20M10.5 14V28M10.5 0V6' stroke='%23e6cba0' stroke-width='1.2' opacity='.3'/></svg>");
+}
+
+/* Burnt-in etching. */
+[data-ds-theme="ply"] .ds-heading { color: var(--py-burn); text-shadow: 0 0 1px color-mix(in srgb, var(--py-burn) 55%, transparent); }
+[data-ds-theme="ply"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 144px; height: 8px; margin-top: 0.4em; background: var(--py-edge); border-radius: 1px; }
+[data-ds-theme="ply"] .ds-heading[data-size="2"],
+[data-ds-theme="ply"] .ds-heading[data-size="1"] { font-family: var(--ds-font-mono); font-weight: 500; font-size: var(--ds-text-n1); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ds-color-text-muted); text-shadow: none; }
+
+/* Cut parts with a scorched kerf. */
+[data-ds-theme="ply"] .ds-button { box-shadow: 0 0 0 1px color-mix(in srgb, var(--py-burn) 45%, transparent), 0 0 4px color-mix(in srgb, var(--py-burn) 30%, transparent); }
+[data-ds-theme="ply"] .ds-button[data-variant="ghost"] { box-shadow: none; }
+
+/* Panels: finger-joint teeth on top, ply layers along the bottom. */
+[data-ds-theme="ply"] .ds-card[data-variant="elevated"],
+[data-ds-theme="ply"] .ds-dialog__panel { border: 0; border-top: 6px solid transparent; border-bottom: 8px solid transparent; background: var(--py-teeth) 0 0 / 100% 6px no-repeat border-box, var(--py-edge) 0 100% / 100% 8px no-repeat border-box, var(--ds-color-surface) padding-box; box-shadow: var(--ds-shadow-md), inset 0 0 0 1px color-mix(in srgb, var(--py-burn) 18%, transparent); }
+[data-ds-theme="ply"] .ds-card[data-variant="filled"] { background: var(--py-hinge) 0 0 / 14px 28px, var(--ds-color-surface-alt); }
+[data-ds-theme="ply"] .ds-card[data-variant="outlined"] { border: 1.5px solid var(--py-burn); }
+
+/* Cut discs with a dowel hole. */
+[data-ds-theme="ply"] .ds-avatar { background: radial-gradient(circle at 50% 16%, var(--ds-color-bg) 0 6%, var(--py-burn) 6.5% 8.5%, transparent 9%), repeating-radial-gradient(circle at 70% 90%, var(--ds-color-surface-alt) 0 4px, color-mix(in srgb, var(--py-burn) 10%, var(--ds-color-surface-alt)) 4px 5px); color: var(--py-burn); box-shadow: inset 0 0 0 1.5px var(--py-burn); font-family: var(--ds-font-display); padding-top: calc(var(--_s) * 0.12); }
+[data-ds-theme="ply"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-mono); font-weight: 500; }
+
+[data-ds-theme="ply"] .ds-divider { border: 0; height: 8px; border-radius: 1px; background: var(--py-edge); }
+[data-ds-theme="ply"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: var(--py-orange); }
+[data-ds-theme="ply"] .ds-progress { height: 10px; border-radius: 1px; background: var(--py-edge); }
+[data-ds-theme="ply"] .ds-progress__bar { border-radius: 0; box-shadow: 2px 0 3px color-mix(in srgb, var(--py-burn) 60%, transparent); }
+[data-ds-theme="ply"] .ds-switch__track { border-radius: 3px; }
+[data-ds-theme="ply"] .ds-switch__thumb { border-radius: 2px; }
+[data-ds-theme="ply"] .ds-alert { border-width: 0; border-left: 4px solid var(--_tone); }
+[data-ds-theme="ply"] .ds-slider__control::-webkit-slider-thumb { border-radius: 3px; background: var(--py-orange); border-color: var(--py-burn); }

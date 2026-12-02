@@ -1,0 +1,53 @@
+/* Solar personality: solarpunk. Solar-cell fills, vine progress with leaves, a turning-sun spinner, sunbeam hovers. */
+
+[data-ds-theme="solar"] {
+  --sl-leaf: var(--ds-color-primary);
+  --sl-sun: var(--ds-color-accent);
+  --sl-cells:
+    linear-gradient(90deg, color-mix(in srgb, var(--sl-leaf) 16%, transparent) 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(color-mix(in srgb, var(--sl-leaf) 16%, transparent) 1px, transparent 1px) 0 0 / 22px 22px,
+    linear-gradient(90deg, color-mix(in srgb, var(--sl-leaf) 7%, transparent) 1px, transparent 1px) 0 0 / 5.5px 22px;
+  background: radial-gradient(70% 50% at 100% 0, color-mix(in srgb, var(--sl-sun) 14%, transparent), transparent 70%), var(--ds-color-bg);
+}
+
+[data-ds-theme="solar"] .ds-heading[data-size="6"],
+[data-ds-theme="solar"] .ds-heading[data-size="5"] { line-height: 1.02; }
+[data-ds-theme="solar"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 72px; height: 8px; margin-top: 0.4em; border-radius: 999px; background: linear-gradient(90deg, var(--sl-leaf), var(--sl-sun)); }
+
+/* Pills with a sunrise edge. */
+[data-ds-theme="solar"] .ds-button[data-variant="solid"] { box-shadow: inset 0 -3px 0 color-mix(in srgb, var(--sl-sun) 70%, transparent); }
+[data-ds-theme="solar"] .ds-button[data-tone="accent"][data-variant="solid"] { box-shadow: inset 0 -3px 0 color-mix(in srgb, var(--sl-leaf) 50%, transparent); }
+
+/* Solar cells and sunbeams. */
+[data-ds-theme="solar"] .ds-card[data-variant="filled"] { background: var(--sl-cells), var(--ds-color-surface-alt); }
+[data-ds-theme="solar"] .ds-card[data-variant="elevated"] { border-color: transparent; }
+[data-ds-theme="solar"] .ds-card[data-interactive]:hover { background: radial-gradient(circle at 100% 0, color-mix(in srgb, var(--sl-sun) 26%, transparent), transparent 58%), var(--ds-color-surface); border-color: color-mix(in srgb, var(--sl-sun) 60%, transparent); }
+[data-ds-theme="solar"] .ds-card[data-variant="outlined"] { border: 2px solid color-mix(in srgb, var(--sl-leaf) 45%, var(--ds-color-border)); }
+[data-ds-theme="solar"] .ds-dialog__panel { background: radial-gradient(circle at 100% 0, color-mix(in srgb, var(--sl-sun) 20%, transparent), transparent 45%), var(--ds-color-surface); }
+
+[data-ds-theme="solar"] .ds-avatar { box-shadow: 0 0 0 2px var(--ds-color-surface), 0 0 0 4px var(--sl-sun); background: color-mix(in srgb, var(--sl-leaf) 16%, var(--ds-color-surface)); color: var(--sl-leaf); }
+[data-ds-theme="solar"] .ds-input,
+[data-ds-theme="solar"] .ds-select__control { border-radius: 14px; }
+
+/* A sprout on the divider. */
+[data-ds-theme="solar"] .ds-divider {
+  border: 0; height: 14px;
+  background:
+    radial-gradient(ellipse 7px 4px at calc(50% - 7px) 40%, var(--sl-leaf) 92%, transparent),
+    radial-gradient(ellipse 7px 4px at calc(50% + 7px) 40%, var(--sl-leaf) 92%, transparent),
+    linear-gradient(var(--ds-color-border), var(--ds-color-border)) 0 100% / 100% 2px no-repeat;
+}
+/* Vines: the bar grows leaves. */
+[data-ds-theme="solar"] .ds-progress { height: 14px; background: linear-gradient(var(--ds-color-surface-alt), var(--ds-color-surface-alt)) 0 50% / 100% 4px no-repeat; }
+[data-ds-theme="solar"] .ds-progress__bar {
+  border-radius: 0;
+  background:
+    radial-gradient(ellipse 5px 3px at 50% 22%, var(--_tone) 92%, transparent) 0 0 / 18px 100%,
+    radial-gradient(ellipse 5px 3px at 50% 78%, var(--_tone) 92%, transparent) 9px 0 / 18px 100%,
+    linear-gradient(var(--_tone), var(--_tone)) 0 50% / 100% 3px no-repeat;
+}
+[data-ds-theme="solar"] .ds-progress[data-indeterminate] .ds-progress__bar { background: linear-gradient(var(--_tone), var(--_tone)) 0 50% / 100% 4px no-repeat; }
+[data-ds-theme="solar"] .ds-spinner { border: 0; background: radial-gradient(circle, currentColor 0 28%, transparent 30% 44%, transparent 0), repeating-conic-gradient(currentColor 0 14deg, transparent 14deg 30deg); -webkit-mask: radial-gradient(circle, #000 0 28%, transparent 29% 42%, #000 43%); mask: radial-gradient(circle, #000 0 28%, transparent 29% 42%, #000 43%); animation-duration: 3s; }
+[data-ds-theme="solar"] .ds-switch__track[data-state="on"] { background: linear-gradient(90deg, var(--sl-leaf), color-mix(in srgb, var(--sl-leaf) 70%, var(--sl-sun))); }
+[data-ds-theme="solar"] .ds-alert { border-radius: 16px; }
+[data-ds-theme="solar"] .ds-slider__control::-webkit-slider-thumb { background: var(--sl-sun); border-color: var(--ds-color-surface); box-shadow: 0 0 0 3px color-mix(in srgb, var(--sl-sun) 30%, transparent); }

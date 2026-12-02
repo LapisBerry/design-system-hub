@@ -1,0 +1,47 @@
+/* Enamel personality: vitreous enamel signs. Rolled colored edges, corner mounting holes, chipped glaze, domed buttons. */
+
+[data-ds-theme="enamel"] {
+  --en-cobalt: var(--ds-color-primary);
+  --en-red: var(--ds-color-accent);
+  --en-steel: #23272f;
+  --en-hole: radial-gradient(circle 5px, var(--en-steel) 0 3px, color-mix(in srgb, var(--en-steel) 30%, #c9c4b8) 3.5px 5px, transparent 5.5px);
+  --en-gloss: linear-gradient(160deg, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0) 32%);
+}
+[data-ds-theme="enamel"][data-ds-mode="dark"] { --en-steel: #05070b; --en-gloss: linear-gradient(160deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0) 32%); }
+
+[data-ds-theme="enamel"] .ds-heading[data-size="6"],
+[data-ds-theme="enamel"] .ds-heading[data-size="5"] { color: var(--en-cobalt); font-style: italic; line-height: 1.04; }
+[data-ds-theme="enamel"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 140px; height: 6px; margin-top: 0.35em; background: linear-gradient(var(--en-red), var(--en-red)) 0 0 / 100% 2px no-repeat, linear-gradient(var(--en-red), var(--en-red)) 0 100% / 100% 2px no-repeat; }
+
+/* Domed enamel buttons. */
+[data-ds-theme="enamel"] .ds-button[data-variant="solid"] { background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.22), transparent 55%); }
+[data-ds-theme="enamel"] .ds-button[data-variant="outline"] { border-width: 3px; }
+
+/* Signs: a rolled colored edge, four mounting holes and a glossy sheen. */
+[data-ds-theme="enamel"] .ds-card[data-variant="elevated"],
+[data-ds-theme="enamel"] .ds-dialog__panel {
+  border-color: transparent;
+  background:
+    var(--en-hole) 0 0 / 32px 32px no-repeat,
+    var(--en-hole) 100% 0 / 32px 32px no-repeat,
+    var(--en-hole) 0 100% / 32px 32px no-repeat,
+    var(--en-hole) 100% 100% / 32px 32px no-repeat,
+    var(--en-gloss),
+    var(--ds-color-surface);
+  box-shadow: inset 0 0 0 4px var(--en-cobalt), inset 0 0 0 5px color-mix(in srgb, #000 35%, var(--en-cobalt)), inset 0 2px 0 5px rgba(255, 255, 255, 0.3), var(--ds-shadow-md);
+}
+/* Filled signs carry a chip where the steel shows through. */
+[data-ds-theme="enamel"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 9px 6px at 94% 72%, var(--en-steel) 0 55%, color-mix(in srgb, var(--en-steel) 40%, var(--ds-color-surface-alt)) 60%, transparent 66%), radial-gradient(ellipse 5px 4px at 6% 12%, var(--en-steel) 0 55%, transparent 64%), var(--en-gloss), var(--ds-color-surface-alt); border-radius: var(--ds-radius-lg); }
+[data-ds-theme="enamel"] .ds-card[data-variant="outlined"] { border: 3px solid var(--en-red); }
+
+/* Enamel badge avatars and pin badges. */
+[data-ds-theme="enamel"] .ds-avatar { background: radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.35), transparent 40%), var(--en-cobalt); color: var(--ds-color-on-primary); box-shadow: inset 0 0 0 2px var(--ds-color-surface), 0 0 0 2px var(--en-cobalt); font-family: var(--ds-font-display); font-style: italic; }
+[data-ds-theme="enamel"] .ds-avatar:nth-child(even) { background: radial-gradient(circle at 35% 25%, rgba(255, 255, 255, 0.35), transparent 40%), var(--en-red); box-shadow: inset 0 0 0 2px var(--ds-color-surface), 0 0 0 2px var(--en-red); color: var(--ds-color-on-accent); }
+[data-ds-theme="enamel"] .ds-badge { border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45), 0 0 0 1.5px #b9973f; }
+
+[data-ds-theme="enamel"] .ds-divider { border: 0; height: 6px; background: linear-gradient(var(--en-cobalt), var(--en-cobalt)) 0 0 / 100% 2px no-repeat, linear-gradient(var(--en-red), var(--en-red)) 0 100% / 100% 2px no-repeat; }
+[data-ds-theme="enamel"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; border-radius: 2px; background: var(--en-red); }
+[data-ds-theme="enamel"] .ds-progress { height: 12px; box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.25); }
+[data-ds-theme="enamel"] .ds-progress__bar { background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.35), transparent 60%); }
+[data-ds-theme="enamel"] .ds-alert { border-width: 2px; border-color: var(--_tone); }
+[data-ds-theme="enamel"] .ds-switch__thumb { background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.5), transparent); }

@@ -1,0 +1,58 @@
+/* Teletext personality: broadcast text pages. Eight flat colors on black, colored header bars, mosaic block graphics, fast-text buttons. */
+
+[data-ds-theme="teletext"] {
+  --tt-red: #ff2a2a;
+  --tt-green: #00ff00;
+  --tt-yellow: #ffff00;
+  --tt-blue: #0000ff;
+  --tt-magenta: #ff00ff;
+  --tt-cyan: #00ffff;
+  --tt-mosaic:
+    linear-gradient(90deg, var(--_m) 0 50%, transparent 50%) 0 0 / 12px 6px repeat-x,
+    linear-gradient(90deg, transparent 0 50%, var(--_m) 50%) 0 6px / 12px 6px repeat-x;
+  --_m: var(--tt-magenta);
+}
+
+/* Headings sit on colored bars, like a page header. */
+[data-ds-theme="teletext"] .ds-heading[data-size="6"] { width: fit-content; max-width: 100%; padding: 0.1em 0.4em; background: var(--tt-blue); color: var(--tt-yellow); }
+[data-ds-theme="teletext"] .ds-heading[data-size="5"] { color: var(--tt-cyan); }
+[data-ds-theme="teletext"] .ds-heading[data-size="4"] { color: var(--tt-green); }
+[data-ds-theme="teletext"] .ds-heading[data-size="3"] { color: var(--tt-yellow); }
+[data-ds-theme="teletext"] .ds-heading[data-size="2"],
+[data-ds-theme="teletext"] .ds-heading[data-size="1"] { color: var(--tt-magenta); font-size: var(--ds-text-n1); }
+[data-ds-theme="teletext"] .ds-heading[data-size="6"]::after { content: ""; display: block; height: 12px; margin: 0.3em -0.4em -0.1em; background: var(--tt-mosaic); }
+
+/* Fast-text keys: outline buttons in a row take red, green, yellow and cyan. */
+[data-ds-theme="teletext"] .ds-button[data-variant="outline"][data-tone="primary"] { --_tone: var(--tt-red); }
+[data-ds-theme="teletext"] .ds-button[data-variant="outline"][data-tone="primary"]:nth-child(4n + 2) { --_tone: var(--tt-green); }
+[data-ds-theme="teletext"] .ds-button[data-variant="outline"][data-tone="primary"]:nth-child(4n + 3) { --_tone: var(--tt-yellow); }
+[data-ds-theme="teletext"] .ds-button[data-variant="outline"][data-tone="primary"]:nth-child(4n) { --_tone: var(--tt-cyan); }
+[data-ds-theme="teletext"] .ds-button[data-variant="outline"] { border-width: 2px; }
+
+/* Cards are pages with a page-number header. */
+[data-ds-theme="teletext"] .ds-card { border: 2px solid var(--ds-color-border); }
+[data-ds-theme="teletext"] .ds-card[data-variant="elevated"]::before { content: "P100   INDEX   12:00/38"; display: block; margin: -4px 0 var(--ds-space-3); font-family: var(--ds-font-mono); font-size: 0.75rem; color: var(--tt-yellow); white-space: pre; overflow: hidden; }
+[data-ds-theme="teletext"] .ds-card[data-variant="elevated"] { border-color: var(--tt-cyan); }
+[data-ds-theme="teletext"] .ds-card[data-variant="filled"] { background: var(--ds-color-surface-alt); }
+[data-ds-theme="teletext"] .ds-card[data-variant="outlined"] { border-color: var(--tt-green); }
+[data-ds-theme="teletext"] .ds-dialog__panel { border: 2px solid var(--tt-yellow); }
+
+/* Flat colored block avatars. */
+[data-ds-theme="teletext"] .ds-avatar { border-radius: 0; background: var(--tt-cyan); color: #000; font-family: var(--ds-font-display); }
+[data-ds-theme="teletext"] .ds-avatar:nth-child(4n + 2) { background: var(--tt-yellow); }
+[data-ds-theme="teletext"] .ds-avatar:nth-child(4n + 3) { background: var(--tt-green); }
+[data-ds-theme="teletext"] .ds-avatar:nth-child(4n) { background: var(--tt-magenta); }
+
+[data-ds-theme="teletext"] .ds-divider { border: 0; height: 12px; background: var(--tt-mosaic); }
+[data-ds-theme="teletext"] .ds-tabs__tab[data-state="active"] { background: var(--tt-blue); color: var(--tt-yellow); }
+[data-ds-theme="teletext"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { display: none; }
+[data-ds-theme="teletext"] .ds-progress { height: 12px; border-radius: 0; background: var(--ds-color-surface-alt); }
+[data-ds-theme="teletext"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(90deg, var(--_tone) 0 8px, transparent 8px 12px); }
+[data-ds-theme="teletext"] .ds-spinner { border: 0; border-radius: 0; animation: tt-cycle 0.8s steps(1, end) infinite; background: var(--tt-red); }
+@keyframes tt-cycle { 0% { background: var(--tt-red); } 25% { background: var(--tt-green); } 50% { background: var(--tt-yellow); } 75% { background: var(--tt-cyan); } }
+[data-ds-theme="teletext"] .ds-alert { border-radius: 0; border: 0; border-left: 8px solid var(--_tone); background: var(--ds-color-surface); }
+[data-ds-theme="teletext"] .ds-tooltip__content { background: #000; color: var(--tt-yellow); border: 2px solid var(--tt-yellow); }
+[data-ds-theme="teletext"] .ds-switch__track,
+[data-ds-theme="teletext"] .ds-switch__thumb,
+[data-ds-theme="teletext"] .ds-choice__box { border-radius: 0; }
+[data-ds-theme="teletext"] .ds-slider__control::-webkit-slider-thumb { border-radius: 0; background: var(--tt-yellow); border-color: var(--tt-yellow); }

@@ -1,0 +1,52 @@
+/* Tailor personality: sewing pattern. Cut lines with notches, grainline arrows, scissor dividers, a tape-measure progress bar. */
+
+[data-ds-theme="tailor"] {
+  --tl-thread: var(--ds-color-primary);
+  --tl-chalk: var(--ds-color-accent);
+  --tl-ink: var(--ds-color-text);
+  --tl-tape: #f2c94c;
+  --tl-cut-x: repeating-linear-gradient(90deg, var(--tl-ink) 0 7px, transparent 7px 11px);
+  --tl-scissors: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='18'><g fill='none' stroke='%231e1a16' stroke-width='1.6'><circle cx='5' cy='4' r='3'/><circle cx='5' cy='14' r='3'/><path d='M7.6 5.4L23 14M7.6 12.6L23 4'/></g></svg>");
+  background: repeating-linear-gradient(-30deg, transparent 0 46px, color-mix(in srgb, var(--tl-ink) 4%, transparent) 46px 47px), var(--ds-color-bg);
+}
+
+[data-ds-theme="tailor"] .ds-heading[data-size="6"] { font-style: italic; }
+[data-ds-theme="tailor"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 180px; height: 14px; margin-top: 0.3em; background: var(--tl-scissors) 0 50% / 19px 14px no-repeat, var(--tl-cut-x) 26px 50% / calc(100% - 26px) 1.5px no-repeat; }
+[data-ds-theme="tailor"] .ds-heading[data-size="2"],
+[data-ds-theme="tailor"] .ds-heading[data-size="1"] { font-family: var(--ds-font-mono); font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; font-size: var(--ds-text-n1); color: var(--tl-chalk); }
+
+[data-ds-theme="tailor"] .ds-button[data-variant="outline"] { border-style: dashed; border-width: 1.5px; }
+
+/* Pattern pieces: dashed cut line, a notch on each side and a grainline. */
+[data-ds-theme="tailor"] .ds-card { position: relative; }
+[data-ds-theme="tailor"] .ds-card[data-variant="elevated"] { border: 1.5px dashed var(--tl-ink); box-shadow: var(--ds-shadow-sm); }
+[data-ds-theme="tailor"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; left: -1px; top: 38%; width: 9px; height: 12px; background: var(--tl-ink); clip-path: polygon(0 0, 100% 50%, 0 100%); pointer-events: none; }
+[data-ds-theme="tailor"] .ds-card[data-variant="elevated"]::after { content: "\2190  GRAINLINE  \2192"; position: absolute; right: 14px; bottom: 8px; font-family: var(--ds-font-mono); font-size: 0.62rem; letter-spacing: 0.08em; color: var(--ds-color-text-muted); pointer-events: none; }
+[data-ds-theme="tailor"] .ds-card[data-variant="filled"] { background: radial-gradient(circle 1px, color-mix(in srgb, var(--tl-ink) 22%, transparent) 95%, transparent) 0 0 / 12px 12px, var(--ds-color-surface-alt); }
+[data-ds-theme="tailor"] .ds-card[data-variant="outlined"] { border: 1.5px solid var(--tl-thread); outline: 1px dashed color-mix(in srgb, var(--tl-thread) 50%, transparent); outline-offset: -6px; }
+[data-ds-theme="tailor"] .ds-dialog__panel { border: 1.5px dashed var(--tl-ink); }
+
+/* Pin-head avatars. */
+[data-ds-theme="tailor"] .ds-avatar { background: radial-gradient(circle at 32% 28%, color-mix(in srgb, #fff 45%, var(--tl-chalk)) 0 10%, var(--tl-chalk) 40%, color-mix(in srgb, #000 18%, var(--tl-chalk))); color: #fff; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.35); }
+[data-ds-theme="tailor"] .ds-avatar:nth-child(even) { background: radial-gradient(circle at 32% 28%, color-mix(in srgb, #fff 45%, var(--tl-thread)) 0 10%, var(--tl-thread) 40%, color-mix(in srgb, #000 18%, var(--tl-thread))); }
+[data-ds-theme="tailor"] .ds-badge { font-family: var(--ds-font-mono); font-weight: 700; border-radius: 0; }
+
+/* Stitched checkboxes. */
+[data-ds-theme="tailor"] .ds-choice__box { border-style: dashed; }
+
+[data-ds-theme="tailor"] .ds-divider { border: 0; height: 14px; background: var(--tl-scissors) 0 50% / 19px 14px no-repeat, var(--tl-cut-x) 26px 50% / calc(100% - 26px) 1.5px no-repeat; }
+[data-ds-theme="tailor"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; background: var(--tl-cut-x); }
+
+/* Tape measure. */
+[data-ds-theme="tailor"] .ds-progress {
+  height: 18px; border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(30, 26, 22, 0.35);
+  background:
+    repeating-linear-gradient(90deg, #1e1a16 0 1px, transparent 1px 8px) 0 0 / 100% 5px no-repeat,
+    repeating-linear-gradient(90deg, #1e1a16 0 1.5px, transparent 1.5px 40px) 0 0 / 100% 9px no-repeat,
+    var(--tl-tape);
+}
+[data-ds-theme="tailor"] .ds-progress__bar { border-radius: 0; background: color-mix(in srgb, var(--_tone) 62%, transparent); }
+[data-ds-theme="tailor"] .ds-alert { border-style: dashed; border-color: var(--_tone); }
+[data-ds-theme="tailor"] .ds-input,
+[data-ds-theme="tailor"] .ds-select__control,
+[data-ds-theme="tailor"] .ds-textarea { border-style: dashed; }

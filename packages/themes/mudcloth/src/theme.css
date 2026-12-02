@@ -1,0 +1,53 @@
+/* Mudcloth personality: mud-dyed cloth. Hand-painted dash borders, rows of dots, crosses and zigzags. */
+
+[data-ds-theme="mudcloth"] {
+  --mc-ink: var(--ds-color-primary);
+  --mc-rust: var(--ds-color-accent);
+  --mc-dash-x: repeating-linear-gradient(90deg, var(--mc-ink) 0 9px, transparent 9px 15px);
+  --mc-dash-y: repeating-linear-gradient(180deg, var(--mc-ink) 0 9px, transparent 9px 15px);
+  --mc-marks: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='48' height='48'><g fill='%233a2618' opacity='.2'><circle cx='6' cy='6' r='2.2'/><circle cx='18' cy='6' r='2.2'/><circle cx='30' cy='6' r='2.2'/><circle cx='42' cy='6' r='2.2'/></g><g stroke='%233a2618' stroke-width='2' opacity='.2' fill='none' stroke-linecap='round'><path d='M3 17l6 6m0-6l-6 6M15 17l6 6m0-6l-6 6M27 17l6 6m0-6l-6 6M39 17l6 6m0-6l-6 6'/><path d='M0 40l6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6'/></g></svg>");
+  --mc-zig: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8'><path d='M0 7L6 1l6 6' fill='none' stroke='%233a2618' stroke-width='2' stroke-linejoin='round'/></svg>");
+  background:
+    repeating-linear-gradient(0deg, rgba(58, 38, 24, 0.035) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(58, 38, 24, 0.03) 0 1px, transparent 1px 3px),
+    var(--ds-color-bg);
+}
+
+[data-ds-theme="mudcloth"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 144px; height: 8px; margin-top: 0.35em; background: var(--mc-zig) 0 0 / 12px 8px repeat-x; }
+[data-ds-theme="mudcloth"] .ds-heading[data-size="2"],
+[data-ds-theme="mudcloth"] .ds-heading[data-size="1"] { font-family: var(--ds-font-display); font-weight: 400; text-transform: uppercase; letter-spacing: 0.14em; font-size: var(--ds-text-n1); color: var(--mc-rust); }
+
+[data-ds-theme="mudcloth"] .ds-button[data-variant="outline"] { border-style: dashed; border-width: 2px; }
+[data-ds-theme="mudcloth"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 2px var(--_tone), inset 0 0 0 3px color-mix(in srgb, var(--_on) 45%, transparent); }
+
+/* Painted borders: dash rows on every side. */
+[data-ds-theme="mudcloth"] .ds-card[data-variant="elevated"],
+[data-ds-theme="mudcloth"] .ds-dialog__panel {
+  border-color: transparent;
+  background:
+    var(--mc-dash-x) 0 0 / 100% 3px no-repeat,
+    var(--mc-dash-x) 0 100% / 100% 3px no-repeat,
+    var(--mc-dash-y) 0 0 / 3px 100% no-repeat,
+    var(--mc-dash-y) 100% 0 / 3px 100% no-repeat,
+    var(--ds-color-surface);
+}
+[data-ds-theme="mudcloth"] .ds-card[data-variant="filled"] { background: var(--mc-marks) 0 0 / 48px 48px, var(--ds-color-surface-alt); }
+[data-ds-theme="mudcloth"] .ds-card[data-variant="outlined"] { border: 2px solid var(--mc-ink); }
+
+/* Checks are painted crosses. */
+[data-ds-theme="mudcloth"] .ds-choice:not([data-kind="radio"]) .ds-choice__input:checked + .ds-choice__box {
+  background: linear-gradient(45deg, transparent 40%, var(--mc-ink) 40% 60%, transparent 60%), linear-gradient(-45deg, transparent 40%, var(--mc-ink) 40% 60%, transparent 60%), var(--ds-color-surface);
+  border-color: var(--mc-ink);
+}
+[data-ds-theme="mudcloth"] .ds-choice:not([data-kind="radio"]) .ds-choice__input:checked + .ds-choice__box svg { opacity: 0; }
+
+/* Dotted-ring avatars. */
+[data-ds-theme="mudcloth"] .ds-avatar { background: radial-gradient(circle, var(--ds-color-surface) 0 60%, transparent 61%), repeating-conic-gradient(var(--mc-ink) 0 9deg, var(--ds-color-surface-alt) 9deg 24deg); color: var(--mc-ink); font-family: var(--ds-font-display); font-weight: 400; }
+[data-ds-theme="mudcloth"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); font-weight: 400; letter-spacing: 0.1em; }
+
+[data-ds-theme="mudcloth"] .ds-divider { border: 0; height: 8px; background: var(--mc-zig) 0 0 / 12px 8px repeat-x; }
+[data-ds-theme="mudcloth"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 3px; background: var(--mc-dash-x); }
+[data-ds-theme="mudcloth"] .ds-progress { height: 12px; border-radius: 2px; }
+[data-ds-theme="mudcloth"] .ds-progress__bar { border-radius: 0; background: radial-gradient(circle 2px, var(--ds-color-surface) 95%, transparent) 0 0 / 10px 100%, var(--_tone); }
+[data-ds-theme="mudcloth"] .ds-alert { border: 0; border-radius: 0; background: var(--mc-dash-y) 0 0 / 3px 100% no-repeat, color-mix(in srgb, var(--_tone) 10%, var(--ds-color-surface)); }
+[data-ds-theme="mudcloth"] .ds-spinner { border-style: dashed; }

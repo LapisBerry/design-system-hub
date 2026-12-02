@@ -1,0 +1,44 @@
+/* Pulse personality: ECG paper. Millimeter grid, heartbeat-trace dividers, blip progress, a beating spinner. */
+
+[data-ds-theme="pulse"] {
+  --pl-trace: var(--ds-color-primary);
+  --pl-grid:
+    linear-gradient(color-mix(in srgb, var(--pl-trace) 16%, transparent) 1px, transparent 1px) 0 0 / 25px 25px,
+    linear-gradient(90deg, color-mix(in srgb, var(--pl-trace) 16%, transparent) 1px, transparent 1px) 0 0 / 25px 25px,
+    linear-gradient(color-mix(in srgb, var(--pl-trace) 6%, transparent) 1px, transparent 1px) 0 0 / 5px 5px,
+    linear-gradient(90deg, color-mix(in srgb, var(--pl-trace) 6%, transparent) 1px, transparent 1px) 0 0 / 5px 5px;
+  --pl-beat: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='24'><path d='M0 14H34l4-4 4 4h8l3 6 5-19 5 23 4-10h6l5-5 6 5H120' fill='none' stroke='%23b3123a' stroke-width='1.6' stroke-linejoin='round'/></svg>");
+  background: var(--pl-grid), var(--ds-color-bg);
+}
+[data-ds-theme="pulse"][data-ds-mode="dark"] { --pl-beat: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='24'><path d='M0 14H34l4-4 4 4h8l3 6 5-19 5 23 4-10h6l5-5 6 5H120' fill='none' stroke='%233ef08a' stroke-width='1.6' stroke-linejoin='round'/></svg>"); }
+
+[data-ds-theme="pulse"] .ds-heading[data-size="6"],
+[data-ds-theme="pulse"] .ds-heading[data-size="5"] { line-height: 0.98; }
+[data-ds-theme="pulse"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 240px; height: 24px; margin-top: 0.2em; background: var(--pl-beat) 0 0 / 120px 24px repeat-x; }
+[data-ds-theme="pulse"] .ds-heading[data-size="2"],
+[data-ds-theme="pulse"] .ds-heading[data-size="1"] { font-family: var(--ds-font-mono); font-weight: 500; font-size: var(--ds-text-n1); letter-spacing: 0.08em; text-transform: uppercase; color: var(--pl-trace); }
+
+/* Cards: clean chart panels with a lead label. */
+[data-ds-theme="pulse"] .ds-card { position: relative; }
+[data-ds-theme="pulse"] .ds-card[data-variant="elevated"]::after { content: "LEAD II  25 mm/s"; position: absolute; top: 8px; right: 12px; font-family: var(--ds-font-mono); font-size: 0.66rem; letter-spacing: 0.06em; color: var(--ds-color-text-muted); pointer-events: none; }
+[data-ds-theme="pulse"] .ds-card[data-variant="filled"] { background: var(--pl-grid), var(--ds-color-surface-alt); }
+[data-ds-theme="pulse"] .ds-card[data-variant="outlined"] { border: 1.5px solid var(--pl-trace); }
+[data-ds-theme="pulse"] .ds-card[data-interactive]:hover { border-color: var(--pl-trace); }
+
+[data-ds-theme="pulse"] .ds-avatar { box-shadow: 0 0 0 2px var(--ds-color-surface), 0 0 0 3.5px var(--pl-trace); background: color-mix(in srgb, var(--pl-trace) 12%, var(--ds-color-surface)); color: var(--pl-trace); font-family: var(--ds-font-display); font-weight: 800; }
+[data-ds-theme="pulse"] .ds-badge { font-family: var(--ds-font-mono); font-weight: 500; }
+
+[data-ds-theme="pulse"] .ds-divider { border: 0; height: 24px; background: var(--pl-beat) 0 0 / 120px 24px repeat-x; }
+[data-ds-theme="pulse"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; background: var(--pl-trace); }
+
+/* Progress ends in a moving blip. */
+[data-ds-theme="pulse"] .ds-progress { height: 6px; }
+[data-ds-theme="pulse"] .ds-progress:not([data-indeterminate]) { overflow: visible; }
+[data-ds-theme="pulse"] .ds-progress__bar { position: relative; }
+[data-ds-theme="pulse"] .ds-progress:not([data-indeterminate]) .ds-progress__bar::after { content: ""; position: absolute; right: -5px; top: 50%; width: 10px; height: 10px; margin-top: -5px; border-radius: 50%; background: var(--_tone); box-shadow: 0 0 0 4px color-mix(in srgb, var(--_tone) 25%, transparent); }
+
+/* A beating spinner. */
+[data-ds-theme="pulse"] .ds-spinner { border: 0; background: radial-gradient(circle, currentColor 0 34%, color-mix(in srgb, currentColor 30%, transparent) 36% 62%, transparent 64%); animation: pl-beat 1.1s ease-in-out infinite; }
+@keyframes pl-beat { 0%, 60%, 100% { transform: scale(0.8); } 14% { transform: scale(1.08); } 28% { transform: scale(0.88); } 40% { transform: scale(1); } }
+[data-ds-theme="pulse"] .ds-alert { border-width: 0; border-left: 3px solid var(--_tone); }
+[data-ds-theme="pulse"] .ds-switch__track[data-state="on"] { background: var(--pl-trace); }

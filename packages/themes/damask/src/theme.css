@@ -1,0 +1,38 @@
+/* Damask personality: Victorian interior. Flocked damask backdrop, gilt-moulded cards, velvet buttons, oval picture frames. */
+
+[data-ds-theme="damask"] {
+  --dm-plum: var(--ds-color-primary);
+  --dm-gilt: var(--ds-color-accent);
+  --dm-paper: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='120'><g fill='%236a1b3c' opacity='.07' fill-rule='evenodd'><path d='M40 8C54 32 70 44 70 60S54 88 40 112C26 88 10 76 10 60S26 32 40 8ZM40 38C46 48 52 54 52 60S46 72 40 82C34 72 28 66 28 60S34 48 40 38Z'/><path d='M0 0C6 10 12 14 12 20S6 30 0 40ZM80 0C74 10 68 14 68 20S74 30 80 40ZM0 80C6 90 12 94 12 100S6 110 0 120ZM80 80C74 90 68 94 68 100S74 110 80 120Z'/><circle cx='40' cy='60' r='4'/></g></svg>");
+  background: var(--dm-paper) 0 0 / 80px 120px, var(--ds-color-bg);
+}
+[data-ds-theme="damask"][data-ds-mode="dark"] { --dm-paper: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='80' height='120'><g fill='%23e0bd68' opacity='.06' fill-rule='evenodd'><path d='M40 8C54 32 70 44 70 60S54 88 40 112C26 88 10 76 10 60S26 32 40 8ZM40 38C46 48 52 54 52 60S46 72 40 82C34 72 28 66 28 60S34 48 40 38Z'/><path d='M0 0C6 10 12 14 12 20S6 30 0 40ZM80 0C74 10 68 14 68 20S74 30 80 40ZM0 80C6 90 12 94 12 100S6 110 0 120ZM80 80C74 90 68 94 68 100S74 110 80 120Z'/><circle cx='40' cy='60' r='4'/></g></svg>"); }
+
+[data-ds-theme="damask"] .ds-heading[data-size="6"],
+[data-ds-theme="damask"] .ds-heading[data-size="5"] { color: var(--dm-plum); }
+[data-ds-theme="damask"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 150px; height: 12px; margin-top: 0.35em; background: radial-gradient(circle 4px, var(--dm-gilt) 0 3px, transparent 3.5px) 50% 50% / 12px 12px no-repeat, linear-gradient(var(--dm-gilt), var(--dm-gilt)) 0 3px / calc(50% - 10px) 1px no-repeat, linear-gradient(var(--dm-gilt), var(--dm-gilt)) 0 8px / calc(50% - 10px) 1px no-repeat, linear-gradient(var(--dm-gilt), var(--dm-gilt)) 100% 3px / calc(50% - 10px) 1px no-repeat, linear-gradient(var(--dm-gilt), var(--dm-gilt)) 100% 8px / calc(50% - 10px) 1px no-repeat; }
+[data-ds-theme="damask"] .ds-heading[data-size="2"],
+[data-ds-theme="damask"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 600; text-transform: uppercase; letter-spacing: 0.16em; font-size: var(--ds-text-n1); color: color-mix(in srgb, var(--dm-gilt) 70%, var(--ds-color-text)); }
+
+/* Velvet: a soft sheen across the pile. */
+[data-ds-theme="damask"] .ds-button[data-variant="solid"] { background-image: radial-gradient(ellipse 80% 120% at 50% 0, rgba(255, 255, 255, 0.2), transparent 60%), linear-gradient(180deg, transparent 50%, rgba(0, 0, 0, 0.18)); }
+[data-ds-theme="damask"] .ds-button[data-variant="outline"] { border-color: var(--dm-gilt); }
+
+/* Gilt-moulded frames. */
+[data-ds-theme="damask"] .ds-card[data-variant="elevated"],
+[data-ds-theme="damask"] .ds-dialog__panel { border: 1px solid var(--dm-gilt); box-shadow: inset 0 0 0 4px var(--ds-color-surface), inset 0 0 0 5px var(--dm-gilt), var(--ds-shadow-md); }
+[data-ds-theme="damask"] .ds-card[data-variant="filled"] { background: var(--dm-paper) 0 0 / 80px 120px, var(--ds-color-surface-alt); }
+[data-ds-theme="damask"] .ds-card[data-variant="outlined"] { border: 1px solid var(--dm-gilt); }
+[data-ds-theme="damask"] .ds-card[data-interactive]:hover { border-color: var(--dm-gilt); }
+
+/* Oval picture frames. */
+[data-ds-theme="damask"] .ds-avatar { width: calc(var(--_s) * 0.82); border-radius: 50%; background: radial-gradient(ellipse at 50% 35%, color-mix(in srgb, var(--dm-plum) 18%, var(--ds-color-surface)), color-mix(in srgb, var(--dm-plum) 32%, var(--ds-color-surface))); color: var(--dm-plum); font-family: var(--ds-font-display); box-shadow: inset 0 0 0 2px var(--dm-gilt), inset 0 0 0 4px var(--ds-color-surface), inset 0 0 0 5px var(--dm-gilt); }
+[data-ds-theme="damask"] .ds-badge { border-radius: 2px; letter-spacing: 0.12em; }
+
+[data-ds-theme="damask"] .ds-divider { border: 0; height: 12px; background: radial-gradient(circle 5px, var(--dm-gilt) 0 3px, transparent 3.5px) 50% 50% / 12px 12px no-repeat, linear-gradient(var(--dm-gilt), var(--dm-gilt)) 0 3px / calc(50% - 12px) 1px no-repeat, linear-gradient(var(--dm-gilt), var(--dm-gilt)) 0 8px / calc(50% - 12px) 1px no-repeat, linear-gradient(var(--dm-gilt), var(--dm-gilt)) 100% 3px / calc(50% - 12px) 1px no-repeat, linear-gradient(var(--dm-gilt), var(--dm-gilt)) 100% 8px / calc(50% - 12px) 1px no-repeat; }
+[data-ds-theme="damask"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; background: var(--dm-gilt); }
+[data-ds-theme="damask"] .ds-progress { height: 8px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--dm-gilt) 50%, transparent); }
+[data-ds-theme="damask"] .ds-progress__bar { background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.22), transparent); }
+[data-ds-theme="damask"] .ds-alert { border-width: 0; border-left: 2px solid var(--_tone); box-shadow: inset 4px 0 0 var(--ds-color-surface), inset 5px 0 0 var(--_tone); }
+[data-ds-theme="damask"] .ds-switch__thumb { background: var(--dm-gilt); }
+[data-ds-theme="damask"] .ds-slider__control::-webkit-slider-thumb { background: var(--dm-gilt); border-color: var(--dm-plum); }

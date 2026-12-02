@@ -95,6 +95,38 @@ import { bigtop } from "@dsh/theme-bigtop";
 import { peg } from "@dsh/theme-peg";
 import { thermal } from "@dsh/theme-thermal";
 import { isobar } from "@dsh/theme-isobar";
+import { batik } from "@dsh/theme-batik";
+import { tessera } from "@dsh/theme-tessera";
+import { ukiyo } from "@dsh/theme-ukiyo";
+import { lacquer } from "@dsh/theme-lacquer";
+import { mudcloth } from "@dsh/theme-mudcloth";
+import { parquet } from "@dsh/theme-parquet";
+import { girih } from "@dsh/theme-girih";
+import { solar } from "@dsh/theme-solar";
+import { tone } from "@dsh/theme-tone";
+import { vhs } from "@dsh/theme-vhs";
+import { punch } from "@dsh/theme-punch";
+import { silent } from "@dsh/theme-silent";
+import { mahjong } from "@dsh/theme-mahjong";
+import { washi } from "@dsh/theme-washi";
+import { herald } from "@dsh/theme-herald";
+import { mint } from "@dsh/theme-mint";
+import { pulse } from "@dsh/theme-pulse";
+import { tailor } from "@dsh/theme-tailor";
+import { detour } from "@dsh/theme-detour";
+import { petri } from "@dsh/theme-petri";
+import { crossword } from "@dsh/theme-crossword";
+import { bingo } from "@dsh/theme-bingo";
+import { match } from "@dsh/theme-match";
+import { enamel } from "@dsh/theme-enamel";
+import { xray } from "@dsh/theme-xray";
+import { flash } from "@dsh/theme-flash";
+import { varsity } from "@dsh/theme-varsity";
+import { damask } from "@dsh/theme-damask";
+import { ply } from "@dsh/theme-ply";
+import { pool } from "@dsh/theme-pool";
+import { teletext } from "@dsh/theme-teletext";
+import { nile } from "@dsh/theme-nile";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -193,6 +225,38 @@ import "@dsh/theme-bigtop/theme.css";
 import "@dsh/theme-peg/theme.css";
 import "@dsh/theme-thermal/theme.css";
 import "@dsh/theme-isobar/theme.css";
+import "@dsh/theme-batik/theme.css";
+import "@dsh/theme-tessera/theme.css";
+import "@dsh/theme-ukiyo/theme.css";
+import "@dsh/theme-lacquer/theme.css";
+import "@dsh/theme-mudcloth/theme.css";
+import "@dsh/theme-parquet/theme.css";
+import "@dsh/theme-girih/theme.css";
+import "@dsh/theme-solar/theme.css";
+import "@dsh/theme-tone/theme.css";
+import "@dsh/theme-vhs/theme.css";
+import "@dsh/theme-punch/theme.css";
+import "@dsh/theme-silent/theme.css";
+import "@dsh/theme-mahjong/theme.css";
+import "@dsh/theme-washi/theme.css";
+import "@dsh/theme-herald/theme.css";
+import "@dsh/theme-mint/theme.css";
+import "@dsh/theme-pulse/theme.css";
+import "@dsh/theme-tailor/theme.css";
+import "@dsh/theme-detour/theme.css";
+import "@dsh/theme-petri/theme.css";
+import "@dsh/theme-crossword/theme.css";
+import "@dsh/theme-bingo/theme.css";
+import "@dsh/theme-match/theme.css";
+import "@dsh/theme-enamel/theme.css";
+import "@dsh/theme-xray/theme.css";
+import "@dsh/theme-flash/theme.css";
+import "@dsh/theme-varsity/theme.css";
+import "@dsh/theme-damask/theme.css";
+import "@dsh/theme-ply/theme.css";
+import "@dsh/theme-pool/theme.css";
+import "@dsh/theme-teletext/theme.css";
+import "@dsh/theme-nile/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -292,6 +356,38 @@ export const THEMES: ThemeDefinition[] = [
   peg,
   thermal,
   isobar,
+  batik,
+  tessera,
+  ukiyo,
+  lacquer,
+  mudcloth,
+  parquet,
+  girih,
+  solar,
+  tone,
+  vhs,
+  punch,
+  silent,
+  mahjong,
+  washi,
+  herald,
+  mint,
+  pulse,
+  tailor,
+  detour,
+  petri,
+  crossword,
+  bingo,
+  match,
+  enamel,
+  xray,
+  flash,
+  varsity,
+  damask,
+  ply,
+  pool,
+  teletext,
+  nile,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

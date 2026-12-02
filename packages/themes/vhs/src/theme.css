@@ -1,0 +1,54 @@
+/* VHS personality: videotape. Chroma-bleed headings, OSD labels, tracking noise, REC lights, blue-screen dialogs. */
+
+[data-ds-theme="vhs"] {
+  --vh-red: var(--ds-color-accent);
+  --vh-cyan: var(--ds-color-info);
+  background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px), var(--ds-color-bg);
+}
+
+[data-ds-theme="vhs"] .ds-heading { text-shadow: -2px 0 color-mix(in srgb, var(--vh-red) 70%, transparent), 2px 0 color-mix(in srgb, var(--vh-cyan) 70%, transparent); }
+[data-ds-theme="vhs"] .ds-heading[data-size="6"]::before { content: "\25B6\FE0E  PLAY"; display: block; font-size: var(--ds-text-n1); letter-spacing: 0.2em; margin-bottom: 0.6em; text-shadow: none; color: var(--ds-color-text-muted); }
+[data-ds-theme="vhs"] .ds-heading[data-size="2"],
+[data-ds-theme="vhs"] .ds-heading[data-size="1"] { letter-spacing: 0.16em; text-transform: uppercase; font-size: var(--ds-text-n1); color: var(--vh-cyan); text-shadow: none; }
+
+/* OSD buttons: the primary action carries the PLAY triangle. */
+[data-ds-theme="vhs"] .ds-button[data-tone="primary"][data-variant="solid"]::before { content: "\25B6\FE0E"; font-size: 0.8em; }
+[data-ds-theme="vhs"] .ds-button[data-variant="outline"] { border-width: 2px; }
+
+/* Tracking noise drifts across raised cards. */
+[data-ds-theme="vhs"] .ds-card { position: relative; overflow: hidden; }
+[data-ds-theme="vhs"] .ds-card[data-variant="elevated"]::after {
+  content: ""; position: absolute; left: 0; right: 0; top: 18%; height: 9px; pointer-events: none;
+  background: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.09) 0 2px, transparent 2px 5px, rgba(255, 255, 255, 0.05) 5px 9px, transparent 9px 14px);
+  opacity: 0.8;
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-ds-theme="vhs"] .ds-card[data-variant="elevated"]::after { animation: vh-track 7s linear infinite; }
+  [data-ds-theme="vhs"] .ds-badge[data-tone="danger"]::before { animation: vh-rec 1.2s steps(2, jump-none) infinite; }
+}
+@keyframes vh-track { from { top: -10%; } to { top: 110%; } }
+@keyframes vh-rec { 50% { opacity: 0; } }
+[data-ds-theme="vhs"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 2px), var(--ds-color-surface-alt); }
+
+/* Blue screen dialogs. */
+[data-ds-theme="vhs"] .ds-dialog__panel {
+  --ds-color-surface: #1a2bb3;
+  --ds-color-surface-alt: #2537c4;
+  --ds-color-text: #ffffff;
+  --ds-color-text-muted: #dfe3ff;
+  --ds-color-border: #5566dd;
+  background: #1a2bb3; color: #ffffff; border: 2px solid #ffffff;
+}
+
+[data-ds-theme="vhs"] .ds-badge[data-tone="danger"]::before { content: "\25CF"; }
+[data-ds-theme="vhs"] .ds-avatar { border-radius: 0; background: var(--ds-color-surface-alt); color: var(--ds-color-text); box-shadow: inset 0 0 0 1px var(--ds-color-text); text-shadow: -1px 0 var(--vh-red), 1px 0 var(--vh-cyan); }
+
+/* Tape counter progress. */
+[data-ds-theme="vhs"] .ds-divider { border: 0; height: 4px; background: repeating-linear-gradient(90deg, var(--ds-color-text) 0 10px, transparent 10px 14px); opacity: 0.5; }
+[data-ds-theme="vhs"] .ds-progress { height: 12px; border: 1px solid var(--ds-color-text); background: transparent; padding: 2px; }
+[data-ds-theme="vhs"] .ds-progress__bar { background: repeating-linear-gradient(90deg, var(--_tone) 0 6px, transparent 6px 8px); }
+[data-ds-theme="vhs"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; background: var(--vh-red); }
+[data-ds-theme="vhs"] .ds-tooltip__content { background: #000; color: #fff; border: 1px solid #fff; }
+[data-ds-theme="vhs"] .ds-alert { border-width: 0; border-left: 3px solid var(--_tone); }
+[data-ds-theme="vhs"] .ds-switch__track,
+[data-ds-theme="vhs"] .ds-switch__thumb { border-radius: 0; }

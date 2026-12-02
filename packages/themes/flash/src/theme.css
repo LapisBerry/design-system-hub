@@ -1,0 +1,44 @@
+/* Flash personality: tattoo flash sheet. Bold outlines, banner-scroll headings, swallowtail badges, stipple shading. */
+
+[data-ds-theme="flash"] {
+  --fl-ink: var(--ds-color-text);
+  --fl-red: var(--ds-color-primary);
+  --fl-green: var(--ds-color-accent);
+  --fl-yellow: #e8b20c;
+  --fl-stipple: radial-gradient(circle, var(--fl-ink) 0.9px, transparent 1.3px) 0 0 / 5px 5px;
+  --fl-tail: polygon(0 0, 100% 0, calc(100% - 0.55em) 50%, 100% 100%, 0 100%, 0.55em 50%);
+}
+
+/* Banner scroll: the headline rides on a red ribbon. */
+[data-ds-theme="flash"] .ds-heading[data-size="6"] { width: fit-content; max-width: 100%; padding: 0.06em 0.9em 0.14em; background: var(--fl-red); color: var(--ds-color-on-primary); clip-path: var(--fl-tail); }
+[data-ds-theme="flash"] .ds-heading[data-size="5"] { color: var(--fl-red); }
+[data-ds-theme="flash"] .ds-heading[data-size="2"],
+[data-ds-theme="flash"] .ds-heading[data-size="1"] { font-family: var(--ds-font-mono); font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; font-size: var(--ds-text-n1); }
+
+/* Everything is outlined in bold ink. */
+[data-ds-theme="flash"] .ds-button { border: 2px solid var(--fl-ink); }
+[data-ds-theme="flash"] .ds-button[data-variant="ghost"] { border-color: transparent; box-shadow: none; }
+[data-ds-theme="flash"] .ds-button:active:not(:disabled) { transform: translate(2px, 2px); box-shadow: 1px 1px 0 var(--fl-ink); }
+[data-ds-theme="flash"] .ds-card { position: relative; border: 3px solid var(--fl-ink); overflow: hidden; }
+[data-ds-theme="flash"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; right: 0; bottom: 0; width: 110px; height: 110px; background: var(--fl-stipple); -webkit-mask: radial-gradient(circle at 100% 100%, #000, transparent 70%); mask: radial-gradient(circle at 100% 100%, #000, transparent 70%); opacity: 0.4; pointer-events: none; }
+[data-ds-theme="flash"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, color-mix(in srgb, var(--fl-ink) 14%, transparent) 0.9px, transparent 1.3px) 0 0 / 6px 6px, var(--ds-color-surface-alt); }
+[data-ds-theme="flash"] .ds-card[data-variant="outlined"] { border-color: var(--fl-red); }
+[data-ds-theme="flash"] .ds-dialog__panel { border: 3px solid var(--fl-ink); }
+[data-ds-theme="flash"] .ds-input,
+[data-ds-theme="flash"] .ds-select__control,
+[data-ds-theme="flash"] .ds-textarea { border: 2px solid var(--fl-ink); }
+
+/* Swallowtail ribbons. */
+[data-ds-theme="flash"] .ds-badge { border: 0; border-radius: 0; padding: 0 1.1em; clip-path: var(--fl-tail); }
+[data-ds-theme="flash"] .ds-badge[data-variant="outline"] { background: color-mix(in srgb, var(--_tone) 16%, var(--ds-color-surface)); }
+[data-ds-theme="flash"] .ds-avatar { border: 2.5px solid var(--fl-ink); background: radial-gradient(circle at 50% 50%, var(--fl-yellow) 0 34%, transparent 35%), color-mix(in srgb, var(--fl-red) 22%, var(--ds-color-surface)); color: var(--fl-ink); font-family: var(--ds-font-display); font-weight: 400; font-size: calc(var(--_s) * 0.44); }
+[data-ds-theme="flash"] .ds-avatar:nth-child(even) { background: radial-gradient(circle at 50% 50%, var(--fl-yellow) 0 34%, transparent 35%), color-mix(in srgb, var(--fl-green) 24%, var(--ds-color-surface)); }
+
+[data-ds-theme="flash"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle 4px, var(--fl-ink) 92%, transparent) 50% 50% / 26px 100% repeat-x, linear-gradient(var(--fl-ink), var(--fl-ink)) 0 50% / 100% 2px no-repeat; }
+[data-ds-theme="flash"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--fl-red); }
+[data-ds-theme="flash"] .ds-progress { height: 16px; border: 2px solid var(--fl-ink); background: var(--ds-color-surface); }
+[data-ds-theme="flash"] .ds-progress__bar { border-right: 2px solid var(--fl-ink); }
+[data-ds-theme="flash"] .ds-switch__track { border: 2px solid var(--fl-ink); }
+[data-ds-theme="flash"] .ds-choice__box { border-color: var(--fl-ink); }
+[data-ds-theme="flash"] .ds-alert { border: 2px solid var(--fl-ink); box-shadow: 3px 3px 0 var(--fl-ink); }
+[data-ds-theme="flash"] .ds-tooltip__content { border: 2px solid var(--fl-ink); background: var(--ds-color-surface); color: var(--fl-ink); }

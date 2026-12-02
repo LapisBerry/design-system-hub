@@ -1,0 +1,40 @@
+/* Washi personality: planner journal. Dot-grid paper, washi tape strips, torn-tape badges, pastel ink. */
+
+[data-ds-theme="washi"] {
+  --ws-teal: var(--ds-color-primary);
+  --ws-pink: var(--ds-color-accent);
+  --ws-lav: var(--ds-color-focus);
+  --ws-tape-pink: repeating-linear-gradient(45deg, color-mix(in srgb, var(--ws-pink) 55%, transparent) 0 6px, color-mix(in srgb, var(--ws-pink) 32%, transparent) 6px 12px);
+  --ws-tape-teal: radial-gradient(circle 2px, color-mix(in srgb, #fff 80%, transparent) 95%, transparent) 0 0 / 9px 9px, color-mix(in srgb, var(--ws-teal) 45%, transparent);
+  --ws-torn: polygon(0 8%, 3% 0, 6% 10%, 94% 4%, 97% 0, 100% 10%, 98% 50%, 100% 90%, 96% 100%, 93% 92%, 5% 98%, 2% 100%, 0 90%, 2% 50%);
+  background: radial-gradient(circle, color-mix(in srgb, var(--ds-color-text) 20%, transparent) 1px, transparent 1.6px) 0 0 / 18px 18px, var(--ds-color-bg);
+}
+
+[data-ds-theme="washi"] .ds-heading[data-size="6"],
+[data-ds-theme="washi"] .ds-heading[data-size="5"] { text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--ws-pink) 45%, transparent); text-decoration-thickness: 0.32em; text-underline-offset: -0.12em; text-decoration-skip-ink: none; }
+[data-ds-theme="washi"] .ds-heading[data-size="2"],
+[data-ds-theme="washi"] .ds-heading[data-size="1"] { color: var(--ws-teal); font-size: var(--ds-text-n1); }
+
+/* Raised cards are taped onto the page. */
+[data-ds-theme="washi"] .ds-card { position: relative; }
+[data-ds-theme="washi"] .ds-card[data-variant="elevated"] { border-color: var(--ds-color-border); }
+[data-ds-theme="washi"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: -11px; left: 50%; width: 96px; height: 22px; margin-left: -48px; transform: rotate(-3deg); background: var(--ws-tape-pink); clip-path: var(--ws-torn); pointer-events: none; }
+[data-ds-theme="washi"] .ds-card[data-variant="filled"]::before { content: ""; position: absolute; top: 6px; right: -14px; width: 64px; height: 18px; transform: rotate(38deg); background: var(--ws-tape-teal); clip-path: var(--ws-torn); pointer-events: none; }
+[data-ds-theme="washi"] .ds-card[data-variant="filled"] { overflow: hidden; }
+[data-ds-theme="washi"] .ds-card[data-variant="outlined"] { border: 1.5px dashed color-mix(in srgb, var(--ws-teal) 55%, var(--ds-color-border)); }
+[data-ds-theme="washi"] .ds-dialog__panel { background: var(--ws-tape-pink) 50% 0 / 120px 14px no-repeat, var(--ds-color-surface); }
+
+/* Torn tape badges. */
+[data-ds-theme="washi"] .ds-badge { border-radius: 0; clip-path: var(--ws-torn); padding: 0 0.8em; border: 0; }
+[data-ds-theme="washi"] .ds-badge[data-variant="outline"] { background: color-mix(in srgb, var(--_tone) 12%, var(--ds-color-surface)); }
+
+[data-ds-theme="washi"] .ds-avatar { outline: 2px dashed color-mix(in srgb, var(--ws-pink) 70%, transparent); outline-offset: 2px; background: color-mix(in srgb, var(--ws-teal) 14%, var(--ds-color-surface)); color: var(--ws-teal); }
+[data-ds-theme="washi"] .ds-choice__box { border-radius: 5px; }
+[data-ds-theme="washi"] .ds-button[data-variant="solid"] { box-shadow: 0 2px 0 color-mix(in srgb, var(--_tone) 50%, transparent); }
+
+[data-ds-theme="washi"] .ds-divider { border: 0; height: 12px; background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--ws-teal) 40%, transparent) 0 8px, color-mix(in srgb, var(--ws-teal) 22%, transparent) 8px 16px); clip-path: var(--ws-torn); }
+[data-ds-theme="washi"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 6px; background: var(--ws-tape-pink); }
+[data-ds-theme="washi"] .ds-progress { height: 12px; }
+[data-ds-theme="washi"] .ds-progress__bar { background: repeating-linear-gradient(45deg, var(--_tone) 0 6px, color-mix(in srgb, var(--_tone) 70%, #fff) 6px 12px); }
+[data-ds-theme="washi"] .ds-alert { border-style: dashed; }
+[data-ds-theme="washi"] .ds-tooltip__content { border-radius: 8px; }

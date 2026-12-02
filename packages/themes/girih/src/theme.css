@@ -1,0 +1,38 @@
+/* Girih personality: geometric star lattice. Eight-point stars, interlaced strap borders, star-chain dividers. */
+
+[data-ds-theme="girih"] {
+  --gh-teal: var(--ds-color-primary);
+  --gh-terra: var(--ds-color-accent);
+  --gh-lapis: var(--ds-color-info);
+  --gh-star: polygon(50% 0%, 64.5% 14.9%, 85.4% 14.6%, 85.1% 35.5%, 100% 50%, 85.1% 64.5%, 85.4% 85.4%, 64.5% 85.1%, 50% 100%, 35.5% 85.1%, 14.6% 85.4%, 14.9% 64.5%, 0% 50%, 14.9% 35.5%, 14.6% 14.6%, 35.5% 14.9%);
+  --gh-lattice: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><g fill='none' stroke='%230b6e75' stroke-width='1' opacity='.16'><path d='M18 18H42V42H18Z'/><path d='M30 13L47 30 30 47 13 30Z'/><path d='M30 0V13M30 47V60M0 30H13M47 30H60M0 0L18 18M60 0L42 18M0 60L18 42M60 60L42 42'/></g></svg>");
+  --gh-chain: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='12'><g fill='%23b5552e'><path d='M8 2h8v8H8z'/><path d='M12 .3L17.7 6 12 11.7 6.3 6z'/></g><path d='M0 6h6.3M17.7 6H24' stroke='%230b6e75' stroke-width='1.2'/></svg>");
+  background: var(--gh-lattice) 0 0 / 60px 60px, var(--ds-color-bg);
+}
+[data-ds-theme="girih"][data-ds-mode="dark"] {
+  --gh-lattice: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><g fill='none' stroke='%235fd0d2' stroke-width='1' opacity='.12'><path d='M18 18H42V42H18Z'/><path d='M30 13L47 30 30 47 13 30Z'/><path d='M30 0V13M30 47V60M0 30H13M47 30H60M0 0L18 18M60 0L42 18M0 60L18 42M60 60L42 42'/></g></svg>");
+  --gh-chain: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='12'><g fill='%23f08c62'><path d='M8 2h8v8H8z'/><path d='M12 .3L17.7 6 12 11.7 6.3 6z'/></g><path d='M0 6h6.3M17.7 6H24' stroke='%235fd0d2' stroke-width='1.2'/></svg>");
+}
+
+[data-ds-theme="girih"] .ds-heading[data-size="6"]::after { content: ""; display: block; width: 144px; height: 12px; margin-top: 0.35em; background: var(--gh-chain) 0 0 / 24px 12px repeat-x; }
+[data-ds-theme="girih"] .ds-heading[data-size="2"],
+[data-ds-theme="girih"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; font-size: var(--ds-text-n1); color: var(--gh-teal); }
+
+/* Interlaced straps: two tones woven around raised panels. */
+[data-ds-theme="girih"] .ds-card[data-variant="elevated"],
+[data-ds-theme="girih"] .ds-dialog__panel { border-color: transparent; box-shadow: inset 0 0 0 2px var(--gh-teal), inset 0 0 0 4px var(--ds-color-surface), inset 0 0 0 5px var(--gh-terra), var(--ds-shadow-md); }
+[data-ds-theme="girih"] .ds-card[data-variant="filled"] { background: var(--gh-lattice) 0 0 / 60px 60px, var(--ds-color-surface-alt); }
+[data-ds-theme="girih"] .ds-card[data-variant="outlined"] { border: 2px solid var(--gh-teal); }
+[data-ds-theme="girih"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 2px var(--_tone), inset 0 0 0 3px color-mix(in srgb, var(--_on) 35%, transparent); }
+
+/* Star-cut avatars; badges carry a small star. */
+[data-ds-theme="girih"] .ds-avatar { border-radius: 0; clip-path: var(--gh-star); background: radial-gradient(circle, color-mix(in srgb, var(--gh-teal) 16%, var(--ds-color-surface)) 0 58%, var(--gh-teal) 59%); color: var(--gh-teal); }
+[data-ds-theme="girih"] .ds-badge::before { content: ""; width: 0.6em; height: 0.6em; background: currentColor; clip-path: var(--gh-star); flex: none; }
+
+[data-ds-theme="girih"] .ds-divider { border: 0; height: 12px; background: var(--gh-chain) 0 0 / 24px 12px repeat-x; }
+[data-ds-theme="girih"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { background: linear-gradient(90deg, var(--gh-teal) 50%, var(--gh-terra) 50%) 0 0 / 12px 100%; }
+[data-ds-theme="girih"] .ds-progress { height: 10px; }
+[data-ds-theme="girih"] .ds-progress__bar { background: linear-gradient(90deg, var(--_tone), color-mix(in srgb, var(--_tone) 70%, var(--gh-lapis))); }
+[data-ds-theme="girih"] .ds-spinner { border: 0; border-radius: 0; background: conic-gradient(currentColor 0 60%, color-mix(in srgb, currentColor 25%, transparent) 0); clip-path: var(--gh-star); }
+[data-ds-theme="girih"] .ds-alert { border-width: 0; border-left: 4px solid var(--_tone); }
+[data-ds-theme="girih"] .ds-slider__control::-webkit-slider-thumb { border-radius: 0; clip-path: var(--gh-star); background: var(--gh-terra); border: 0; }

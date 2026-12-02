@@ -1,0 +1,52 @@
+/* Crossword personality: puzzle grid. Numbered cells, black squares, answer boxes, highlighter-yellow active states. */
+
+[data-ds-theme="crossword"] {
+  --xw-ink: var(--ds-color-text);
+  --xw-hi: var(--ds-color-accent);
+  --xw-cells:
+    linear-gradient(90deg, var(--xw-ink) 1px, transparent 1px) 0 0 / 16px 16px,
+    repeating-linear-gradient(90deg, transparent 0 64px, var(--xw-ink) 64px 80px, transparent 80px 128px, var(--xw-ink) 128px 144px, transparent 144px 160px);
+  counter-reset: xw;
+}
+
+[data-ds-theme="crossword"] .ds-heading[data-size="6"] { padding-bottom: 0.2em; border-bottom: 4px double var(--xw-ink); }
+[data-ds-theme="crossword"] .ds-heading[data-size="2"],
+[data-ds-theme="crossword"] .ds-heading[data-size="1"] { font-family: "Roboto Condensed", var(--ds-font-body); font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; font-size: var(--ds-text-n1); }
+[data-ds-theme="crossword"] .ds-button,
+[data-ds-theme="crossword"] .ds-badge,
+[data-ds-theme="crossword"] .ds-tabs__tab,
+[data-ds-theme="crossword"] .ds-field__label { font-family: "Roboto Condensed", var(--ds-font-body); }
+[data-ds-theme="crossword"] .ds-button { border-width: 2px; }
+[data-ds-theme="crossword"] .ds-button[data-variant="outline"] { border-color: var(--xw-ink); }
+[data-ds-theme="crossword"] .ds-button[data-variant="ghost"]:hover:not(:disabled) { background: color-mix(in srgb, var(--xw-hi) 45%, transparent); }
+
+/* Cards are numbered like clues. */
+[data-ds-theme="crossword"] .ds-card { position: relative; border: 1.5px solid var(--xw-ink); }
+[data-ds-theme="crossword"] .ds-card::before { counter-increment: xw; content: counter(xw); position: absolute; top: 3px; left: 5px; font-family: var(--ds-font-mono); font-size: 0.66rem; line-height: 1; color: var(--xw-ink); pointer-events: none; }
+[data-ds-theme="crossword"] .ds-card[data-variant="elevated"] { box-shadow: 4px 4px 0 var(--xw-ink); }
+[data-ds-theme="crossword"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, color-mix(in srgb, var(--xw-ink) 8%, transparent) 1px, transparent 1px) 0 0 / 28px 28px, linear-gradient(color-mix(in srgb, var(--xw-ink) 8%, transparent) 1px, transparent 1px) 0 0 / 28px 28px, var(--ds-color-surface-alt); }
+[data-ds-theme="crossword"] .ds-card[data-interactive]:hover { background: color-mix(in srgb, var(--xw-hi) 30%, var(--ds-color-surface)); transform: none; }
+[data-ds-theme="crossword"] .ds-dialog__panel { border: 2px solid var(--xw-ink); box-shadow: 6px 6px 0 var(--xw-ink); }
+
+/* Answer boxes. */
+[data-ds-theme="crossword"] .ds-input,
+[data-ds-theme="crossword"] .ds-select__control,
+[data-ds-theme="crossword"] .ds-textarea { border: 2px solid var(--xw-ink); }
+[data-ds-theme="crossword"] .ds-input:focus-within,
+[data-ds-theme="crossword"] .ds-textarea:focus { background: color-mix(in srgb, var(--xw-hi) 28%, var(--ds-color-surface)); }
+
+/* Numbered square avatars. */
+[data-ds-theme="crossword"] .ds-avatar { border-radius: 0; background: var(--ds-color-surface); color: var(--xw-ink); box-shadow: inset 0 0 0 1.5px var(--xw-ink); font-family: var(--ds-font-display); font-weight: 800; }
+[data-ds-theme="crossword"] .ds-avatar:nth-child(4n) { background: var(--xw-ink); color: var(--ds-color-surface); }
+[data-ds-theme="crossword"] .ds-badge { border: 1.5px solid var(--xw-ink); }
+
+/* A strip of cells with black squares. */
+[data-ds-theme="crossword"] .ds-divider { border: 0; height: 16px; background: var(--xw-cells); box-shadow: inset 0 1px 0 var(--xw-ink), inset 0 -1px 0 var(--xw-ink); }
+[data-ds-theme="crossword"] .ds-tabs__tab[data-state="active"] { background: var(--xw-hi); color: var(--xw-ink); }
+[data-ds-theme="crossword"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { background: var(--xw-ink); }
+[data-ds-theme="crossword"] .ds-progress { height: 16px; border: 1.5px solid var(--xw-ink); background: linear-gradient(90deg, color-mix(in srgb, var(--xw-ink) 25%, transparent) 1px, transparent 1px) 0 0 / 16px 16px, var(--ds-color-surface); }
+[data-ds-theme="crossword"] .ds-progress__bar { background: linear-gradient(90deg, var(--ds-color-surface) 1px, transparent 1px) 0 0 / 16px 16px, var(--_tone); }
+[data-ds-theme="crossword"] .ds-alert { border: 1.5px solid var(--xw-ink); border-left: 8px solid var(--_tone); background: var(--ds-color-surface); }
+[data-ds-theme="crossword"] .ds-switch__track { border: 2px solid var(--xw-ink); border-radius: 0; }
+[data-ds-theme="crossword"] .ds-switch__thumb { border-radius: 0; }
+[data-ds-theme="crossword"] .ds-tooltip__content { border-radius: 0; }
