@@ -1,0 +1,11 @@
+/* Long Shadow personality: flat-design long shadows: 45° tails, bold icon tiles, saturated flats. */
+
+[data-ds-theme="longshadow"] .ds-card[data-variant="elevated"] { box-shadow: 1px 1px 0 rgba(0, 0, 0, 0.06), 2px 2px 0 rgba(0, 0, 0, 0.06), 4px 4px 0 rgba(0, 0, 0, 0.05), 6px 6px 0 rgba(0, 0, 0, 0.05), 9px 9px 0 rgba(0, 0, 0, 0.04), 12px 12px 0 rgba(0, 0, 0, 0.035), 16px 16px 0 rgba(0, 0, 0, 0.03), 20px 20px 0 rgba(0, 0, 0, 0.025), 26px 26px 0 rgba(0, 0, 0, 0.02); }
+[data-ds-theme="longshadow"] .ds-card[data-variant="filled"] { background: linear-gradient(135deg, transparent 50%, color-mix(in srgb, var(--ds-color-text) 6%, transparent) 50%), var(--ds-color-surface-alt); }
+[data-ds-theme="longshadow"] .ds-avatar { overflow: hidden; background: linear-gradient(135deg, var(--ds-color-primary) 50%, color-mix(in srgb, var(--ds-color-primary) 70%, #000) 50%); color: var(--ds-color-on-primary); font-weight: 800; text-shadow: 1px 1px 0 rgba(0, 0, 0, 0.2), 2px 2px 0 rgba(0, 0, 0, 0.18), 3px 3px 0 rgba(0, 0, 0, 0.16), 4px 4px 0 rgba(0, 0, 0, 0.14), 5px 5px 0 rgba(0, 0, 0, 0.12), 6px 6px 0 rgba(0, 0, 0, 0.1), 8px 8px 0 rgba(0, 0, 0, 0.08), 10px 10px 0 rgba(0, 0, 0, 0.06); }
+[data-ds-theme="longshadow"] .ds-button[data-variant="solid"] { box-shadow: 1px 1px 0 color-mix(in srgb, var(--ds-color-primary) 60%, #000), 2px 2px 0 color-mix(in srgb, var(--ds-color-primary) 60%, #000), 3px 3px 0 color-mix(in srgb, var(--ds-color-primary) 60%, #000); }
+[data-ds-theme="longshadow"] .ds-heading[data-size="6"] { text-shadow: 1px 1px 0 color-mix(in srgb, var(--ds-color-text) 10%, transparent), 2px 2px 0 color-mix(in srgb, var(--ds-color-text) 9%, transparent), 3px 3px 0 color-mix(in srgb, var(--ds-color-text) 8%, transparent), 4px 4px 0 color-mix(in srgb, var(--ds-color-text) 7%, transparent), 5px 5px 0 color-mix(in srgb, var(--ds-color-text) 6%, transparent), 6px 6px 0 color-mix(in srgb, var(--ds-color-text) 5%, transparent); }
+[data-ds-theme="longshadow"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="longshadow"] .ds-divider { border: 0; height: 2px; background: var(--ds-color-border); box-shadow: 2px 2px 0 color-mix(in srgb, var(--ds-color-border) 50%, transparent); }
+[data-ds-theme="longshadow"] .ds-progress { height: 10px; border-radius: 3px; }
+[data-ds-theme="longshadow"] .ds-progress__bar { box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.18); }

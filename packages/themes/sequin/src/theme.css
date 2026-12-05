@@ -1,0 +1,12 @@
+/* Sequin personality: sequin gown: overlapping scales of shimmer, champagne and midnight. */
+
+[data-ds-theme="sequin"] .ds-heading[data-size="6"], [data-ds-theme="sequin"] .ds-heading[data-size="5"], [data-ds-theme="sequin"] .ds-heading[data-size="4"] { color: var(--ds-color-primary); font-weight: 400; }
+[data-ds-theme="sequin"] .ds-heading[data-size="3"], [data-ds-theme="sequin"] .ds-heading[data-size="2"], [data-ds-theme="sequin"] .ds-heading[data-size="1"] { font-family: var(--ds-font-body); font-weight: 600; letter-spacing: 0.08em; }
+[data-ds-theme="sequin"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-5) + 10px); background: radial-gradient(circle at 50% 30%, #fff6dc 0 1px, #e8c98a 2px, #8a6a3a 5px, transparent 5.5px) 0 0 / 10px 10px repeat-x, radial-gradient(circle at 50% 30%, #fff6dc 0 1px, #d8b070 2px, #6a4a2a 5px, transparent 5.5px) 5px 5px / 10px 10px repeat-x, var(--ds-color-surface); background-size: 10px 10px, 10px 10px, auto; background-repeat: repeat-x, repeat-x, no-repeat; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55); }
+[data-ds-theme="sequin"] .ds-card[data-variant="filled"] { background: linear-gradient(120deg, transparent 30%, rgba(255, 240, 210, 0.12) 45%, transparent 60%), radial-gradient(circle at 50% 30%, rgba(255, 246, 220, 0.35) 0 1px, rgba(232, 201, 138, 0.22) 2px, rgba(138, 106, 58, 0.12) 5px, transparent 5.5px) 0 0 / 10px 10px, radial-gradient(circle at 50% 30%, rgba(255, 246, 220, 0.3) 0 1px, rgba(232, 201, 138, 0.18) 2px, transparent 5.5px) 5px 5px / 10px 10px, var(--ds-color-surface-alt); }
+[data-ds-theme="sequin"] .ds-avatar { background: radial-gradient(circle at 34% 30%, #ffffff 0 4%, transparent 10%), radial-gradient(circle, transparent 0 12%, #f6dc9e 14%, #b88a4a 70%, #6a4a2a); color: #0f0e17; font-weight: 600; box-shadow: 0 0 12px rgba(232, 201, 138, 0.35); }
+[data-ds-theme="sequin"] .ds-button[data-variant="solid"] { background: linear-gradient(110deg, #c8a462 0 35%, #fff2cc 48%, #c8a462 62%); }
+[data-ds-theme="sequin"] .ds-badge { background: linear-gradient(110deg, #f2a8c0, #ffe0ea 50%, #f2a8c0) !important; color: #0f0e17 !important; border-radius: 999px; }
+[data-ds-theme="sequin"] .ds-divider { border: 0; height: 6px; background: radial-gradient(circle, #f6dc9e 0 1px, #b88a4a 2.5px, transparent 3px) 0 0 / 7px 6px repeat-x; }
+[data-ds-theme="sequin"] .ds-progress { height: 6px; }
+[data-ds-theme="sequin"] .ds-progress__bar { background: linear-gradient(110deg, var(--_tone) 0 40%, #fff6dc 50%, var(--_tone) 60%); }

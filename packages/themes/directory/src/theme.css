@@ -1,0 +1,11 @@
+/* Directory personality: lobby letterboard: black ribbed felt, white push-in letters, brass frame. */
+
+[data-ds-theme="directory"] .ds-card[data-variant="elevated"] { border: 3px solid var(--ds-color-accent); background: repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.035) 0 1px, transparent 1px 6px), var(--ds-color-surface); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.6), 0 6px 18px rgba(0, 0, 0, 0.45); }
+[data-ds-theme="directory"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(180deg, rgba(255, 255, 255, 0.05) 0 1px, transparent 1px 6px), var(--ds-color-surface-alt); }
+[data-ds-theme="directory"] .ds-heading { text-transform: uppercase; }
+[data-ds-theme="directory"] .ds-avatar { border-radius: 2px; background: var(--ds-color-surface-alt); color: var(--ds-color-text); font-family: var(--ds-font-display); font-weight: 800; box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.5), 0 0 0 1px var(--ds-color-border); }
+[data-ds-theme="directory"] .ds-button[data-variant="solid"] { box-shadow: 0 0 0 2px var(--ds-color-surface), 0 0 0 3px var(--ds-color-accent); }
+[data-ds-theme="directory"] .ds-badge { background: linear-gradient(180deg, #e2c470, #a8822e) !important; color: #141416 !important; border-radius: 1px; }
+[data-ds-theme="directory"] .ds-divider { border: 0; height: 6px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0 2px, rgba(255, 255, 255, 0.08) 2px 3px, transparent 3px); }
+[data-ds-theme="directory"] .ds-progress { height: 10px; border-radius: 1px; background: repeating-linear-gradient(90deg, var(--ds-color-surface-alt) 0 8px, transparent 8px 10px); }
+[data-ds-theme="directory"] .ds-progress__bar { background: repeating-linear-gradient(90deg, var(--_tone) 0 8px, transparent 8px 10px); }

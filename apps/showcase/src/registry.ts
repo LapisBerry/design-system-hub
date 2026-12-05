@@ -351,6 +351,38 @@ import { mardi } from "@dsh/theme-mardi";
 import { evidence } from "@dsh/theme-evidence";
 import { vault } from "@dsh/theme-vault";
 import { lexicon } from "@dsh/theme-lexicon";
+import { directory } from "@dsh/theme-directory";
+import { cheque } from "@dsh/theme-cheque";
+import { coupon } from "@dsh/theme-coupon";
+import { trunk } from "@dsh/theme-trunk";
+import { hotrod } from "@dsh/theme-hotrod";
+import { aida } from "@dsh/theme-aida";
+import { forge } from "@dsh/theme-forge";
+import { lavender } from "@dsh/theme-lavender";
+import { fromage } from "@dsh/theme-fromage";
+import { butcher } from "@dsh/theme-butcher";
+import { fossil } from "@dsh/theme-fossil";
+import { rococo } from "@dsh/theme-rococo";
+import { longshadow } from "@dsh/theme-longshadow";
+import { narrowboat } from "@dsh/theme-narrowboat";
+import { scrimshaw } from "@dsh/theme-scrimshaw";
+import { specials } from "@dsh/theme-specials";
+import { sliderule } from "@dsh/theme-sliderule";
+import { till } from "@dsh/theme-till";
+import { manhole } from "@dsh/theme-manhole";
+import { waffle } from "@dsh/theme-waffle";
+import { jelly } from "@dsh/theme-jelly";
+import { sequin } from "@dsh/theme-sequin";
+import { seersucker } from "@dsh/theme-seersucker";
+import { polka } from "@dsh/theme-polka";
+import { regatta } from "@dsh/theme-regatta";
+import { zoetrope } from "@dsh/theme-zoetrope";
+import { shadowplay } from "@dsh/theme-shadowplay";
+import { tatami } from "@dsh/theme-tatami";
+import { hanafuda } from "@dsh/theme-hanafuda";
+import { nacre } from "@dsh/theme-nacre";
+import { tortoise } from "@dsh/theme-tortoise";
+import { hourglass } from "@dsh/theme-hourglass";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -705,6 +737,38 @@ import "@dsh/theme-mardi/theme.css";
 import "@dsh/theme-evidence/theme.css";
 import "@dsh/theme-vault/theme.css";
 import "@dsh/theme-lexicon/theme.css";
+import "@dsh/theme-directory/theme.css";
+import "@dsh/theme-cheque/theme.css";
+import "@dsh/theme-coupon/theme.css";
+import "@dsh/theme-trunk/theme.css";
+import "@dsh/theme-hotrod/theme.css";
+import "@dsh/theme-aida/theme.css";
+import "@dsh/theme-forge/theme.css";
+import "@dsh/theme-lavender/theme.css";
+import "@dsh/theme-fromage/theme.css";
+import "@dsh/theme-butcher/theme.css";
+import "@dsh/theme-fossil/theme.css";
+import "@dsh/theme-rococo/theme.css";
+import "@dsh/theme-longshadow/theme.css";
+import "@dsh/theme-narrowboat/theme.css";
+import "@dsh/theme-scrimshaw/theme.css";
+import "@dsh/theme-specials/theme.css";
+import "@dsh/theme-sliderule/theme.css";
+import "@dsh/theme-till/theme.css";
+import "@dsh/theme-manhole/theme.css";
+import "@dsh/theme-waffle/theme.css";
+import "@dsh/theme-jelly/theme.css";
+import "@dsh/theme-sequin/theme.css";
+import "@dsh/theme-seersucker/theme.css";
+import "@dsh/theme-polka/theme.css";
+import "@dsh/theme-regatta/theme.css";
+import "@dsh/theme-zoetrope/theme.css";
+import "@dsh/theme-shadowplay/theme.css";
+import "@dsh/theme-tatami/theme.css";
+import "@dsh/theme-hanafuda/theme.css";
+import "@dsh/theme-nacre/theme.css";
+import "@dsh/theme-tortoise/theme.css";
+import "@dsh/theme-hourglass/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -1060,6 +1124,38 @@ export const THEMES: ThemeDefinition[] = [
   evidence,
   vault,
   lexicon,
+  directory,
+  cheque,
+  coupon,
+  trunk,
+  hotrod,
+  aida,
+  forge,
+  lavender,
+  fromage,
+  butcher,
+  fossil,
+  rococo,
+  longshadow,
+  narrowboat,
+  scrimshaw,
+  specials,
+  sliderule,
+  till,
+  manhole,
+  waffle,
+  jelly,
+  sequin,
+  seersucker,
+  polka,
+  regatta,
+  zoetrope,
+  shadowplay,
+  tatami,
+  hanafuda,
+  nacre,
+  tortoise,
+  hourglass,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

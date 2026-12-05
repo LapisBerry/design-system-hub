@@ -1,0 +1,15 @@
+/* Polka personality: polka dots: retro swing-dress dots, cherry red, petticoat frills. */
+
+[data-ds-theme="polka"] .ds-card[data-variant="elevated"] { position: relative; margin-bottom: 10px; }
+[data-ds-theme="polka"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; left: 6px; right: 6px; bottom: -10px; height: 10px; background: radial-gradient(circle at 50% 0, var(--ds-color-surface) 0 8px, transparent 8.5px) 0 0 / 16px 10px repeat-x; filter: drop-shadow(0 2px 0 var(--ds-color-border)); pointer-events: none; }
+[data-ds-theme="polka"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(255, 255, 255, 0.9) 0 5px, transparent 5.5px) 0 0 / 24px 24px, radial-gradient(circle, rgba(255, 255, 255, 0.9) 0 5px, transparent 5.5px) 12px 12px / 24px 24px, #c0182c; color: #ffffff; }
+[data-ds-theme="polka"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="polka"] .ds-card[data-variant="filled"] .ds-heading, [data-ds-theme="polka"] .ds-card[data-variant="filled"] p { text-shadow: 0 1px 3px rgba(80, 0, 10, 0.9), 0 0 8px #c0182c; }
+[data-ds-theme="polka"] .ds-avatar { background: radial-gradient(circle, #ffffff 0 2.5px, transparent 3px) 0 0 / 10px 10px, radial-gradient(circle, #ffffff 0 2.5px, transparent 3px) 5px 5px / 10px 10px, #22161a; color: #ffffff; font-weight: 700; text-shadow: 0 0 3px #22161a, 0 0 3px #22161a; }
+[data-ds-theme="polka"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.3), transparent 50%), var(--ds-color-primary); }
+[data-ds-theme="polka"] .ds-button[data-variant="solid"]:hover { background: radial-gradient(circle, rgba(255, 255, 255, 0.35) 0 2px, transparent 2.5px) 0 0 / 10px 10px, var(--ds-color-primary); }
+[data-ds-theme="polka"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="polka"] .ds-divider { border: 0; height: 8px; background: radial-gradient(circle, var(--ds-color-primary) 0 3px, transparent 3.5px) 0 0 / 16px 8px repeat-x; }
+[data-ds-theme="polka"] .ds-progress { height: 12px; border-radius: 999px; background: radial-gradient(circle, var(--ds-color-border) 0 4px, transparent 4.5px) 0 50% / 12px 12px repeat-x; }
+[data-ds-theme="polka"] .ds-progress__bar { background: radial-gradient(circle, var(--_tone) 0 4.5px, transparent 5px) 0 50% / 12px 12px repeat-x; }
+[data-ds-theme="polka"] .ds-heading { color: var(--ds-color-primary); }

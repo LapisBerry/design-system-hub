@@ -1,0 +1,12 @@
+/* Butcher personality: old-school butcher: pink paper, cuts chart, white tile, string. */
+
+[data-ds-theme="butcher"] .ds-card[data-variant="elevated"] { position: relative; background: repeating-linear-gradient(90deg, #a11e2a 0 4px, #ffffff 4px 8px) 0 8px / 100% 3px no-repeat, linear-gradient(170deg, rgba(255, 255, 255, 0.25), transparent 40%), #f6dcd6; border: 1px solid #e0b8b0; }
+[data-ds-theme="butcher"] .ds-card[data-variant="elevated"] > * { position: relative; }
+[data-ds-theme="butcher"] .ds-card[data-variant="elevated"] .ds-input, [data-ds-theme="butcher"] .ds-card[data-variant="elevated"] .ds-tabs { background-color: var(--ds-color-surface); }
+[data-ds-theme="butcher"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, #d8d2cf 1px, transparent 1px) 0 0 / 40px 20px, linear-gradient(#d8d2cf 1px, transparent 1px) 0 0 / 40px 20px, #ffffff; }
+[data-ds-theme="butcher"] .ds-avatar { background: #f6dcd6; color: var(--ds-color-primary); border: 2px solid var(--ds-color-primary); border-radius: 46% 54% 42% 58% / 52% 44% 56% 48%; font-family: var(--ds-font-display); }
+[data-ds-theme="butcher"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, #6a7680, #44505a); box-shadow: 2px 2px 0 #261b1a; color: #ffffff; }
+[data-ds-theme="butcher"] .ds-badge { background: #fffdf6 !important; color: var(--ds-color-primary) !important; border: 1.5px solid currentColor; font-family: var(--ds-font-display); }
+[data-ds-theme="butcher"] .ds-divider { border: 0; height: 4px; background: repeating-linear-gradient(-60deg, #a11e2a 0 3px, #ffffff 3px 6px); border-radius: 2px; }
+[data-ds-theme="butcher"] .ds-heading { color: var(--ds-color-primary); }
+[data-ds-theme="butcher"] .ds-heading[data-size="3"], [data-ds-theme="butcher"] .ds-heading[data-size="2"], [data-ds-theme="butcher"] .ds-heading[data-size="1"] { color: var(--ds-color-text); }

@@ -1,0 +1,14 @@
+/* Forge personality: blacksmith forge: hot iron glow, anvil black, hammered scale. */
+
+[data-ds-theme="forge"] { background-image: radial-gradient(ellipse at 50% 120%, rgba(255, 110, 30, 0.18), transparent 60%); }
+[data-ds-theme="forge"] .ds-card[data-variant="elevated"] { border: 1px solid #4a403a; background: radial-gradient(circle at 10px 10px, #8a7e76 0 3px, transparent 3.5px), radial-gradient(circle at calc(100% - 10px) 10px, #8a7e76 0 3px, transparent 3.5px), radial-gradient(circle at 10px calc(100% - 10px), #8a7e76 0 3px, transparent 3.5px), radial-gradient(circle at calc(100% - 10px) calc(100% - 10px), #8a7e76 0 3px, transparent 3.5px), radial-gradient(circle, rgba(255, 255, 255, 0.035) 0 5px, transparent 7px) 0 0 / 18px 18px, var(--ds-color-surface); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 8px 22px rgba(0, 0, 0, 0.6); }
+[data-ds-theme="forge"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse at 50% 130%, rgba(255, 110, 30, 0.35), transparent 70%), var(--ds-color-surface-alt); }
+[data-ds-theme="forge"] .ds-avatar { border-radius: 4px; background: radial-gradient(circle at 50% 60%, #fff2b0, #ffb03a 40%, #e04a10 75%, #6a1a08); color: #100d0b; font-weight: 700; box-shadow: 0 0 14px rgba(255, 120, 30, 0.55); }
+[data-ds-theme="forge"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, #ffb04a, #ff7a1e 55%, #c8460a); box-shadow: 0 0 12px rgba(255, 120, 30, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.4); }
+[data-ds-theme="forge"] .ds-button[data-variant="outline"] { border-color: #6e625a; }
+[data-ds-theme="forge"] .ds-badge { background: transparent !important; color: var(--ds-color-accent) !important; border: 1px solid currentColor; border-radius: 50%/30%; }
+[data-ds-theme="forge"] .ds-divider { border: 0; height: 6px; border-radius: 1px; background: linear-gradient(180deg, #5a504a, #2a2420); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12); }
+[data-ds-theme="forge"] .ds-progress { height: 8px; background: #241e1a; }
+[data-ds-theme="forge"] .ds-progress__bar { background: linear-gradient(90deg, #6a1a08, #e04a10 40%, #ffb03a 75%, #fff6d0); }
+[data-ds-theme="forge"] .ds-heading { color: var(--ds-color-primary); text-shadow: 0 0 18px rgba(255, 120, 30, 0.3); }
+[data-ds-theme="forge"] .ds-heading[data-size="3"], [data-ds-theme="forge"] .ds-heading[data-size="2"], [data-ds-theme="forge"] .ds-heading[data-size="1"] { color: var(--ds-color-text); text-shadow: none; }

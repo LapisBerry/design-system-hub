@@ -1,0 +1,11 @@
+/* Regatta personality: sailing regatta: nautical signal flags, sail numbers, rope and race buoys. */
+
+[data-ds-theme="regatta"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-5) + 14px); background: linear-gradient(90deg, #c41e24 0 20%, #f2c81e 0 40%, #0f2e5a 0 60%, #ffffff 0 80%, #2a8a3a 0) 0 4px / 120px 12px repeat-x, linear-gradient(#0f1c30 0 0) 0 3px / 100% 1px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="regatta"] .ds-card[data-variant="filled"] { position: relative; overflow: hidden; background: var(--ds-color-surface-alt); }
+[data-ds-theme="regatta"] .ds-card[data-variant="filled"]::after { content: "42"; position: absolute; right: 8px; bottom: -18px; font: 400 96px/1 var(--ds-font-display); color: transparent; -webkit-text-stroke: 1.5px color-mix(in srgb, var(--ds-color-primary) 30%, transparent); pointer-events: none; }
+[data-ds-theme="regatta"] .ds-avatar { border-radius: 2px; background: linear-gradient(90deg, transparent 38%, #c41e24 38% 62%, transparent 62%), linear-gradient(transparent 38%, #c41e24 38% 62%, transparent 62%), #ffffff; color: #0f1c30; box-shadow: 0 0 0 1.5px #0f1c30; text-shadow: 0 0 3px #fff, 0 0 3px #fff; font-weight: 700; }
+[data-ds-theme="regatta"] .ds-button[data-variant="solid"] { background: linear-gradient(transparent 38%, rgba(255, 255, 255, 0.25) 38% 50%, transparent 50%), var(--ds-color-primary); }
+[data-ds-theme="regatta"] .ds-badge { clip-path: polygon(0 0, 100% 50%, 0 100%); padding-right: 18px; border-radius: 0; }
+[data-ds-theme="regatta"] .ds-divider { border: 0; height: 10px; background: linear-gradient(135deg, var(--ds-color-accent) 50%, transparent 50%) 0 1px / 30px 8px repeat-x, linear-gradient(var(--ds-color-text) 0 0) 0 0 / 100% 1px no-repeat; }
+[data-ds-theme="regatta"] .ds-progress { height: 8px; }
+[data-ds-theme="regatta"] .ds-heading { color: var(--ds-color-primary); }

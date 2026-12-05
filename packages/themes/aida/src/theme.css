@@ -1,0 +1,11 @@
+/* Aida personality: cross-stitch: aida cloth grid, X stitches, embroidery hoop, DMC floss. */
+
+[data-ds-theme="aida"] { background-image: radial-gradient(circle, rgba(42, 38, 34, 0.09) 0.9px, transparent 1.2px); background-size: 6px 6px; }
+[data-ds-theme="aida"] .ds-card[data-variant="elevated"] { border-radius: 18px; border: 5px solid #c69a62; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12), 0 0 0 1px #9a7240; background: radial-gradient(circle, rgba(42, 38, 34, 0.07) 0.9px, transparent 1.2px) 0 0 / 6px 6px, var(--ds-color-surface); }
+[data-ds-theme="aida"] .ds-card[data-variant="filled"] { background: linear-gradient(45deg, transparent 44%, rgba(176, 40, 58, 0.22) 44% 56%, transparent 56%) 0 0 / 6px 6px, linear-gradient(-45deg, transparent 44%, rgba(176, 40, 58, 0.22) 44% 56%, transparent 56%) 0 0 / 6px 6px, var(--ds-color-surface-alt); }
+[data-ds-theme="aida"] .ds-avatar { border-radius: 50%; border: 3px solid #c69a62; background: var(--ds-color-surface); color: var(--ds-color-primary); font-family: var(--ds-font-display); font-weight: 800; }
+[data-ds-theme="aida"] .ds-button[data-variant="solid"] { background: linear-gradient(45deg, transparent 40%, rgba(255, 255, 255, 0.16) 40% 60%, transparent 60%) 0 0 / 4px 4px, linear-gradient(-45deg, transparent 40%, rgba(255, 255, 255, 0.16) 40% 60%, transparent 60%) 0 0 / 4px 4px, var(--ds-color-primary); outline: 1.5px dashed rgba(42, 38, 34, 0.7); outline-offset: 2px; }
+[data-ds-theme="aida"] .ds-badge { border-radius: 2px; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.15); }
+[data-ds-theme="aida"] .ds-divider { border: 0; height: 0; border-top: 2px dashed var(--ds-color-primary); }
+[data-ds-theme="aida"] .ds-progress { height: 10px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--ds-color-surface-alt) 0 9px, var(--ds-color-border) 9px 10px); }
+[data-ds-theme="aida"] .ds-progress__bar { background: repeating-linear-gradient(90deg, var(--_tone) 0 9px, transparent 9px 10px); transition-timing-function: steps(10); }

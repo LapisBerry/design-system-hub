@@ -355,6 +355,38 @@ import { mardi } from "@dsh/theme-mardi";
 import { evidence } from "@dsh/theme-evidence";
 import { vault } from "@dsh/theme-vault";
 import { lexicon } from "@dsh/theme-lexicon";
+import { directory } from "@dsh/theme-directory";
+import { cheque } from "@dsh/theme-cheque";
+import { coupon } from "@dsh/theme-coupon";
+import { trunk } from "@dsh/theme-trunk";
+import { hotrod } from "@dsh/theme-hotrod";
+import { aida } from "@dsh/theme-aida";
+import { forge } from "@dsh/theme-forge";
+import { lavender } from "@dsh/theme-lavender";
+import { fromage } from "@dsh/theme-fromage";
+import { butcher } from "@dsh/theme-butcher";
+import { fossil } from "@dsh/theme-fossil";
+import { rococo } from "@dsh/theme-rococo";
+import { longshadow } from "@dsh/theme-longshadow";
+import { narrowboat } from "@dsh/theme-narrowboat";
+import { scrimshaw } from "@dsh/theme-scrimshaw";
+import { specials } from "@dsh/theme-specials";
+import { sliderule } from "@dsh/theme-sliderule";
+import { till } from "@dsh/theme-till";
+import { manhole } from "@dsh/theme-manhole";
+import { waffle } from "@dsh/theme-waffle";
+import { jelly } from "@dsh/theme-jelly";
+import { sequin } from "@dsh/theme-sequin";
+import { seersucker } from "@dsh/theme-seersucker";
+import { polka } from "@dsh/theme-polka";
+import { regatta } from "@dsh/theme-regatta";
+import { zoetrope } from "@dsh/theme-zoetrope";
+import { shadowplay } from "@dsh/theme-shadowplay";
+import { tatami } from "@dsh/theme-tatami";
+import { hanafuda } from "@dsh/theme-hanafuda";
+import { nacre } from "@dsh/theme-nacre";
+import { tortoise } from "@dsh/theme-tortoise";
+import { hourglass } from "@dsh/theme-hourglass";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -391,6 +423,9 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   seeds, cubist, pointil, colorfield,
   ditto, dos, reactor, bourse, ballet, sauna, highway, jali, kite, pinwheel, bracelet, spooky,
   mardi, evidence, vault, lexicon,
+  directory, cheque, coupon, trunk, hotrod, aida, forge, lavender, fromage, butcher, fossil, rococo,
+  longshadow, narrowboat, scrimshaw, specials, sliderule, till, manhole, waffle, jelly, sequin, seersucker, polka,
+  regatta, zoetrope, shadowplay, tatami, hanafuda, nacre, tortoise, hourglass,
 ];
 let failures = 0;
 
