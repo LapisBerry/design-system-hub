@@ -1,0 +1,15 @@
+/* Spooky personality: halloween: jack-o'-lanterns, bat wings, candy-corn stripes, cobwebs. */
+
+[data-ds-theme="spooky"] { background: radial-gradient(circle at 85% 105%, #f6e4b0 0 60px, rgba(246, 228, 176, 0.15) 64px, transparent 140px), var(--ds-color-bg); }
+[data-ds-theme="spooky"] .ds-card[data-variant="elevated"] { background: repeating-radial-gradient(circle at 100% 0, transparent 0 13px, rgba(246, 238, 250, 0.2) 13px 14px) 100% 0 / 70px 70px no-repeat, repeating-conic-gradient(from 180deg at 100% 0, transparent 0 14deg, rgba(246, 238, 250, 0.2) 14deg 15deg) 100% 0 / 70px 70px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="spooky"] .ds-card[data-variant="filled"] { background: linear-gradient(#ff8a1e 0 33%, #ffd23a 33% 66%, #fff6e0 66%); color: #16101e; }
+[data-ds-theme="spooky"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="spooky"] .ds-avatar { border-radius: 46% 46% 50% 50% / 50% 50% 50% 50%; background: conic-gradient(from 150deg at 34% 42%, #ffd23a 0 60deg, transparent 0) , conic-gradient(from 150deg at 66% 42%, #ffd23a 0 60deg, transparent 0), radial-gradient(ellipse 30% 10% at 50% 70%, #ffd23a 92%, transparent), repeating-linear-gradient(90deg, #ff8a1e 0 20%, #e0700a 20% 25%); color: transparent; box-shadow: 0 -4px 0 -2px #3a8a2a; }
+[data-ds-theme="spooky"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="spooky"] .ds-button:hover { animation: sp-wob 0.5s ease-in-out; }
+[data-ds-theme="spooky"] .ds-badge { border-radius: 4px; clip-path: polygon(0 20%, 8% 0, 8% 100%, 0 80%, 0 20%, 8% 20%, 92% 0, 92% 100%, 8% 100%) ; clip-path: none; box-shadow: -6px 0 0 -2px currentColor, 6px 0 0 -2px currentColor; }
+[data-ds-theme="spooky"] .ds-divider { border: 0; height: 12px; background: radial-gradient(ellipse 4px 3px at 50% 50%, #f6eefa 92%, transparent) 0 0 / 50px 12px repeat-x, conic-gradient(from 240deg at 30% 50%, #f6eefa 0 60deg, transparent 0) 0 0 / 50px 12px repeat-x, conic-gradient(from 60deg at 70% 50%, #f6eefa 0 60deg, transparent 0) 0 0 / 50px 12px repeat-x; opacity: 0.6; }
+[data-ds-theme="spooky"] .ds-progress { height: 12px; }
+[data-ds-theme="spooky"] .ds-progress__bar { background: radial-gradient(circle, #ffd23a 0 2px, transparent 2.5px) 0 0 / 9px 6px, var(--_tone); }
+[data-ds-theme="spooky"] .ds-heading[data-size="6"], [data-ds-theme="spooky"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); text-shadow: 0 0 18px rgba(255, 138, 30, 0.35); }
+@keyframes sp-wob { 25% { transform: skewX(-6deg); } 50% { transform: skewX(5deg); } 75% { transform: skewX(-3deg); } }

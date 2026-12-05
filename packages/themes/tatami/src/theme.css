@@ -1,0 +1,11 @@
+/* Tatami personality: tatami room: woven rush mats, black cloth borders, shoji light. */
+
+[data-ds-theme="tatami"] { background-image: repeating-linear-gradient(0deg, color-mix(in srgb, var(--ds-color-text) 4%, transparent) 0 1px, transparent 1px 3px); }
+[data-ds-theme="tatami"] .ds-card[data-variant="elevated"] { border-left: 8px solid #1e2216; border-right: 8px solid #1e2216; background: repeating-linear-gradient(0deg, color-mix(in srgb, var(--ds-color-text) 5%, transparent) 0 1px, transparent 1px 3px), var(--ds-color-surface); box-shadow: 0 0 0 1px var(--ds-color-border); }
+[data-ds-theme="tatami"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, #8a6a40 2px, transparent 2px) 0 0 / 48px 48px, linear-gradient(#8a6a40 2px, transparent 2px) 0 0 / 48px 48px, #f8f6ee; color: #1e2216; }
+[data-ds-theme="tatami"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="tatami"] .ds-card[data-variant="filled"] p { color: #4a4f3e; }
+[data-ds-theme="tatami"] .ds-avatar { background: radial-gradient(circle, rgba(0, 0, 0, 0.35) 0 3px, transparent 4px), radial-gradient(circle, color-mix(in srgb, var(--ds-color-accent) 70%, #000) 0 60%, var(--ds-color-accent) 62%); border-radius: 30%; color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.6); }
+[data-ds-theme="tatami"] .ds-badge { border-radius: 1px; background: #d8b888 !important; color: #1e2216 !important; }
+[data-ds-theme="tatami"] .ds-divider { border: 0; height: 6px; background: repeating-linear-gradient(90deg, #1e2216 0 6px, #3a3f30 6px 8px); }
+[data-ds-theme="tatami"] .ds-progress { height: 8px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--ds-color-surface-alt) 0 calc(16.66% - 3px), #1e2216 calc(16.66% - 3px) 16.66%); }

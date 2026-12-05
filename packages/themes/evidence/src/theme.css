@@ -1,0 +1,12 @@
+/* Evidence personality: forensics: evidence bags, chain-of-custody tags, crime-scene tape. */
+
+[data-ds-theme="evidence"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 14px); background: repeating-linear-gradient(90deg, #b0141e 0 6px, #d0343e 6px 8px) 0 0 / 100% 10px no-repeat, linear-gradient(140deg, rgba(255, 255, 255, 0.6), transparent 30%), var(--ds-color-surface); border: 1px solid #c8cfd6; }
+[data-ds-theme="evidence"] .ds-card[data-variant="filled"] { background: repeating-radial-gradient(ellipse 60% 40% at 60% 50%, transparent 0 3px, rgba(21, 25, 30, 0.12) 3px 4px), radial-gradient(circle, rgba(21, 25, 30, 0.08) 0 0.8px, transparent 1.2px) 0 0 / 3px 3px, var(--ds-color-surface-alt); }
+[data-ds-theme="evidence"] .ds-avatar { border-radius: 0; clip-path: polygon(50% 0, 100% 100%, 0 100%); background: #f2c230; color: #15191e; font-family: var(--ds-font-display); font-weight: 700; }
+[data-ds-theme="evidence"] .ds-avatar > * { transform: translateY(18%); }
+[data-ds-theme="evidence"] .ds-button[data-variant="solid"] { background-image: radial-gradient(circle, rgba(255, 255, 255, 0.6) 0 1px, transparent 1.5px); background-size: 6px 4px; background-position: 0 4px; background-repeat: repeat-x; }
+[data-ds-theme="evidence"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-mono); }
+[data-ds-theme="evidence"] .ds-divider { border: 0; height: 10px; background: repeating-linear-gradient(-45deg, #f2c230 0 10px, #15191e 10px 20px); }
+[data-ds-theme="evidence"] .ds-progress { height: 10px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--ds-color-border) 0 1px, transparent 1px 20%), var(--ds-color-surface-alt); }
+[data-ds-theme="evidence"] .ds-progress__bar { border-radius: 0; }
+[data-ds-theme="evidence"] .ds-heading { text-transform: uppercase; letter-spacing: 0.02em; }

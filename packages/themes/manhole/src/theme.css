@@ -1,0 +1,10 @@
+/* Manhole personality: decorated manhole covers: cast-iron discs, raised relief, painted inlays. */
+
+[data-ds-theme="manhole"] .ds-card[data-variant="elevated"] { border: 8px solid transparent; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, radial-gradient(circle, color-mix(in srgb, var(--ds-color-text) 30%, transparent) 1.2px, transparent 1.8px) 0 0 / 6px 6px border-box, var(--ds-color-surface-alt) border-box; box-shadow: 0 0 0 1px var(--ds-color-border-strong), 0 6px 16px rgba(0, 0, 0, 0.12); }
+[data-ds-theme="manhole"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 35% 35%, rgba(255, 255, 255, 0.4) 0 1px, color-mix(in srgb, var(--ds-color-text) 18%, transparent) 2px 3px, transparent 3.5px) 0 0 / 12px 12px, var(--ds-color-surface-alt); }
+[data-ds-theme="manhole"] .ds-avatar { background: radial-gradient(circle, #c43a6a 0 22%, #f29a3a 23% 34%, #2a6a7a 35% 50%, transparent 51%), repeating-conic-gradient(#4a5054 0 15deg, #6e7478 15deg 30deg); color: #ffffff; box-shadow: 0 0 0 2px #3c4246, inset 0 0 0 3px #3c4246; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8); }
+[data-ds-theme="manhole"] .ds-button[data-variant="solid"] { box-shadow: 0 2px 0 #1c1f21, inset 0 1px 0 rgba(255, 255, 255, 0.25); }
+[data-ds-theme="manhole"] .ds-badge { border-radius: 999px; box-shadow: inset 0 0 0 1.5px rgba(0, 0, 0, 0.2); }
+[data-ds-theme="manhole"] .ds-divider { border: 0; height: 6px; background: repeating-linear-gradient(90deg, var(--ds-color-border-strong) 0 3px, transparent 3px 7px); border-radius: 3px; }
+[data-ds-theme="manhole"] .ds-progress { height: 10px; background: radial-gradient(circle, var(--ds-color-border) 0 3px, transparent 3.5px) 0 50% / 10px 10px repeat-x; }
+[data-ds-theme="manhole"] .ds-progress__bar { background: radial-gradient(circle, var(--_tone) 0 3.5px, transparent 4px) 0 50% / 10px 10px repeat-x; }

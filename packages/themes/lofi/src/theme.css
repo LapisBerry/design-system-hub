@@ -1,0 +1,13 @@
+/* Lo-Fi personality: lo-fi study room: dusk window glow, cassette grain, steaming mug. */
+
+[data-ds-theme="lofi"] { background: radial-gradient(circle, rgba(255, 255, 255, 0.025) 0 0.6px, transparent 1px) 0 0 / 3px 3px, radial-gradient(ellipse 50% 40% at 80% 10%, rgba(255, 179, 138, 0.16), transparent 70%), radial-gradient(ellipse 50% 40% at 15% 0, rgba(176, 120, 220, 0.18), transparent 70%), var(--ds-color-bg); }
+[data-ds-theme="lofi"] .ds-card[data-variant="elevated"] { border: 0; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.05), 0 0 24px rgba(176, 120, 220, 0.12), var(--ds-shadow-md); filter: saturate(0.92); }
+[data-ds-theme="lofi"] .ds-card[data-variant="filled"] { background: linear-gradient(100deg, transparent 47%, rgba(200, 210, 255, 0.12) 48% 49%, transparent 50%) 0 0 / 40px 60px, linear-gradient(95deg, transparent 47%, rgba(200, 210, 255, 0.08) 48% 49%, transparent 50%) 18px 20px / 30px 50px, linear-gradient(180deg, #2c2849, #3a2e52); }
+[data-ds-theme="lofi"] .ds-avatar { background: radial-gradient(circle at 50% 110%, #ffb38a 0 46%, transparent 48%), linear-gradient(180deg, #8a6ec8, #ff9aa2); color: #1a1830; box-shadow: 0 0 0 3px #f2e9f0; }
+[data-ds-theme="lofi"] .ds-button { border-radius: 999px; box-shadow: 0 6px 16px -8px rgba(0, 0, 0, 0.6); }
+[data-ds-theme="lofi"] .ds-divider { border: 0; height: 8px; background: radial-gradient(circle at 50% 0, transparent 0 5px, rgba(242, 233, 240, 0.4) 5.5px 6.5px, transparent 7px) 0 0 / 16px 8px repeat-x, radial-gradient(circle at 50% 100%, transparent 0 5px, rgba(242, 233, 240, 0.4) 5.5px 6.5px, transparent 7px) 8px 0 / 16px 8px repeat-x; }
+[data-ds-theme="lofi"] .ds-spinner { border: 0; border-radius: 3px 3px 8px 8px; background: linear-gradient(#f2e9f0 0 0) 50% 100% / 70% 60% no-repeat; position: relative; animation: lf-steam 2.4s ease-in-out infinite; }
+[data-ds-theme="lofi"] .ds-progress { height: 8px; }
+[data-ds-theme="lofi"] .ds-progress__bar { background: linear-gradient(90deg, #8a6ec8, var(--_tone)); }
+[data-ds-theme="lofi"] .ds-heading[data-size="6"], [data-ds-theme="lofi"] .ds-heading[data-size="5"] { color: #ffd6be; }
+@keyframes lf-steam { 0%, 100% { box-shadow: 0 -2px 0 -1px rgba(242, 233, 240, 0.4); } 50% { box-shadow: 0 -6px 0 -2px rgba(242, 233, 240, 0.15); } }

@@ -1,0 +1,13 @@
+/* Crema personality: espresso bar: tiger-striped crema, latte-art hearts, cup rings. */
+
+[data-ds-theme="crema"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at calc(100% - 40px) 38px, transparent 0 26px, rgba(140, 90, 50, 0.16) 27px 29px, rgba(140, 90, 50, 0.06) 30px 31px, transparent 32px), var(--ds-color-surface); }
+[data-ds-theme="crema"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(60, 30, 10, 0.18) 0 1px, transparent 1.5px) 0 0 / 6px 5px, radial-gradient(ellipse at 40% 40%, #e8c08a, #c88a4a 60%, #a8642a); color: #2a1d16; }
+[data-ds-theme="crema"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="crema"] .ds-avatar { background: radial-gradient(circle at 42% 44%, #fff4e4 0 12%, transparent 13%), radial-gradient(circle at 58% 44%, #fff4e4 0 12%, transparent 13%), conic-gradient(from 135deg at 50% 66%, #fff4e4 0 90deg, transparent 90deg), radial-gradient(circle, #c88a4a 0 58%, #4a2c1c 60% 66%, #fffaf5 68%); color: transparent; box-shadow: 0 0 0 1px #dfcdbd; }
+[data-ds-theme="crema"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="crema"] .ds-button[data-variant="solid"] { box-shadow: inset 0 3px 0 rgba(232, 192, 138, 0.55); }
+[data-ds-theme="crema"] .ds-badge { border-radius: 999px 999px 999px 999px / 60% 60% 40% 40%; }
+[data-ds-theme="crema"] .ds-divider { border: 0; height: 10px; background: linear-gradient(90deg, transparent calc(50% - 0.5px), rgba(255, 255, 255, 0.55) 0 calc(50% + 0.5px), transparent 0) 0 0 / 20px 10px repeat-x, radial-gradient(ellipse 6px 4.5px, #6a3e22 92%, transparent) 0 0 / 20px 10px repeat-x; }
+[data-ds-theme="crema"] .ds-progress { height: 10px; }
+[data-ds-theme="crema"] .ds-progress__bar { background: linear-gradient(90deg, #e8c08a, #a8642a 50%, #4a2c1c); }
+[data-ds-theme="crema"] .ds-heading[data-size="6"], [data-ds-theme="crema"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }

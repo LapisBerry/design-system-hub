@@ -1,0 +1,13 @@
+/* Mount personality: 35mm slide mounts: card frames, rounded windows, lightbox. */
+
+[data-ds-theme="mount"] .ds-card[data-variant="elevated"] { border: 14px solid #fbfbf8; border-bottom-width: 30px; border-radius: 4px; box-shadow: 0 0 0 1px #d4d4d0, var(--ds-shadow-md); background: var(--ds-color-surface); position: relative; }
+[data-ds-theme="mount"] .ds-card[data-variant="elevated"]::after { content: "24 × 36 · 07"; position: absolute; left: 0; right: 0; bottom: -24px; text-align: center; font: 11px var(--ds-font-display); letter-spacing: 0.2em; color: #50535a; }
+[data-ds-theme="mount"] .ds-card[data-variant="elevated"] > * { position: relative; }
+[data-ds-theme="mount"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse at 50% 40%, #fffdf2, #f3eddc 70%); box-shadow: inset 0 0 30px rgba(240, 200, 120, 0.25); border: 1px solid #e8e0c8; }
+[data-ds-theme="mount"] .ds-avatar { border-radius: 3px; background: radial-gradient(ellipse 60% 52% at 50% 50%, #e9a35b 0 92%, transparent 96%), #fbfbf8; color: #1e1f22; box-shadow: 0 0 0 1px #c9c9c4, 0 2px 3px rgba(0, 0, 0, 0.15); font-family: var(--ds-font-display); }
+[data-ds-theme="mount"] .ds-divider { border: 0; height: 14px; background: radial-gradient(ellipse 7px 5px, #d9cdb5 92%, transparent 96%) 0 50% / 22px 14px repeat-x, #fbfbf8; box-shadow: 0 0 0 1px #d4d4d0; border-radius: 2px; }
+[data-ds-theme="mount"] .ds-progress { height: 14px; border-radius: 3px; background: repeating-linear-gradient(90deg, #8a8d93 0 2px, #c9c9c4 2px 14px); }
+[data-ds-theme="mount"] .ds-progress__bar { border-radius: 3px; background: repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.25) 0 2px, transparent 2px 14px), var(--_tone); }
+[data-ds-theme="mount"] .ds-badge { font-family: var(--ds-font-display); border-radius: 2px; }
+[data-ds-theme="mount"] .ds-heading { font-family: var(--ds-font-display); letter-spacing: -0.01em; }
+[data-ds-theme="mount"] .ds-button { border-radius: 3px; }

@@ -1,0 +1,11 @@
+/* Surf personality: longboard surf: resin tints, wax bumps, curling wave lips. */
+
+[data-ds-theme="surf"] .ds-card[data-variant="elevated"] { border-radius: 48px / 28px; background: linear-gradient(90deg, transparent calc(50% - 2px), #a8723a calc(50% - 2px) calc(50% + 2px), transparent 0), linear-gradient(160deg, rgba(255, 255, 255, 0.6), transparent 40%), linear-gradient(180deg, color-mix(in srgb, var(--ds-color-primary) 14%, var(--ds-color-surface)), var(--ds-color-surface)); }
+[data-ds-theme="surf"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(255, 255, 255, 0.55) 0 3px, transparent 3.5px) 0 0 / 11px 9px, radial-gradient(circle, rgba(0, 0, 0, 0.05) 0 3px, transparent 3.5px) 5px 4px / 11px 9px, var(--ds-color-surface-alt); }
+[data-ds-theme="surf"] .ds-avatar { border-radius: 60% 10% 50% 50% / 80% 10% 60% 40%; background: linear-gradient(160deg, color-mix(in srgb, var(--ds-color-accent) 70%, #fff), var(--ds-color-accent)); color: #fff; }
+[data-ds-theme="surf"] .ds-avatar:nth-child(2n) { border-radius: 999px; background: radial-gradient(circle, #fdfdfb 0 30%, #172a2c 32% 46%, var(--ds-color-primary) 48%); }
+[data-ds-theme="surf"] .ds-divider { border: 0; height: 14px; background: radial-gradient(circle at 100% 100%, transparent 0 9px, var(--ds-color-primary) 9.5px 12px, transparent 12.5px) 0 0 / 28px 14px repeat-x, radial-gradient(circle, #fff 0 2px, transparent 2.5px) 6px 2px / 28px 14px repeat-x; }
+[data-ds-theme="surf"] .ds-badge { border-radius: 999px; box-shadow: 0 0 0 2px #fff, 0 1px 3px 2px rgba(0, 0, 0, 0.12); }
+[data-ds-theme="surf"] .ds-progress { height: 12px; background: linear-gradient(transparent 60%, color-mix(in srgb, var(--ds-color-primary) 20%, transparent) 0), var(--ds-color-surface-alt); }
+[data-ds-theme="surf"] .ds-progress__bar { background: radial-gradient(circle at 100% 0, transparent 0 6px, var(--_tone) 6.5px) 0 0 / 12px 12px, var(--_tone); border-radius: 999px 2px 2px 999px; }
+[data-ds-theme="surf"] .ds-heading[data-size="6"], [data-ds-theme="surf"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); transform: rotate(-2deg); transform-origin: left; }

@@ -1,0 +1,12 @@
+/* Cubist personality: cubism: fractured planes, faceted shading, muted ochre and grey. */
+
+[data-ds-theme="cubist"] .ds-card[data-variant="elevated"] { border: 1px solid #3a3832; background: linear-gradient(115deg, transparent 0 60%, rgba(106, 80, 20, 0.16) 60% 78%, transparent 78%), linear-gradient(200deg, transparent 0 55%, rgba(74, 95, 90, 0.16) 55% 70%, transparent 70%), linear-gradient(330deg, transparent 0 70%, rgba(58, 56, 50, 0.12) 70% 85%, transparent 85%), linear-gradient(20deg, rgba(180, 150, 90, 0.12) 0 30%, transparent 30%), var(--ds-color-surface); }
+[data-ds-theme="cubist"] .ds-card[data-variant="filled"] { background: linear-gradient(30deg, rgba(106, 80, 20, 0.22) 25%, transparent 25% 50%, rgba(74, 95, 90, 0.2) 50% 75%, transparent 75%) 0 0 / 46px 46px, linear-gradient(150deg, rgba(58, 56, 50, 0.14) 25%, transparent 25% 50%, rgba(180, 150, 90, 0.2) 50% 75%, transparent 75%) 23px 0 / 46px 46px, var(--ds-color-surface-alt); }
+[data-ds-theme="cubist"] .ds-avatar { border-radius: 0; background: linear-gradient(90deg, #b4965a 0 50%, #6f7d74 50%); color: #22201c; clip-path: polygon(10% 0, 100% 6%, 92% 100%, 0 90%); }
+[data-ds-theme="cubist"] .ds-avatar > * { transform: translateX(-6%); }
+[data-ds-theme="cubist"] .ds-button { border-radius: 0; clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 0 100%); }
+[data-ds-theme="cubist"] .ds-button[data-variant="solid"] { background-image: linear-gradient(225deg, rgba(255, 255, 255, 0.25) 0 14px, transparent 14px); }
+[data-ds-theme="cubist"] .ds-badge { border-radius: 0; transform: skewX(-10deg) rotate(-2deg); }
+[data-ds-theme="cubist"] .ds-divider { border: 0; height: 12px; background: linear-gradient(170deg, transparent 45%, #3a3832 45% 55%, transparent 55%) 0 0 / 60px 12px repeat-x, linear-gradient(10deg, transparent 45%, #6a5014 45% 55%, transparent 55%) 30px 0 / 60px 12px repeat-x; }
+[data-ds-theme="cubist"] .ds-progress { height: 10px; border-radius: 0; }
+[data-ds-theme="cubist"] .ds-progress__bar { border-radius: 0; background: linear-gradient(110deg, var(--_tone) 0 30%, color-mix(in srgb, var(--_tone) 70%, #fff) 30% 55%, var(--_tone) 55% 80%, color-mix(in srgb, var(--_tone) 75%, #000) 80%); }

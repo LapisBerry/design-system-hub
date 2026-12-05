@@ -1,0 +1,12 @@
+/* Steamer personality: dim sum: bamboo steamer baskets, woven lids, steam. */
+
+[data-ds-theme="steamer"] .ds-card[data-variant="elevated"] { border: 0; padding-top: calc(var(--ds-space-5) + 14px); background: repeating-linear-gradient(90deg, #d8bd84 0 4px, #c6a565 4px 5px) 0 0 / 100% 14px no-repeat, linear-gradient(#8a6a2c 0 0) 0 14px / 100% 2px no-repeat, var(--ds-color-surface); box-shadow: inset 0 -3px 0 #c6a565, var(--ds-shadow-md); border-radius: var(--ds-radius-lg); }
+[data-ds-theme="steamer"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, var(--ds-color-surface) 0 3px, transparent 3.5px) 0 0 / 18px 18px, var(--ds-color-surface-alt); }
+[data-ds-theme="steamer"] .ds-avatar { background: repeating-radial-gradient(circle, #d8bd84 0 3px, #c6a565 3px 4px); color: #2d2418; box-shadow: 0 0 0 3px #8a6a2c, 0 3px 6px rgba(45, 36, 24, 0.25); font-family: var(--ds-font-display); }
+[data-ds-theme="steamer"] .ds-spinner { border: 0; border-left: 3px solid currentColor; border-radius: 50% 50% 0 50%; animation: st-steam 1.6s ease-in-out infinite; }
+[data-ds-theme="steamer"] .ds-divider { border: 0; height: 6px; border-radius: 3px; background: repeating-linear-gradient(90deg, #c6a565 0 14px, #8a6a2c 14px 16px); }
+[data-ds-theme="steamer"] .ds-badge { border-radius: 2px; border: 1px solid currentColor; transform: rotate(-1.5deg); }
+[data-ds-theme="steamer"] .ds-heading[data-size="6"], [data-ds-theme="steamer"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+[data-ds-theme="steamer"] .ds-progress { height: 10px; background: repeating-linear-gradient(90deg, #e3d3b2 0 4px, #d8bd84 4px 5px); }
+[data-ds-theme="steamer"] .ds-button[data-variant="solid"] { box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.18); }
+@keyframes st-steam { 0% { transform: translateY(2px) rotate(0deg); opacity: 0.4; } 50% { transform: translateY(-3px) rotate(180deg); opacity: 1; } 100% { transform: translateY(2px) rotate(360deg); opacity: 0.4; } }

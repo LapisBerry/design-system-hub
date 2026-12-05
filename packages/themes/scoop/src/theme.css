@@ -1,0 +1,13 @@
+/* Scoop personality: ice-cream parlour: waffle cones, melting drips, rainbow sprinkles. */
+
+[data-ds-theme="scoop"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 18px); background: radial-gradient(ellipse 7px 14px at 12% 12px, #f8b4c8 92%, transparent), radial-gradient(ellipse 6px 20px at 38% 12px, #f8b4c8 92%, transparent), radial-gradient(ellipse 8px 12px at 66% 12px, #f8b4c8 92%, transparent), radial-gradient(ellipse 6px 18px at 88% 12px, #f8b4c8 92%, transparent), linear-gradient(#f8b4c8 0 0) 0 0 / 100% 14px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="scoop"] .ds-card[data-variant="filled"] { background: linear-gradient(45deg, transparent calc(50% - 2px), rgba(120, 70, 30, 0.35) 0 calc(50% + 2px), transparent 0) 0 0 / 22px 22px, linear-gradient(-45deg, transparent calc(50% - 2px), rgba(120, 70, 30, 0.35) 0 calc(50% + 2px), transparent 0) 0 0 / 22px 22px, #e8b874; color: #33231c; }
+[data-ds-theme="scoop"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="scoop"] .ds-avatar { background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.75) 0 10%, transparent 22%), #f8b4c8; color: #33231c; font-family: var(--ds-font-display); border-radius: 50% 50% 46% 46%; }
+[data-ds-theme="scoop"] .ds-avatar:nth-child(3n+2) { background-color: #b8dcae; }
+[data-ds-theme="scoop"] .ds-avatar:nth-child(3n) { background-color: #a8e2d8; }
+[data-ds-theme="scoop"] .ds-button[data-variant="solid"] { background-image: radial-gradient(ellipse 3px 1.5px, #ffe14a 98%, transparent), radial-gradient(ellipse 1.5px 3px, #4ac0ff 98%, transparent), radial-gradient(ellipse 3px 1.5px, #7ad36a 98%, transparent); background-size: 14px 10px, 17px 11px, 11px 13px; background-position: 2px 3px, 8px 1px, 5px 6px; background-repeat: repeat-x; }
+[data-ds-theme="scoop"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 4px 1.5px, #e8466a 98%, transparent) 0 2px / 22px 10px, radial-gradient(ellipse 1.5px 4px, #4ac0ff 98%, transparent) 8px 1px / 19px 10px, radial-gradient(ellipse 4px 1.5px, #f2c230 98%, transparent) 14px 6px / 25px 10px, radial-gradient(ellipse 1.5px 4px, #6ac26a 98%, transparent) 4px 3px / 29px 10px; background-repeat: repeat-x; }
+[data-ds-theme="scoop"] .ds-progress { height: 14px; background: linear-gradient(45deg, transparent 45%, rgba(120, 70, 30, 0.3) 45% 55%, transparent 55%) 0 0 / 10px 10px, #f0cc94; }
+[data-ds-theme="scoop"] .ds-progress__bar { background: radial-gradient(circle at 100% 50%, var(--_tone) 0 7px, transparent 7.5px) 100% 0 / 14px 100% no-repeat, linear-gradient(90deg, #f8b4c8 0 33%, #b8dcae 33% 66%, #a8e2d8 66%); border-radius: 999px; }
+[data-ds-theme="scoop"] .ds-badge { border-radius: 999px; }

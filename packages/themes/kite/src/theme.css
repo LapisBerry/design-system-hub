@@ -1,0 +1,12 @@
+/* Kite personality: kite festival: diamond sails, ribbon tails, wind-blown string. */
+
+[data-ds-theme="kite"] .ds-card[data-variant="elevated"] { position: relative; margin-bottom: 22px; }
+[data-ds-theme="kite"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; left: 30px; top: 100%; width: 90px; height: 22px; background: conic-gradient(from 45deg at 50% 50%, #f2c230 0 25%, transparent 0 50%, #f2c230 0 75%, transparent 0) 0 50% / 18px 12px repeat-x, linear-gradient(#475a6a 0 0) 0 50% / 100% 1px no-repeat; transform: rotate(18deg); transform-origin: 0 0; }
+[data-ds-theme="kite"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 40px 14px at 25% 30%, rgba(255, 255, 255, 0.9) 92%, transparent), radial-gradient(ellipse 30px 12px at 32% 24%, rgba(255, 255, 255, 0.9) 92%, transparent), radial-gradient(ellipse 50px 14px at 75% 70%, rgba(255, 255, 255, 0.9) 92%, transparent), linear-gradient(180deg, #a8d4f2, #d8ecfa); }
+[data-ds-theme="kite"] .ds-avatar { border-radius: 0; clip-path: polygon(50% 0, 100% 40%, 50% 100%, 0 40%); background: linear-gradient(90deg, transparent calc(50% - 1px), rgba(0, 0, 0, 0.35) 0 calc(50% + 1px), transparent 0), linear-gradient(transparent calc(40% - 1px), rgba(0, 0, 0, 0.35) 0 calc(40% + 1px), transparent 0), conic-gradient(from -45deg at 50% 40%, #c22a2a 0 90deg, #f2c230 0 180deg, #1f62a8 0 270deg, #2f7a3a 0); color: #fff; }
+[data-ds-theme="kite"] .ds-button[data-variant="solid"] { outline: 1px dashed rgba(255, 255, 255, 0.5); outline-offset: -4px; }
+[data-ds-theme="kite"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="kite"] .ds-divider { border: 0; height: 14px; background: radial-gradient(circle, #475a6a 0 2px, transparent 2.5px) 0 50% / 60px 14px repeat-x, radial-gradient(ellipse 50% 6px at 50% 50%, transparent 92%, #475a6a 96%, transparent) 0 0 / 120px 14px repeat-x; }
+[data-ds-theme="kite"] .ds-progress { height: 10px; background: linear-gradient(#475a6a 0 0) 0 50% / 100% 1px no-repeat, var(--ds-color-surface-alt); }
+[data-ds-theme="kite"] .ds-progress__bar { background: conic-gradient(from 45deg at calc(100% - 6px) 50%, var(--_tone) 0 25%, transparent 0 50%, var(--_tone) 0 75%, transparent 0) 100% 50% / 12px 10px no-repeat, linear-gradient(var(--_tone) 0 0) 0 50% / 100% 2px no-repeat; }
+[data-ds-theme="kite"] .ds-heading[data-size="6"], [data-ds-theme="kite"] .ds-heading[data-size="5"] { color: var(--ds-color-accent); }

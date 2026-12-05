@@ -1,0 +1,10 @@
+/* Nacre personality: mother-of-pearl: iridescent shell sheen, abalone swirls, inlay. */
+
+[data-ds-theme="nacre"] .ds-card[data-variant="elevated"] { background: linear-gradient(120deg, rgba(255, 190, 210, 0.22), rgba(190, 240, 220, 0.2) 40%, rgba(180, 210, 255, 0.22) 70%, rgba(240, 210, 255, 0.18)), var(--ds-color-surface); border: 1px solid color-mix(in srgb, var(--ds-color-border) 70%, #fff); }
+[data-ds-theme="nacre"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse at 20% 30%, rgba(46, 140, 150, 0.25), transparent 50%), radial-gradient(ellipse at 80% 70%, rgba(80, 90, 200, 0.18), transparent 50%), radial-gradient(ellipse at 60% 20%, rgba(220, 120, 160, 0.15), transparent 45%), var(--ds-color-surface-alt); }
+[data-ds-theme="nacre"] .ds-avatar { background: radial-gradient(circle at 34% 30%, #ffffff 0 10%, transparent 30%), radial-gradient(circle at 50% 50%, #f8f4f2, #e6dcdc 60%, #c8bec6); color: #22252e; box-shadow: 0 3px 8px rgba(34, 37, 46, 0.2); }
+[data-ds-theme="nacre"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 1px #d8dce4, inset 0 1px 0 rgba(255, 255, 255, 0.4); background: linear-gradient(120deg, rgba(255, 255, 255, 0.12), transparent 50%), var(--ds-color-primary); }
+[data-ds-theme="nacre"] .ds-badge { border-radius: 999px 999px 999px 4px; }
+[data-ds-theme="nacre"] .ds-divider { border: 0; height: 6px; background: radial-gradient(circle at 40% 35%, #ffffff 0 0.8px, #e8e0e4 1.5px, #b8b0ba 3px, transparent 3.2px) 0 0 / 8px 6px repeat-x; }
+[data-ds-theme="nacre"] .ds-progress__bar { background: linear-gradient(90deg, #f4b6c8, #b8ecd8, #b6c8f4, #e4c0f4); }
+[data-ds-theme="nacre"] .ds-heading[data-size="6"], [data-ds-theme="nacre"] .ds-heading[data-size="5"], [data-ds-theme="nacre"] .ds-heading[data-size="4"] { font-weight: 400; }

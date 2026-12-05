@@ -1,0 +1,13 @@
+/* Sneaker personality: sneaker culture: chunky midsoles, flat laces, shoebox lids. */
+
+[data-ds-theme="sneaker"] .ds-card[data-variant="elevated"] { border-bottom: 0; box-shadow: 0 14px 0 -4px #f2f2f2, 0 14px 0 -2px var(--ds-color-border), 0 20px 0 -4px #d12a1f, var(--ds-shadow-md); margin-bottom: 20px; }
+[data-ds-theme="sneaker"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, color-mix(in srgb, var(--ds-color-text) 22%, transparent) 0 1.5px, transparent 2px) 0 0 / 10px 10px, var(--ds-color-surface-alt); }
+[data-ds-theme="sneaker"] .ds-avatar { background: radial-gradient(circle, var(--ds-color-bg) 0 30%, #9e9e9e 32% 40%, transparent 42%), var(--ds-color-text); color: transparent; }
+[data-ds-theme="sneaker"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="sneaker"] .ds-button { font-family: var(--ds-font-display); text-transform: uppercase; letter-spacing: 0.04em; font-style: italic; box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.22); }
+[data-ds-theme="sneaker"] .ds-button[data-variant="solid"][data-tone="primary"] { background-image: linear-gradient(transparent calc(100% - 4px), #d4ff3a 0); }
+[data-ds-theme="sneaker"] .ds-badge { border-radius: 3px; font-family: var(--ds-font-display); font-style: italic; }
+[data-ds-theme="sneaker"] .ds-divider { border: 0; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #5a5a5a 0 14px, transparent 14px) 0 0 / 100% 6px no-repeat, linear-gradient(90deg, transparent calc(100% - 14px), #5a5a5a 0), repeating-linear-gradient(90deg, var(--ds-color-text) 0 10px, color-mix(in srgb, var(--ds-color-text) 80%, #fff) 10px 12px); }
+[data-ds-theme="sneaker"] .ds-heading { font-style: italic; text-transform: uppercase; }
+[data-ds-theme="sneaker"] .ds-progress { height: 8px; }
+[data-ds-theme="sneaker"] .ds-progress__bar { background: repeating-linear-gradient(90deg, var(--_tone) 0 10px, color-mix(in srgb, var(--_tone) 75%, #fff) 10px 12px); }

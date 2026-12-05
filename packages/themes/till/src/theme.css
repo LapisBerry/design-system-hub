@@ -1,0 +1,11 @@
+/* Till personality: antique cash register: brass scrollwork, pop-up number flags, round keys. */
+
+[data-ds-theme="till"] .ds-card[data-variant="elevated"] { border: 4px solid #c39a3e; border-bottom: 10px solid #e8e4dc; box-shadow: inset 0 0 0 1px #8a6a1e, 0 0 0 1px #8a6a1e, 0 8px 18px rgba(36, 28, 16, 0.18); background: radial-gradient(circle at 0 0, rgba(195, 154, 62, 0.3) 0 14px, transparent 15px), radial-gradient(circle at 100% 0, rgba(195, 154, 62, 0.3) 0 14px, transparent 15px), var(--ds-color-surface); }
+[data-ds-theme="till"] .ds-card[data-variant="filled"] { background: linear-gradient(160deg, rgba(255, 255, 255, 0.55), transparent 40%), var(--ds-color-surface-alt); box-shadow: inset 0 0 0 3px #c39a3e; }
+[data-ds-theme="till"] .ds-avatar { background: radial-gradient(circle, #fcf9f0 0 58%, #241c10 60% 66%, #d2d2d6 68% 80%, #8a8690 82%); color: #241c10; font-weight: 700; }
+[data-ds-theme="till"] .ds-button[data-variant="solid"] { box-shadow: 0 4px 0 #3a2808; transform: translateY(-2px); }
+[data-ds-theme="till"] .ds-button[data-variant="solid"]:active { box-shadow: 0 1px 0 #3a2808; transform: translateY(1px); }
+[data-ds-theme="till"] .ds-badge { background: #fcf9f0 !important; color: var(--ds-color-primary) !important; border: 1.5px solid #241c10; border-radius: 2px 2px 0 0; font-family: var(--ds-font-display); }
+[data-ds-theme="till"] .ds-divider { border: 0; height: 6px; background: linear-gradient(180deg, #e6c870, #a8822e); border-radius: 3px; }
+[data-ds-theme="till"] .ds-heading { color: var(--ds-color-primary); }
+[data-ds-theme="till"] .ds-heading[data-size="3"], [data-ds-theme="till"] .ds-heading[data-size="2"], [data-ds-theme="till"] .ds-heading[data-size="1"] { color: var(--ds-color-text); }

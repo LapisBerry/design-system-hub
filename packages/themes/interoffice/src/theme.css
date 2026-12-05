@@ -1,0 +1,12 @@
+/* Interoffice personality: interoffice mail: string-tie envelopes, crossed-out routing grids. */
+
+[data-ds-theme="interoffice"] .ds-card[data-variant="elevated"] { position: relative; background: linear-gradient(transparent 46%, rgba(168, 37, 30, 0.6) 46% calc(46% + 1.5px), transparent 0) 0 0 / 60% 22px, repeating-linear-gradient(transparent 0 21px, rgba(34, 30, 24, 0.22) 21px 22px), linear-gradient(90deg, transparent 60%, rgba(34, 30, 24, 0.22) 60% calc(60% + 1px), transparent 0), #ecd9a8; --ds-color-text: #221e18; --ds-color-text-muted: #4f4636; color: var(--ds-color-text); }
+[data-ds-theme="interoffice"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: 10px; right: 14px; width: 18px; height: 18px; border-radius: 50%; background: radial-gradient(circle, #a8251e 0 2px, #c9b48a 2.5px); box-shadow: 0 0 0 1px #8a7650, -22px 16px 0 -8px #a8251e; }
+[data-ds-theme="interoffice"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, var(--ds-color-bg) 0 5px, rgba(0, 0, 0, 0.12) 5.5px 6px, transparent 6.5px) 14px 14px / 40px 40px, #ecd9a8; }
+[data-ds-theme="interoffice"] .ds-avatar { background: radial-gradient(circle, #8a7650 0 8%, transparent 9%), repeating-radial-gradient(circle, transparent 0 4px, rgba(168, 37, 30, 0.7) 4.5px 5px), #c9b48a; color: #221e18; box-shadow: 0 0 0 1px #8a7650; font-family: var(--ds-font-mono); }
+[data-ds-theme="interoffice"] .ds-button[data-variant="outline"] { border-style: double; border-width: 3px; transform: rotate(-1deg); text-transform: uppercase; letter-spacing: 0.14em; }
+[data-ds-theme="interoffice"] .ds-badge { border-radius: 0; font-family: var(--ds-font-display); }
+[data-ds-theme="interoffice"] .ds-divider { border: 0; height: 12px; background: linear-gradient(transparent 45%, rgba(168, 37, 30, 0.7) 45% 60%, transparent 60%) 0 0 / 40% 100% no-repeat, linear-gradient(#d6c8a8 0 0) 0 50% / 100% 1px no-repeat; }
+[data-ds-theme="interoffice"] .ds-progress { height: 10px; border-radius: 0; background: repeating-linear-gradient(90deg, #d6c8a8 0 1px, transparent 1px 20%), var(--ds-color-surface-alt); }
+[data-ds-theme="interoffice"] .ds-progress__bar { border-radius: 0; }
+[data-ds-theme="interoffice"] .ds-heading { font-family: var(--ds-font-display); text-transform: uppercase; letter-spacing: 0.02em; }

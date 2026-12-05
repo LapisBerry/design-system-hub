@@ -1,0 +1,15 @@
+/* Boba personality: bubble tea: tapioca pearls, sealed cup film, fat straws. */
+
+[data-ds-theme="boba"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 10px); padding-bottom: calc(var(--ds-space-5) + 20px); border-radius: 8px 8px 22px 22px; background: radial-gradient(circle, #2b1a14 0 5px, transparent 5.5px) 0 100% / 13px 14px repeat-x, radial-gradient(circle, #3a241a 0 5px, transparent 5.5px) 6px calc(100% - 8px) / 13px 14px repeat-x, repeating-linear-gradient(45deg, rgba(106, 63, 138, 0.18) 0 4px, transparent 4px 8px) 0 0 / 100% 10px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="boba"] .ds-card[data-variant="filled"] { background: linear-gradient(rgba(255, 255, 255, 0.35) 0 0) 20% 30% / 14px 14px no-repeat, linear-gradient(rgba(255, 255, 255, 0.35) 0 0) 70% 60% / 12px 12px no-repeat, linear-gradient(rgba(255, 255, 255, 0.35) 0 0) 45% 80% / 10px 10px no-repeat, #d8b894; color: #2c2124; }
+[data-ds-theme="boba"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="boba"] .ds-avatar { background: linear-gradient(105deg, transparent 38%, #6a3f8a 38% 62%, transparent 62%), repeating-linear-gradient(45deg, rgba(106, 63, 138, 0.15) 0 3px, transparent 3px 6px), #fffbf6; color: transparent; box-shadow: 0 0 0 2px #e2d2c0; }
+[data-ds-theme="boba"] .ds-avatar:nth-child(2n) { background: linear-gradient(75deg, transparent 38%, #7a4a22 38% 62%, transparent 62%), repeating-linear-gradient(45deg, rgba(122, 74, 34, 0.15) 0 3px, transparent 3px 6px), #fffbf6; }
+[data-ds-theme="boba"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="boba"] .ds-button { border-radius: 999px; }
+[data-ds-theme="boba"] .ds-button[data-variant="solid"] { box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.18); }
+[data-ds-theme="boba"] .ds-button:active { transform: scale(0.94, 0.9); }
+[data-ds-theme="boba"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="boba"] .ds-divider { border: 0; height: 12px; background: radial-gradient(circle at 40% 40%, #6a4a3a 0 1.5px, #2b1a14 2.5px 5px, transparent 5.5px) 0 50% / 14px 12px repeat-x; }
+[data-ds-theme="boba"] .ds-progress { height: 14px; background: radial-gradient(circle, #3a241a 0 4px, transparent 4.5px) 0 50% / 12px 14px repeat-x, var(--ds-color-surface-alt); }
+[data-ds-theme="boba"] .ds-progress__bar { background: radial-gradient(circle, #2b1a14 0 4px, transparent 4.5px) 0 50% / 12px 14px repeat-x, color-mix(in srgb, var(--_tone) 55%, #d8b894); }

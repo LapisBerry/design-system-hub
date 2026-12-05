@@ -1,0 +1,14 @@
+/* Ikat personality: ikat weaving: feathered diamonds, blurred edges, resist-dyed threads. */
+
+[data-ds-theme="ikat"] { --ik-dia: conic-gradient(from 45deg at 50% 50%, var(--ds-color-primary) 0 25%, transparent 0 50%, var(--ds-color-primary) 0 75%, transparent 0) 0 0 / 24px 24px; }
+[data-ds-theme="ikat"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-5) + 18px); }
+[data-ds-theme="ikat"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 18px; background: linear-gradient(45deg, transparent 30%, #e0a530 30% 70%, transparent 70%) 0 0 / 18px 18px, linear-gradient(-45deg, transparent 30%, var(--ds-color-primary) 30% 70%, transparent 70%) 0 0 / 18px 18px; filter: blur(1.2px); opacity: 0.85; border-radius: inherit; }
+[data-ds-theme="ikat"] .ds-card[data-variant="filled"] { background: linear-gradient(135deg, transparent 40%, color-mix(in srgb, var(--ds-color-accent) 30%, transparent) 40% 60%, transparent 60%) 0 0 / 22px 22px, linear-gradient(45deg, transparent 40%, color-mix(in srgb, var(--ds-color-accent) 30%, transparent) 40% 60%, transparent 60%) 0 0 / 22px 22px, var(--ds-color-surface-alt); }
+[data-ds-theme="ikat"] .ds-avatar { border-radius: 4px; transform: rotate(45deg) scale(0.82); background: radial-gradient(circle, #e0a530 0 28%, var(--ds-color-primary) 44% 64%, var(--ds-color-accent) 80%); color: #fff; box-shadow: 0 0 3px 1px color-mix(in srgb, var(--ds-color-accent) 50%, transparent); }
+[data-ds-theme="ikat"] .ds-avatar > * { transform: rotate(-45deg); }
+[data-ds-theme="ikat"] .ds-divider { border: 0; height: 10px; background: linear-gradient(135deg, transparent 0 50%, var(--ds-color-primary) 50% 75%, transparent 75%) 0 0 / 12px 10px repeat-x, linear-gradient(45deg, transparent 0 50%, var(--ds-color-primary) 50% 75%, transparent 75%) 0 0 / 12px 10px repeat-x; filter: blur(0.8px); opacity: 0.75; }
+[data-ds-theme="ikat"] .ds-button[data-variant="solid"] { background-image: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.1) 0 1px, transparent 1px 3px); }
+[data-ds-theme="ikat"] .ds-progress { border-radius: 0; height: 8px; }
+[data-ds-theme="ikat"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, transparent 0 80%, color-mix(in srgb, var(--_tone) 40%, transparent)) 0 0 / 14px 100%, var(--_tone); }
+[data-ds-theme="ikat"] .ds-heading[data-size="6"], [data-ds-theme="ikat"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+[data-ds-theme="ikat"] .ds-badge { border-radius: 2px; }

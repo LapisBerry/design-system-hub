@@ -1,0 +1,14 @@
+/* Otomi personality: otomi embroidery: single-colour satin-stitch birds and blooms. */
+
+[data-ds-theme="otomi"] { --ot-thread: var(--ds-color-primary); }
+[data-ds-theme="otomi"] .ds-card[data-variant="elevated"] { border: 0; padding: calc(var(--ds-space-5) + 8px); background: repeating-linear-gradient(45deg, var(--ot-thread) 0 2px, transparent 2px 5px) 0 0 / 100% 8px no-repeat, repeating-linear-gradient(-45deg, var(--ot-thread) 0 2px, transparent 2px 5px) 0 100% / 100% 8px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="otomi"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, var(--ot-thread) 0 3px, transparent 3.5px) 0 0 / 28px 28px, radial-gradient(ellipse 7px 3px, color-mix(in srgb, var(--ot-thread) 55%, transparent) 98%, transparent) 14px 14px / 28px 28px, var(--ds-color-surface-alt); }
+[data-ds-theme="otomi"] .ds-avatar { background: repeating-conic-gradient(#b0136d 0 18deg, #d23a8c 18deg 36deg); color: #fff; font-family: var(--ds-font-display); box-shadow: inset 0 0 0 3px #fff; }
+[data-ds-theme="otomi"] .ds-avatar:nth-child(4n+2) { background: repeating-conic-gradient(#1f54c2 0 18deg, #3f74e2 18deg 36deg); }
+[data-ds-theme="otomi"] .ds-avatar:nth-child(4n+3) { background: repeating-conic-gradient(#127a52 0 18deg, #2b9a6e 18deg 36deg); }
+[data-ds-theme="otomi"] .ds-avatar:nth-child(4n) { background: repeating-conic-gradient(#c2410c 0 18deg, #e0602a 18deg 36deg); }
+[data-ds-theme="otomi"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 6px 3px at 50% 30%, var(--ds-color-accent) 98%, transparent) 0 0 / 16px 10px repeat-x, radial-gradient(ellipse 6px 3px at 50% 70%, var(--ds-color-primary) 98%, transparent) 8px 0 / 16px 10px repeat-x; }
+[data-ds-theme="otomi"] .ds-button[data-variant="solid"] { background-image: repeating-linear-gradient(80deg, rgba(255, 255, 255, 0.14) 0 2px, transparent 2px 4px); }
+[data-ds-theme="otomi"] .ds-badge { background-image: repeating-linear-gradient(80deg, rgba(255, 255, 255, 0.18) 0 1px, transparent 1px 3px); }
+[data-ds-theme="otomi"] .ds-progress { height: 10px; }
+[data-ds-theme="otomi"] .ds-progress__bar { background: repeating-linear-gradient(80deg, rgba(255, 255, 255, 0.2) 0 2px, transparent 2px 4px), var(--_tone); }

@@ -1,0 +1,13 @@
+/* Hanafuda personality: hanafuda flower cards: bold flat flora, red backs, poetry ribbons. */
+
+[data-ds-theme="hanafuda"] .ds-card[data-variant="elevated"] { position: relative; border: 1.5px solid #1a1614; background: radial-gradient(circle at calc(100% - 34px) calc(100% - 46px), #e8a8b0 0 6px, transparent 6.5px), radial-gradient(circle at calc(100% - 22px) calc(100% - 34px), #e8a8b0 0 5px, transparent 5.5px), radial-gradient(circle at calc(100% - 46px) calc(100% - 32px), #e8a8b0 0 5px, transparent 5.5px), linear-gradient(-35deg, transparent 0 calc(50% - 1.5px), #1a1614 0 calc(50% + 1.5px), transparent 0) calc(100% - 10px) calc(100% - 10px) / 50px 50px no-repeat, var(--ds-color-surface); box-shadow: 3px 3px 0 #1a1614; }
+[data-ds-theme="hanafuda"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 50% 50%, rgba(0, 0, 0, 0.12) 0 1px, transparent 1.5px) 0 0 / 6px 6px, #8e1418; color: #fdfaf2; }
+[data-ds-theme="hanafuda"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="hanafuda"] .ds-avatar { background: radial-gradient(circle at 50% 60%, #fff6dc 0 40%, transparent 41%), #b81c22; color: #1a1614; box-shadow: 0 0 0 1.5px #1a1614; font-weight: 700; border-radius: 3px; }
+[data-ds-theme="hanafuda"] .ds-button { box-shadow: 2px 2px 0 #1a1614; }
+[data-ds-theme="hanafuda"] .ds-button[data-variant="outline"] { border-color: #1a1614; }
+[data-ds-theme="hanafuda"] .ds-badge { background: #b81c22 !important; color: #ffffff !important; border-radius: 1px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.35); }
+[data-ds-theme="hanafuda"] .ds-divider { border: 0; height: 10px; background: linear-gradient(60deg, transparent 45%, #1f5e34 45% 55%, transparent 55%) 0 0 / 10px 10px repeat-x, linear-gradient(-60deg, transparent 45%, #1f5e34 45% 55%, transparent 55%) 0 0 / 10px 10px repeat-x; }
+[data-ds-theme="hanafuda"] .ds-progress { height: 12px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--ds-color-surface-alt) 0 calc(8.33% - 2px), #1a1614 calc(8.33% - 2px) 8.33%); }
+[data-ds-theme="hanafuda"] .ds-progress__bar { background: repeating-linear-gradient(90deg, var(--_tone) 0 calc(100% / 12 - 2px), transparent 0 calc(100% / 12)); }
+[data-ds-theme="hanafuda"] .ds-heading[data-size="6"] { color: var(--ds-color-primary); }

@@ -1,0 +1,12 @@
+/* Bakery personality: artisan bakery: scored sourdough, floured linen, paper bags. */
+
+[data-ds-theme="bakery"] .ds-card[data-variant="elevated"] { position: relative; margin-top: 12px; border-radius: 0 0 var(--ds-radius-md) var(--ds-radius-md); background: repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.02) 0 1px, transparent 1px 5px), #d8b98a; --ds-color-text: #2b2117; --ds-color-text-muted: #4f3f2c; --ds-color-surface: #fffaf1; --ds-color-border: #b8955e; color: var(--ds-color-text); }
+[data-ds-theme="bakery"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; background: linear-gradient(135deg, transparent 6px, #c9a774 0) 0 0 / 12px 12px repeat-x; }
+[data-ds-theme="bakery"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(255, 255, 255, 0.75) 0 1px, transparent 1.5px) 0 0 / 7px 9px, radial-gradient(circle, rgba(255, 255, 255, 0.5) 0 1.5px, transparent 2px) 3px 4px / 11px 13px, repeating-linear-gradient(90deg, rgba(0, 0, 0, 0.03) 0 2px, transparent 2px 4px), var(--ds-color-surface-alt); }
+[data-ds-theme="bakery"] .ds-avatar { background: linear-gradient(45deg, transparent calc(50% - 1.5px), #f2e2c2 0 calc(50% + 1.5px), transparent 0), linear-gradient(-45deg, transparent calc(50% - 1.5px), #f2e2c2 0 calc(50% + 1.5px), transparent 0), radial-gradient(circle at 40% 35%, #d89a5a, #8a5426 70%, #5a3416); color: transparent; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.25); }
+[data-ds-theme="bakery"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="bakery"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--_tone) 60%, #000), inset 0 4px 6px rgba(255, 255, 255, 0.15); }
+[data-ds-theme="bakery"] .ds-badge { border-radius: 3px 10px 10px 3px; background-image: radial-gradient(circle at 6px 50%, var(--ds-color-surface) 0 2px, transparent 2.5px); padding-left: 14px; }
+[data-ds-theme="bakery"] .ds-divider { border: 0; height: 12px; border-radius: 6px; background: linear-gradient(110deg, transparent 40%, #f2e2c2 40% 60%, transparent 60%) 0 0 / 30px 12px repeat-x, linear-gradient(#c88a4a, #a8693a); }
+[data-ds-theme="bakery"] .ds-progress { height: 12px; }
+[data-ds-theme="bakery"] .ds-progress__bar { border-radius: 999px 40% 40% 999px; }

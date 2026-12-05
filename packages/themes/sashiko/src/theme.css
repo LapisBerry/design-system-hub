@@ -1,0 +1,14 @@
+/* Sashiko personality: sashiko mending: indigo cloth, white running stitches. */
+
+[data-ds-theme="sashiko"] { background-image: repeating-linear-gradient(45deg, transparent 0 15px, color-mix(in srgb, var(--ds-color-primary) 7%, transparent) 15px 16px), repeating-linear-gradient(-45deg, transparent 0 15px, color-mix(in srgb, var(--ds-color-primary) 7%, transparent) 15px 16px); }
+[data-ds-theme="sashiko"] .ds-card[data-variant="elevated"] { outline: 2px dashed color-mix(in srgb, var(--ds-color-primary) 55%, transparent); outline-offset: -8px; }
+[data-ds-theme="sashiko"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(90deg, transparent 0 9px, var(--ds-color-primary) 9px 13px), repeating-linear-gradient(0deg, transparent 0 12px, color-mix(in srgb, var(--ds-color-on-primary) 55%, transparent) 12px 14px), var(--ds-color-primary); color: var(--ds-color-on-primary); }
+[data-ds-theme="sashiko"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="sashiko"] .ds-button[data-variant="solid"] { outline: 1.5px dashed color-mix(in srgb, var(--_on) 75%, transparent); outline-offset: -5px; }
+[data-ds-theme="sashiko"] .ds-avatar { background: var(--ds-color-primary); color: var(--ds-color-on-primary); outline: 2px dashed var(--ds-color-primary); outline-offset: 3px; }
+[data-ds-theme="sashiko"] .ds-divider { border: 0; height: 2px; background: repeating-linear-gradient(90deg, var(--ds-color-primary) 0 10px, transparent 10px 15px); }
+[data-ds-theme="sashiko"] .ds-progress { height: 6px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--ds-color-border) 0 10px, transparent 10px 15px); }
+[data-ds-theme="sashiko"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(90deg, var(--_tone) 0 10px, transparent 10px 15px); }
+[data-ds-theme="sashiko"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 2px; background: repeating-linear-gradient(90deg, var(--ds-color-accent) 0 6px, transparent 6px 9px); }
+[data-ds-theme="sashiko"] .ds-input, [data-ds-theme="sashiko"] .ds-select__control, [data-ds-theme="sashiko"] .ds-textarea { border-style: dashed; }
+[data-ds-theme="sashiko"] .ds-badge { outline: 1px dashed currentColor; outline-offset: -3px; }

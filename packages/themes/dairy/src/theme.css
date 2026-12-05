@@ -1,0 +1,13 @@
+/* Dairy personality: creamery: cow spots, glass milk bottles, foil caps. */
+
+[data-ds-theme="dairy"] .ds-card[data-variant="elevated"] { border-radius: 36px 36px 18px 18px; padding-top: calc(var(--ds-space-5) + 12px); background: linear-gradient(var(--ds-color-primary) 0 0) 50% 0 / 40% 10px no-repeat, linear-gradient(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.9)) 0 0 / 100% 22px no-repeat, var(--ds-color-surface); box-shadow: inset 6px 0 10px -6px rgba(29, 79, 140, 0.15), inset -6px 0 10px -6px rgba(29, 79, 140, 0.15), var(--ds-shadow-md); }
+[data-ds-theme="dairy"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 26px 18px at 20% 30%, #1d1d1d 92%, transparent), radial-gradient(ellipse 18px 26px at 70% 22%, #1d1d1d 92%, transparent), radial-gradient(ellipse 30px 16px at 60% 80%, #1d1d1d 92%, transparent), radial-gradient(ellipse 12px 10px at 12% 78%, #1d1d1d 92%, transparent), #ffffff; }
+[data-ds-theme="dairy"] .ds-card[data-variant="filled"] > * { background: rgba(255, 255, 255, 0.92); border-radius: 8px; }
+[data-ds-theme="dairy"] .ds-avatar { background: repeating-conic-gradient(rgba(255, 255, 255, 0.25) 0 6deg, transparent 6deg 12deg), radial-gradient(circle at 35% 30%, #7fb0ec, #1d4f8c 70%); color: #fff; box-shadow: 0 0 0 2px #c9d6e2; }
+[data-ds-theme="dairy"] .ds-avatar:nth-child(2n) { background: repeating-conic-gradient(rgba(255, 255, 255, 0.25) 0 6deg, transparent 6deg 12deg), radial-gradient(circle at 35% 30%, #8fd39a, #2f7a3a 70%); }
+[data-ds-theme="dairy"] .ds-button[data-variant="solid"] { background-image: linear-gradient(rgba(255, 255, 255, 0.28) 0 30%, transparent 30%); }
+[data-ds-theme="dairy"] .ds-badge { border-radius: 6px 6px 10px 10px; }
+[data-ds-theme="dairy"] .ds-divider { border: 0; height: 14px; background: radial-gradient(ellipse 5px 7px at 50% 60%, #dbe5ec 92%, transparent) 0 0 / 16px 14px repeat-x, linear-gradient(90deg, transparent 5px, var(--ds-color-primary) 5px 11px, transparent 11px) 0 0 / 16px 3px repeat-x; }
+[data-ds-theme="dairy"] .ds-progress { height: 14px; background: var(--ds-color-surface-alt); box-shadow: inset 0 0 0 1px var(--ds-color-border); }
+[data-ds-theme="dairy"] .ds-progress__bar { background: linear-gradient(90deg, #ffffff 0 calc(100% - 4px), #f3e3b0 0); box-shadow: inset 0 0 0 1px var(--ds-color-border); }
+[data-ds-theme="dairy"] .ds-heading[data-size="6"], [data-ds-theme="dairy"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }

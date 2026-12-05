@@ -1,0 +1,12 @@
+/* Coupon personality: clip-out coupons: dashed cut lines, scissors, big red savings. */
+
+[data-ds-theme="coupon"] .ds-card[data-variant="elevated"] { position: relative; border: 2.5px dashed var(--ds-color-text); background: var(--ds-color-surface); box-shadow: 0 0 0 6px var(--ds-color-surface), 0 0 0 7px var(--ds-color-border); }
+[data-ds-theme="coupon"] .ds-card[data-variant="elevated"]::before { content: "\2702"; position: absolute; top: -13px; left: 22px; padding: 0 4px; background: var(--ds-color-bg); color: var(--ds-color-text); font-size: 18px; line-height: 1; }
+[data-ds-theme="coupon"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(30, 26, 20, 0.08) 1px, transparent 1.4px) 0 0 / 5px 5px, var(--ds-color-surface-alt); }
+[data-ds-theme="coupon"] .ds-avatar { background: var(--ds-color-warning); color: #ffffff; clip-path: polygon(50% 0, 61% 12%, 77% 6%, 80% 22%, 96% 26%, 89% 41%, 100% 54%, 87% 64%, 92% 80%, 76% 82%, 70% 98%, 56% 89%, 44% 100%, 34% 88%, 18% 95%, 15% 79%, 0 74%, 8% 60%, 0 46%, 12% 36%, 6% 20%, 22% 16%, 26% 0, 40% 10%); font-family: var(--ds-font-display); border-radius: 0; }
+[data-ds-theme="coupon"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 3px var(--ds-color-primary), inset 0 0 0 4.5px rgba(255, 255, 255, 0.0); outline: 1.5px dashed rgba(255, 255, 255, 0.7); outline-offset: -5px; }
+[data-ds-theme="coupon"] .ds-badge { background: var(--ds-color-primary) !important; color: #ffffff !important; transform: rotate(-4deg); border-radius: 3px; }
+[data-ds-theme="coupon"] .ds-divider { border: 0; height: 0; border-top: 2.5px dashed var(--ds-color-text-muted); }
+[data-ds-theme="coupon"] .ds-progress { height: 10px; border: 2px dashed var(--ds-color-text-muted); background: transparent; }
+[data-ds-theme="coupon"] .ds-heading { color: var(--ds-color-primary); }
+[data-ds-theme="coupon"] .ds-heading[data-size="3"], [data-ds-theme="coupon"] .ds-heading[data-size="2"], [data-ds-theme="coupon"] .ds-heading[data-size="1"] { color: var(--ds-color-text); }

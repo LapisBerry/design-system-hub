@@ -1,0 +1,15 @@
+/* Bebop personality: jazz record sleeves: bold colour blocks, tall condensed type, offset shapes. */
+
+[data-ds-theme="bebop"] .ds-heading { text-transform: uppercase; line-height: 0.92; }
+[data-ds-theme="bebop"] .ds-heading[data-size="6"], [data-ds-theme="bebop"] .ds-heading[data-size="5"] { font-size: calc(var(--ds-text-6) * 1.4); color: var(--ds-color-primary); }
+[data-ds-theme="bebop"] .ds-heading:hover { transform: rotate(-2deg); transition: transform var(--ds-duration-base) var(--ds-easing); }
+[data-ds-theme="bebop"] .ds-card[data-variant="elevated"] { border: 0; box-shadow: 14px -10px 0 0 #e0a82a, 14px -10px 0 2px #111; outline: 2px solid #111; }
+[data-ds-theme="bebop"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(17, 17, 17, 0.55) 0 1.4px, transparent 1.8px) 0 0 / 5px 5px, linear-gradient(135deg, #1d48a8 0 50%, #2f62c8 50%); color: #ffffff; }
+[data-ds-theme="bebop"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="bebop"] .ds-avatar { background: radial-gradient(circle at 70% 60%, #b8401e 0 46%, transparent 47%), #e0a82a; color: #111; border-radius: 999px; }
+[data-ds-theme="bebop"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle at 30% 40%, #1d48a8 0 46%, transparent 47%), #e8e2d4; }
+[data-ds-theme="bebop"] .ds-button { border-radius: 0; text-transform: uppercase; letter-spacing: 0.14em; }
+[data-ds-theme="bebop"] .ds-badge { border-radius: 0; font-variant-numeric: tabular-nums; letter-spacing: 0.1em; }
+[data-ds-theme="bebop"] .ds-divider { border: 0; height: 10px; background: linear-gradient(var(--ds-color-primary) 0 0) 0 0 / 100% 6px no-repeat, linear-gradient(var(--ds-color-primary) 0 0) 0 8px / 100% 2px no-repeat; }
+[data-ds-theme="bebop"] .ds-progress { height: 10px; border-radius: 0; }
+[data-ds-theme="bebop"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, #1d48a8 0 33%, #e0a82a 33% 66%, #b8401e 66%); }

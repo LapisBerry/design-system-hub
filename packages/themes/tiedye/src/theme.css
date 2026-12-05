@@ -1,0 +1,13 @@
+/* Tie-Dye personality: tie-dye: spiral rainbow bursts, crinkled folds, soft bleeding colour. */
+
+[data-ds-theme="tiedye"] { --td-spiral: conic-gradient(from 0deg, #e83fa5, #f7c63b, #7bd34a, #3fa7e8, #8e4fe0, #e83fa5); }
+[data-ds-theme="tiedye"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at 0 100%, rgba(232, 63, 165, 0.25), rgba(247, 198, 59, 0.18) 25%, rgba(123, 211, 74, 0.12) 40%, transparent 55%), var(--ds-color-surface); }
+[data-ds-theme="tiedye"] .ds-card[data-variant="filled"] { background: repeating-conic-gradient(from 10deg at 30% 40%, rgba(232, 63, 165, 0.18) 0 20deg, rgba(63, 167, 232, 0.16) 20deg 40deg, rgba(247, 198, 59, 0.18) 40deg 60deg), var(--ds-color-surface-alt); }
+[data-ds-theme="tiedye"] .ds-avatar { background: radial-gradient(circle, rgba(255, 255, 255, 0.85) 0 20%, transparent 46%), var(--td-spiral); color: #2a1f33; }
+[data-ds-theme="tiedye"] .ds-button[data-variant="outline"]:hover, [data-ds-theme="tiedye"] .ds-button[data-variant="ghost"]:hover { background: radial-gradient(circle at 30% 50%, rgba(232, 63, 165, 0.18), rgba(63, 167, 232, 0.14) 60%, transparent); }
+[data-ds-theme="tiedye"] .ds-button[data-variant="solid"] { background-image: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.3), transparent 50%); }
+[data-ds-theme="tiedye"] .ds-divider { border: 0; height: 6px; border-radius: 3px; background: linear-gradient(90deg, #e83fa5, #f7c63b, #7bd34a, #3fa7e8, #8e4fe0); filter: blur(1.5px); }
+[data-ds-theme="tiedye"] .ds-progress { height: 12px; }
+[data-ds-theme="tiedye"] .ds-progress__bar { background: linear-gradient(90deg, #e83fa5, #f7c63b, #7bd34a, #3fa7e8); }
+[data-ds-theme="tiedye"] .ds-heading[data-size="6"], [data-ds-theme="tiedye"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); text-shadow: 2px 2px 0 rgba(247, 198, 59, 0.6); }
+[data-ds-theme="tiedye"] .ds-spinner { border: 0; background: var(--td-spiral); -webkit-mask: radial-gradient(circle, transparent 0 40%, #000 42%); mask: radial-gradient(circle, transparent 0 40%, #000 42%); }

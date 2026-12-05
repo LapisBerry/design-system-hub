@@ -1,0 +1,9 @@
+/* Seersucker personality: seersucker summer: puckered blue-and-white stripes, straw, bow ties. */
+
+[data-ds-theme="seersucker"] .ds-card[data-variant="elevated"] { border-left: 10px solid transparent; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, repeating-linear-gradient(180deg, #7fa0cc 0 4px, #ffffff 4px 8px) border-box; box-shadow: 0 0 0 1px var(--ds-color-border), 0 6px 16px rgba(24, 35, 58, 0.08); }
+[data-ds-theme="seersucker"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(90deg, rgba(44, 90, 154, 0.16) 0 6px, transparent 6px 12px), repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.4) 0 1px, transparent 1px 3px), var(--ds-color-surface-alt); }
+[data-ds-theme="seersucker"] .ds-avatar { background: radial-gradient(circle, #e8cf8a 0 46%, transparent 47%), repeating-linear-gradient(90deg, #2c5a9a 0 3px, #ffffff 3px 6px) 0 50% / 100% 16% no-repeat, #d8b862; color: #18233a; box-shadow: 0 0 0 1px #a8883a; font-family: var(--ds-font-display); }
+[data-ds-theme="seersucker"] .ds-button[data-variant="solid"] { outline: 1px dashed rgba(255, 255, 255, 0.6); outline-offset: -4px; }
+[data-ds-theme="seersucker"] .ds-badge { clip-path: polygon(0 0, 50% 35%, 100% 0, 100% 100%, 50% 65%, 0 100%); padding-left: 12px; padding-right: 12px; border-radius: 0; }
+[data-ds-theme="seersucker"] .ds-divider { border: 0; height: 4px; background: repeating-linear-gradient(90deg, #2c5a9a 0 4px, #ffffff 4px 8px); box-shadow: 0 0 0 1px var(--ds-color-border); }
+[data-ds-theme="seersucker"] .ds-progress__bar { background: repeating-linear-gradient(90deg, var(--_tone) 0 4px, color-mix(in srgb, var(--_tone) 70%, #fff) 4px 8px); }

@@ -259,6 +259,134 @@ import { lift } from "@dsh/theme-lift";
 import { amphora } from "@dsh/theme-amphora";
 import { toile } from "@dsh/theme-toile";
 import { loom } from "@dsh/theme-loom";
+import { sashiko } from "@dsh/theme-sashiko";
+import { lace } from "@dsh/theme-lace";
+import { radar } from "@dsh/theme-radar";
+import { zest } from "@dsh/theme-zest";
+import { maki } from "@dsh/theme-maki";
+import { steamer } from "@dsh/theme-steamer";
+import { noren } from "@dsh/theme-noren";
+import { truckart } from "@dsh/theme-truckart";
+import { kolam } from "@dsh/theme-kolam";
+import { henna } from "@dsh/theme-henna";
+import { otomi } from "@dsh/theme-otomi";
+import { cell } from "@dsh/theme-cell";
+import { mount } from "@dsh/theme-mount";
+import { passport } from "@dsh/theme-passport";
+import { tintype } from "@dsh/theme-tintype";
+import { rubberhose } from "@dsh/theme-rubberhose";
+import { kawaii } from "@dsh/theme-kawaii";
+import { datamosh } from "@dsh/theme-datamosh";
+import { safari } from "@dsh/theme-safari";
+import { sakura } from "@dsh/theme-sakura";
+import { lantern } from "@dsh/theme-lantern";
+import { murano } from "@dsh/theme-murano";
+import { candle } from "@dsh/theme-candle";
+import { granny } from "@dsh/theme-granny";
+import { tiedye } from "@dsh/theme-tiedye";
+import { ikat } from "@dsh/theme-ikat";
+import { paisley } from "@dsh/theme-paisley";
+import { pinstripe } from "@dsh/theme-pinstripe";
+import { sneaker } from "@dsh/theme-sneaker";
+import { surf } from "@dsh/theme-surf";
+import { lucha } from "@dsh/theme-lucha";
+import { darts } from "@dsh/theme-darts";
+import { cue } from "@dsh/theme-cue";
+import { tennis } from "@dsh/theme-tennis";
+import { dugout } from "@dsh/theme-dugout";
+import { pitlane } from "@dsh/theme-pitlane";
+import { boulder } from "@dsh/theme-boulder";
+import { campfire } from "@dsh/theme-campfire";
+import { merit } from "@dsh/theme-merit";
+import { jetset } from "@dsh/theme-jetset";
+import { rarity } from "@dsh/theme-rarity";
+import { pocket } from "@dsh/theme-pocket";
+import { typebar } from "@dsh/theme-typebar";
+import { eyechart } from "@dsh/theme-eyechart";
+import { insecta } from "@dsh/theme-insecta";
+import { starchart } from "@dsh/theme-starchart";
+import { koi } from "@dsh/theme-koi";
+import { aviary } from "@dsh/theme-aviary";
+import { dairy } from "@dsh/theme-dairy";
+import { bakery } from "@dsh/theme-bakery";
+import { crema } from "@dsh/theme-crema";
+import { cellar } from "@dsh/theme-cellar";
+import { taproom } from "@dsh/theme-taproom";
+import { nutrition } from "@dsh/theme-nutrition";
+import { scoop } from "@dsh/theme-scoop";
+import { spice } from "@dsh/theme-spice";
+import { boba } from "@dsh/theme-boba";
+import { dancheong } from "@dsh/theme-dancheong";
+import { bojagi } from "@dsh/theme-bojagi";
+import { kranok } from "@dsh/theme-kranok";
+import { matryoshka } from "@dsh/theme-matryoshka";
+import { stela } from "@dsh/theme-stela";
+import { saucer } from "@dsh/theme-saucer";
+import { theorem } from "@dsh/theme-theorem";
+import { stomp } from "@dsh/theme-stomp";
+import { piano } from "@dsh/theme-piano";
+import { bebop } from "@dsh/theme-bebop";
+import { lofi } from "@dsh/theme-lofi";
+import { verdigris } from "@dsh/theme-verdigris";
+import { corten } from "@dsh/theme-corten";
+import { license } from "@dsh/theme-license";
+import { barber } from "@dsh/theme-barber";
+import { carpet } from "@dsh/theme-carpet";
+import { locker } from "@dsh/theme-locker";
+import { interoffice } from "@dsh/theme-interoffice";
+import { tearoff } from "@dsh/theme-tearoff";
+import { seeds } from "@dsh/theme-seeds";
+import { cubist } from "@dsh/theme-cubist";
+import { pointil } from "@dsh/theme-pointil";
+import { colorfield } from "@dsh/theme-colorfield";
+import { ditto } from "@dsh/theme-ditto";
+import { dos } from "@dsh/theme-dos";
+import { reactor } from "@dsh/theme-reactor";
+import { bourse } from "@dsh/theme-bourse";
+import { ballet } from "@dsh/theme-ballet";
+import { sauna } from "@dsh/theme-sauna";
+import { highway } from "@dsh/theme-highway";
+import { jali } from "@dsh/theme-jali";
+import { kite } from "@dsh/theme-kite";
+import { pinwheel } from "@dsh/theme-pinwheel";
+import { bracelet } from "@dsh/theme-bracelet";
+import { spooky } from "@dsh/theme-spooky";
+import { mardi } from "@dsh/theme-mardi";
+import { evidence } from "@dsh/theme-evidence";
+import { vault } from "@dsh/theme-vault";
+import { lexicon } from "@dsh/theme-lexicon";
+import { directory } from "@dsh/theme-directory";
+import { cheque } from "@dsh/theme-cheque";
+import { coupon } from "@dsh/theme-coupon";
+import { trunk } from "@dsh/theme-trunk";
+import { hotrod } from "@dsh/theme-hotrod";
+import { aida } from "@dsh/theme-aida";
+import { forge } from "@dsh/theme-forge";
+import { lavender } from "@dsh/theme-lavender";
+import { fromage } from "@dsh/theme-fromage";
+import { butcher } from "@dsh/theme-butcher";
+import { fossil } from "@dsh/theme-fossil";
+import { rococo } from "@dsh/theme-rococo";
+import { longshadow } from "@dsh/theme-longshadow";
+import { narrowboat } from "@dsh/theme-narrowboat";
+import { scrimshaw } from "@dsh/theme-scrimshaw";
+import { specials } from "@dsh/theme-specials";
+import { sliderule } from "@dsh/theme-sliderule";
+import { till } from "@dsh/theme-till";
+import { manhole } from "@dsh/theme-manhole";
+import { waffle } from "@dsh/theme-waffle";
+import { jelly } from "@dsh/theme-jelly";
+import { sequin } from "@dsh/theme-sequin";
+import { seersucker } from "@dsh/theme-seersucker";
+import { polka } from "@dsh/theme-polka";
+import { regatta } from "@dsh/theme-regatta";
+import { zoetrope } from "@dsh/theme-zoetrope";
+import { shadowplay } from "@dsh/theme-shadowplay";
+import { tatami } from "@dsh/theme-tatami";
+import { hanafuda } from "@dsh/theme-hanafuda";
+import { nacre } from "@dsh/theme-nacre";
+import { tortoise } from "@dsh/theme-tortoise";
+import { hourglass } from "@dsh/theme-hourglass";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -283,6 +411,21 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   morpho, photobooth, hopscotch, snowglobe, burrow, zipper, balloon, goban, almanac, runway, screenplay, cargo,
   deck, barn, jukebox, hello, karaoke, cloisonne, rosette, rotary, abacus, spine, cutout, bonsai,
   vista, blocks, paintby, vend, lift, amphora, toile, loom,
+  sashiko, lace, radar, zest, maki, steamer, noren, truckart, kolam, henna, otomi, cell,
+  mount, passport, tintype, rubberhose,
+  kawaii, datamosh, safari, sakura, lantern, murano, candle, granny, tiedye, ikat, paisley, pinstripe,
+  sneaker, surf, lucha, darts,
+  cue, tennis, dugout, pitlane, boulder, campfire, merit, jetset, rarity, pocket, typebar, eyechart,
+  insecta, starchart, koi, aviary,
+  dairy, bakery, crema, cellar, taproom, nutrition, scoop, spice, boba, dancheong, bojagi, kranok,
+  matryoshka, stela, saucer, theorem,
+  stomp, piano, bebop, lofi, verdigris, corten, license, barber, carpet, locker, interoffice, tearoff,
+  seeds, cubist, pointil, colorfield,
+  ditto, dos, reactor, bourse, ballet, sauna, highway, jali, kite, pinwheel, bracelet, spooky,
+  mardi, evidence, vault, lexicon,
+  directory, cheque, coupon, trunk, hotrod, aida, forge, lavender, fromage, butcher, fossil, rococo,
+  longshadow, narrowboat, scrimshaw, specials, sliderule, till, manhole, waffle, jelly, sequin, seersucker, polka,
+  regatta, zoetrope, shadowplay, tatami, hanafuda, nacre, tortoise, hourglass,
 ];
 let failures = 0;
 

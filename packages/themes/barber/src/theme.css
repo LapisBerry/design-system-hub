@@ -1,0 +1,15 @@
+/* Barber personality: barbershop: spiralling poles, straight razors, chrome chairs. */
+
+[data-ds-theme="barber"] { --bb-pole: repeating-linear-gradient(-45deg, #b3192a 0 10px, #ffffff 10px 20px, #1c2a5a 20px 30px, #ffffff 30px 40px); }
+[data-ds-theme="barber"] .ds-card[data-variant="elevated"] { border: 6px solid transparent; background: linear-gradient(180deg, rgba(255, 255, 255, 0.6), transparent 30%) padding-box, var(--ds-color-surface) padding-box, linear-gradient(135deg, #f4f5f7, #9aa0aa 30%, #e8eaee 50%, #7a808a 80%, #d4d7dc) border-box; }
+[data-ds-theme="barber"] .ds-card[data-variant="filled"] { background: conic-gradient(#15181f 25%, #f2f2ef 0 50%, #15181f 0 75%, #f2f2ef 0) 0 0 / 28px 28px; }
+[data-ds-theme="barber"] .ds-card[data-variant="filled"] > * { background: var(--ds-color-surface); padding: 6px 10px; }
+[data-ds-theme="barber"] .ds-avatar { background: radial-gradient(ellipse 40% 34% at 50% 34%, #f2ead8 0 92%, transparent), linear-gradient(180deg, transparent 52%, #c8ccd2 52% 62%, #6a3e22 62%); background-color: var(--ds-color-surface-alt); color: transparent; box-shadow: 0 0 0 2px #9aa0aa; }
+[data-ds-theme="barber"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="barber"] .ds-button[data-variant="solid"] { outline: 1px dashed rgba(255, 255, 255, 0.45); outline-offset: -4px; }
+[data-ds-theme="barber"] .ds-badge { border-radius: 3px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.4); }
+[data-ds-theme="barber"] .ds-divider { border: 0; height: 8px; border-radius: 4px; background: var(--bb-pole); background-size: 56px 8px; animation: bb-turn 3s linear infinite; }
+[data-ds-theme="barber"] .ds-progress { height: 12px; border: 1px solid #9aa0aa; }
+[data-ds-theme="barber"] .ds-progress__bar { background: var(--bb-pole); background-size: 56px 12px; animation: bb-turn 3s linear infinite; }
+[data-ds-theme="barber"] .ds-heading[data-size="6"], [data-ds-theme="barber"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+@keyframes bb-turn { to { background-position: 56px 0; } }

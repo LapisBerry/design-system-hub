@@ -1,0 +1,15 @@
+/* Kawaii personality: kawaii stationery: blushing faces, puffy outlines, star stickers. */
+
+[data-ds-theme="kawaii"] .ds-card[data-variant="elevated"] { position: relative; border: 2px solid var(--ds-color-primary); box-shadow: 0 0 0 4px var(--ds-color-surface), 0 0 0 6px color-mix(in srgb, var(--ds-color-primary) 35%, transparent), var(--ds-shadow-md); }
+[data-ds-theme="kawaii"] .ds-card[data-variant="elevated"]::after { content: "\2605"; position: absolute; top: -14px; right: 14px; font-size: 26px; line-height: 1; color: #f6c445; text-shadow: 0 0 0 #fff, 1px 1px 0 #fff, -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff; transform: rotate(12deg); }
+[data-ds-theme="kawaii"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, color-mix(in srgb, var(--ds-color-primary) 18%, transparent) 0 4px, transparent 4.5px) 0 0 / 22px 22px, radial-gradient(circle, color-mix(in srgb, var(--ds-color-accent) 18%, transparent) 0 4px, transparent 4.5px) 11px 11px / 22px 22px, var(--ds-color-surface-alt); }
+[data-ds-theme="kawaii"] .ds-avatar { background: radial-gradient(circle at 34% 44%, #3b2a36 0 2.5px, transparent 3px), radial-gradient(circle at 66% 44%, #3b2a36 0 2.5px, transparent 3px), radial-gradient(ellipse 5px 3px at 24% 62%, #ff9cb8 98%, transparent), radial-gradient(ellipse 5px 3px at 76% 62%, #ff9cb8 98%, transparent), radial-gradient(ellipse 4px 2px at 50% 62%, transparent 0 50%, #3b2a36 55% 98%, transparent) , #fff3d9; color: transparent; border: 2px solid #3b2a36; }
+[data-ds-theme="kawaii"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="kawaii"] .ds-avatar:nth-child(3n+2) { background-color: #dff5ea; }
+[data-ds-theme="kawaii"] .ds-avatar:nth-child(3n) { background-color: #ece3ff; }
+[data-ds-theme="kawaii"] .ds-button { border: 2px solid color-mix(in srgb, var(--ds-color-text) 70%, transparent); }
+[data-ds-theme="kawaii"] .ds-button:active { transform: scale(1.06, 0.9); }
+[data-ds-theme="kawaii"] .ds-divider { border: 0; height: 12px; text-align: center; background: radial-gradient(circle at 30% 40%, var(--ds-color-primary) 0 3px, transparent 3.5px) 0 0 / 24px 12px repeat-x, radial-gradient(circle at 70% 40%, var(--ds-color-primary) 0 3px, transparent 3.5px) 0 0 / 24px 12px repeat-x, conic-gradient(from 135deg at 50% 85%, var(--ds-color-primary) 0 90deg, transparent 90deg) 0 0 / 24px 12px repeat-x; opacity: 0.55; }
+[data-ds-theme="kawaii"] .ds-progress { height: 14px; border: 2px solid var(--ds-color-primary); }
+[data-ds-theme="kawaii"] .ds-progress__bar { background: repeating-linear-gradient(-45deg, rgba(255, 255, 255, 0.45) 0 5px, transparent 5px 10px), var(--_tone); }
+[data-ds-theme="kawaii"] .ds-badge { border-radius: 999px; border: 1.5px solid currentColor; }

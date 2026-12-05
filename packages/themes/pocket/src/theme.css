@@ -1,0 +1,16 @@
+/* Pocket personality: handheld console LCD: four shades of pea green, pixel sprites. */
+
+[data-ds-theme="pocket"] { background: radial-gradient(circle, rgba(31, 42, 20, 0.08) 0 0.5px, transparent 1px) 0 0 / 3px 3px, var(--ds-color-bg); }
+[data-ds-theme="pocket"] .ds-card[data-variant="elevated"] { border: 14px solid #8f9198; border-top-width: 22px; border-radius: 8px 8px 30px 8px; background: radial-gradient(circle, rgba(31, 42, 20, 0.06) 0 0.5px, transparent 1px) 0 0 / 3px 3px, var(--ds-color-surface); box-shadow: inset 2px 2px 0 rgba(0, 0, 0, 0.15); position: relative; }
+[data-ds-theme="pocket"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: -15px; left: 4px; width: 8px; height: 8px; border-radius: 50%; background: #d62a3a; box-shadow: 0 0 4px #ff4a5a; }
+[data-ds-theme="pocket"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, rgba(31, 42, 20, 0.08) 1px, transparent 1px) 0 0 / 4px 4px, linear-gradient(rgba(31, 42, 20, 0.08) 1px, transparent 1px) 0 0 / 4px 4px, var(--ds-color-surface-alt); }
+[data-ds-theme="pocket"] .ds-avatar { border-radius: 0; background: linear-gradient(#1f2a14 0 0) 25% 37% / 12.5% 12.5% no-repeat, linear-gradient(#1f2a14 0 0) 62.5% 37% / 12.5% 12.5% no-repeat, linear-gradient(#1f2a14 0 0) 50% 75% / 50% 12.5% no-repeat, #8b9a66; color: transparent; image-rendering: pixelated; box-shadow: 0 0 0 2px #1f2a14; }
+[data-ds-theme="pocket"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="pocket"] .ds-button { font-family: var(--ds-font-display); text-transform: uppercase; }
+[data-ds-theme="pocket"] .ds-button[data-variant="solid"] { box-shadow: inset -2px -3px 0 rgba(0, 0, 0, 0.25), 0 2px 0 #3f4d2a; }
+[data-ds-theme="pocket"] .ds-button:active { transform: translateY(2px); box-shadow: none; }
+[data-ds-theme="pocket"] .ds-divider { border: 0; height: 2px; background: repeating-linear-gradient(90deg, #2f3d1f 0 2px, transparent 2px 6px); }
+[data-ds-theme="pocket"] .ds-progress { height: 12px; border-radius: 0; border: 2px solid #1f2a14; background: var(--ds-color-surface); }
+[data-ds-theme="pocket"] .ds-progress__bar { border-radius: 0; background: repeating-linear-gradient(90deg, #2f3d1f 0 8px, transparent 8px 10px); }
+[data-ds-theme="pocket"] .ds-badge { border-radius: 0; font-family: var(--ds-font-display); }
+[data-ds-theme="pocket"] .ds-input, [data-ds-theme="pocket"] .ds-select__control, [data-ds-theme="pocket"] .ds-textarea { border-radius: 0; }

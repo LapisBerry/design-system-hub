@@ -1,0 +1,10 @@
+/* Hourglass personality: sand timer: glass bulbs, turned wooden ends, falling sand. */
+
+[data-ds-theme="hourglass"] .ds-card[data-variant="elevated"] { border-top: 10px solid #5a3a1e; border-bottom: 10px solid #5a3a1e; border-left: 3px solid #c8a050; border-right: 3px solid #c8a050; border-radius: 10px; background: var(--ds-color-surface); box-shadow: 0 -2px 0 #8a5a2e, 0 2px 0 #8a5a2e, 0 10px 22px rgba(36, 28, 18, 0.15); }
+[data-ds-theme="hourglass"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 60% 30% at 50% 100%, color-mix(in srgb, var(--ds-color-accent) 30%, transparent), transparent), radial-gradient(circle, color-mix(in srgb, var(--ds-color-accent) 20%, transparent) 0.6px, transparent 1px) 0 0 / 4px 4px, var(--ds-color-surface-alt); }
+[data-ds-theme="hourglass"] .ds-avatar { background: conic-gradient(from 135deg at 50% 50%, transparent 0 90deg, color-mix(in srgb, var(--ds-color-accent) 40%, transparent) 90deg 270deg, transparent 270deg) , linear-gradient(transparent 70%, #d8b060 70%), var(--ds-color-surface); color: var(--ds-color-text); box-shadow: 0 0 0 2px #5a3a1e; font-weight: 700; }
+[data-ds-theme="hourglass"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, #7a5230, #5a3a1e 60%, #3e2612); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 0 0 1px #3e2612; }
+[data-ds-theme="hourglass"] .ds-badge { background: linear-gradient(180deg, #e6c870, #b08a3a) !important; color: #241c12 !important; border-radius: 2px; }
+[data-ds-theme="hourglass"] .ds-divider { border: 0; height: 10px; background: linear-gradient(90deg, transparent, var(--ds-color-border-strong) 45% 55%, transparent) 0 50% / 100% 1px no-repeat, radial-gradient(ellipse 14px 5px at 50% 50%, transparent 70%, var(--ds-color-border-strong) 75% 90%, transparent 95%); }
+[data-ds-theme="hourglass"] .ds-progress { height: 10px; border-radius: 999px; }
+[data-ds-theme="hourglass"] .ds-progress__bar { background: radial-gradient(circle, rgba(0, 0, 0, 0.15) 0.6px, transparent 1px) 0 0 / 3px 3px, var(--_tone); }

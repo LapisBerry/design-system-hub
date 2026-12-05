@@ -1,0 +1,14 @@
+/* Bourse personality: trading terminal: amber data on black, dense tickers, flashing deltas. */
+
+[data-ds-theme="bourse"] .ds-card[data-variant="elevated"] { border: 1px solid #3a3a3a; padding-top: calc(var(--ds-space-5) + 18px); background: linear-gradient(#ff9a1a 0 0) 0 0 / 100% 16px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="bourse"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, #2a2a2a 1px, transparent 1px) 0 0 / 70px 20px, linear-gradient(#2a2a2a 1px, transparent 1px) 0 0 / 70px 20px, var(--ds-color-surface-alt); }
+[data-ds-theme="bourse"] .ds-avatar { border-radius: 0; background: #ff9a1a; color: #050505; font-family: var(--ds-font-mono); font-weight: 700; }
+[data-ds-theme="bourse"] .ds-badge { border-radius: 0; font-family: var(--ds-font-mono); }
+[data-ds-theme="bourse"] .ds-badge[data-tone="success"] { animation: bs-flash 1.6s steps(1) infinite; }
+[data-ds-theme="bourse"] .ds-button { border-radius: 0; text-transform: uppercase; font-family: var(--ds-font-mono); box-shadow: inset 0 3px 0 color-mix(in srgb, var(--_tone, #ff9a1a) 80%, #fff); }
+[data-ds-theme="bourse"] .ds-divider { border: 0; height: 1px; background: repeating-linear-gradient(90deg, #5a4a2a 0 4px, transparent 4px 7px); }
+[data-ds-theme="bourse"] .ds-progress { height: 10px; border-radius: 0; background: linear-gradient(90deg, transparent calc(62% - 1px), #ffb340 0 calc(62% + 1px), transparent 0), #1a1a1a; }
+[data-ds-theme="bourse"] .ds-progress__bar { border-radius: 0; }
+[data-ds-theme="bourse"] .ds-heading { text-transform: uppercase; }
+[data-ds-theme="bourse"] .ds-input, [data-ds-theme="bourse"] .ds-select__control, [data-ds-theme="bourse"] .ds-textarea { border-radius: 0; font-family: var(--ds-font-mono); }
+@keyframes bs-flash { 50% { filter: brightness(1.4); } }
