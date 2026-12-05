@@ -1,0 +1,14 @@
+/* Vault personality: bank vault: round steel doors, locking bolts, spoked wheel handles. */
+
+[data-ds-theme="vault"] { --vt-steel: repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.025) 0 1px, transparent 1px 3px); }
+[data-ds-theme="vault"] .ds-card[data-variant="elevated"] { padding: calc(var(--ds-space-5) + 10px); background: radial-gradient(circle, #8a949c 0 3.5px, #3a4148 4px 5px, transparent 5.5px) 0 0 / 34px 34px repeat-x, radial-gradient(circle, #8a949c 0 3.5px, #3a4148 4px 5px, transparent 5.5px) 0 100% / 34px 14px repeat-x, var(--vt-steel), linear-gradient(160deg, #2a3036, #1b1f23); border: 1px solid #3a4148; }
+[data-ds-theme="vault"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, #121518 0 2px, transparent 2.5px) 50% 50% / 60px 36px, linear-gradient(90deg, #121518 2px, transparent 2px) 0 0 / 60px 36px, linear-gradient(#121518 2px, transparent 2px) 0 0 / 60px 36px, var(--vt-steel), #2a3036; }
+[data-ds-theme="vault"] .ds-avatar { background: radial-gradient(circle, #d9b45a 0 12%, transparent 13% 70%, #8a949c 71% 78%, transparent 79%), conic-gradient(from 0deg, transparent 0 40deg, #8a949c 40deg 50deg, transparent 50deg 130deg, #8a949c 130deg 140deg, transparent 140deg 220deg, #8a949c 220deg 230deg, transparent 230deg 310deg, #8a949c 310deg 320deg, transparent 320deg), #23282d; color: transparent; }
+[data-ds-theme="vault"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="vault"] .ds-button { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3), inset 0 -3px 0 rgba(0, 0, 0, 0.35); text-transform: uppercase; letter-spacing: 0.12em; }
+[data-ds-theme="vault"] .ds-button[data-variant="solid"] { background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.25), transparent 50%, rgba(0, 0, 0, 0.2)); }
+[data-ds-theme="vault"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-display); }
+[data-ds-theme="vault"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle at 40% 40%, #b4bcc3 0 1.5px, #6a747d 2px 4px, transparent 4.5px) 0 50% / 20px 10px repeat-x; }
+[data-ds-theme="vault"] .ds-spinner { border: 2px solid #6a747d; background: repeating-conic-gradient(#b4bcc3 0 2deg, transparent 2deg 18deg); animation-duration: 2.2s; }
+[data-ds-theme="vault"] .ds-progress { height: 10px; background: #0c0e10; box-shadow: inset 0 1px 2px #000; }
+[data-ds-theme="vault"] .ds-progress__bar { background: linear-gradient(180deg, color-mix(in srgb, var(--_tone) 60%, #fff), var(--_tone)); }

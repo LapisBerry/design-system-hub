@@ -323,6 +323,38 @@ import { matryoshka } from "@dsh/theme-matryoshka";
 import { stela } from "@dsh/theme-stela";
 import { saucer } from "@dsh/theme-saucer";
 import { theorem } from "@dsh/theme-theorem";
+import { stomp } from "@dsh/theme-stomp";
+import { piano } from "@dsh/theme-piano";
+import { bebop } from "@dsh/theme-bebop";
+import { lofi } from "@dsh/theme-lofi";
+import { verdigris } from "@dsh/theme-verdigris";
+import { corten } from "@dsh/theme-corten";
+import { license } from "@dsh/theme-license";
+import { barber } from "@dsh/theme-barber";
+import { carpet } from "@dsh/theme-carpet";
+import { locker } from "@dsh/theme-locker";
+import { interoffice } from "@dsh/theme-interoffice";
+import { tearoff } from "@dsh/theme-tearoff";
+import { seeds } from "@dsh/theme-seeds";
+import { cubist } from "@dsh/theme-cubist";
+import { pointil } from "@dsh/theme-pointil";
+import { colorfield } from "@dsh/theme-colorfield";
+import { ditto } from "@dsh/theme-ditto";
+import { dos } from "@dsh/theme-dos";
+import { reactor } from "@dsh/theme-reactor";
+import { bourse } from "@dsh/theme-bourse";
+import { ballet } from "@dsh/theme-ballet";
+import { sauna } from "@dsh/theme-sauna";
+import { highway } from "@dsh/theme-highway";
+import { jali } from "@dsh/theme-jali";
+import { kite } from "@dsh/theme-kite";
+import { pinwheel } from "@dsh/theme-pinwheel";
+import { bracelet } from "@dsh/theme-bracelet";
+import { spooky } from "@dsh/theme-spooky";
+import { mardi } from "@dsh/theme-mardi";
+import { evidence } from "@dsh/theme-evidence";
+import { vault } from "@dsh/theme-vault";
+import { lexicon } from "@dsh/theme-lexicon";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -355,6 +387,10 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   insecta, starchart, koi, aviary,
   dairy, bakery, crema, cellar, taproom, nutrition, scoop, spice, boba, dancheong, bojagi, kranok,
   matryoshka, stela, saucer, theorem,
+  stomp, piano, bebop, lofi, verdigris, corten, license, barber, carpet, locker, interoffice, tearoff,
+  seeds, cubist, pointil, colorfield,
+  ditto, dos, reactor, bourse, ballet, sauna, highway, jali, kite, pinwheel, bracelet, spooky,
+  mardi, evidence, vault, lexicon,
 ];
 let failures = 0;
 

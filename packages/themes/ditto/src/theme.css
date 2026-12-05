@@ -1,0 +1,13 @@
+/* Ditto personality: spirit duplicator: purple ditto ink, fuzzy copies, hand-cranked sheets. */
+
+[data-ds-theme="ditto"] { color: var(--ds-color-text); text-shadow: 0 0 0.6px rgba(74, 58, 138, 0.6); }
+[data-ds-theme="ditto"] .ds-card[data-variant="elevated"] { border: 1.5px solid rgba(74, 58, 138, 0.5); background: linear-gradient(180deg, rgba(122, 100, 200, 0.07), transparent 70%), var(--ds-color-surface); box-shadow: 2px 1px 0 rgba(74, 58, 138, 0.18); }
+[data-ds-theme="ditto"] .ds-card[data-variant="filled"] { background: linear-gradient(transparent 0 0), repeating-linear-gradient(transparent 0 23px, rgba(74, 58, 138, 0.08) 23px 24px), var(--ds-color-surface-alt); }
+[data-ds-theme="ditto"] .ds-avatar { background: radial-gradient(circle, rgba(74, 58, 138, 0.18) 0 60%, transparent 72%), var(--ds-color-surface); color: var(--ds-color-primary); border: 1.5px solid rgba(74, 58, 138, 0.6); filter: blur(0.3px); font-family: var(--ds-font-display); }
+[data-ds-theme="ditto"] .ds-button { box-shadow: 2px 1px 0 -0.5px color-mix(in srgb, var(--ds-color-primary) 40%, transparent); }
+[data-ds-theme="ditto"] .ds-button[data-variant="outline"] { border-width: 1.5px; }
+[data-ds-theme="ditto"] .ds-badge { border-radius: 999px; border: 1.5px solid currentColor; background: transparent !important; color: var(--ds-color-primary) !important; transform: rotate(-3deg); }
+[data-ds-theme="ditto"] .ds-divider { border: 0; height: 4px; background: radial-gradient(ellipse 50% 1px, rgba(74, 58, 138, 0.6) 92%, transparent) 0 0 / 70px 4px repeat-x; transform: rotate(-0.3deg); }
+[data-ds-theme="ditto"] .ds-progress { height: 8px; border: 1.5px solid rgba(74, 58, 138, 0.5); background: transparent; }
+[data-ds-theme="ditto"] .ds-progress__bar { background: repeating-linear-gradient(-45deg, var(--_tone) 0 2px, transparent 2px 5px); }
+[data-ds-theme="ditto"] .ds-heading { color: var(--ds-color-primary); }

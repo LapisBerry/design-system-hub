@@ -1,0 +1,16 @@
+/* Pinwheel personality: paper pinwheels: spinning four-blade vanes, striped sticks, fairground colour. */
+
+[data-ds-theme="pinwheel"] { --pw: conic-gradient(from 0deg, #f2705a 0 45deg, #ffd6cc 0 90deg, #26a8a8 0 135deg, #c8f0ee 0 180deg, #f2c230 0 225deg, #fff0b8 0 270deg, #8a5ad8 0 315deg, #e2d4fa 0); }
+[data-ds-theme="pinwheel"] .ds-card[data-variant="elevated"] { position: relative; }
+[data-ds-theme="pinwheel"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: -14px; right: 18px; width: 30px; height: 30px; border-radius: 50%; background: radial-gradient(circle, #fff 0 3px, #2a2030 3.5px 4.5px, transparent 5px), var(--pw); animation: pw-spin 4s linear infinite; }
+[data-ds-theme="pinwheel"] .ds-card[data-variant="filled"] { background: conic-gradient(from 0deg, rgba(242, 112, 90, 0.18) 0 25%, rgba(38, 168, 168, 0.16) 0 50%, rgba(242, 194, 48, 0.2) 0 75%, rgba(138, 90, 216, 0.14) 0) 0 0 / 32px 32px, var(--ds-color-surface-alt); }
+[data-ds-theme="pinwheel"] .ds-avatar { background: radial-gradient(circle, #fff 0 8%, #2a2030 9% 11%, transparent 12%), var(--pw); color: transparent; transition: transform 0.6s var(--ds-easing); }
+[data-ds-theme="pinwheel"] .ds-avatar:hover { transform: rotate(360deg); }
+[data-ds-theme="pinwheel"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="pinwheel"] .ds-button[data-variant="solid"] { background-image: linear-gradient(225deg, rgba(255, 255, 255, 0.4) 0 10px, transparent 10px); }
+[data-ds-theme="pinwheel"] .ds-badge { border-radius: 999px 999px 999px 4px; }
+[data-ds-theme="pinwheel"] .ds-divider { border: 0; height: 6px; border-radius: 3px; background: repeating-linear-gradient(-45deg, #c4304a 0 6px, #ffffff 6px 12px); box-shadow: 0 0 0 1px #efdcd0; }
+[data-ds-theme="pinwheel"] .ds-spinner { border: 0; background: radial-gradient(circle, #fff 0 12%, transparent 13%), var(--pw); animation-duration: 0.9s; }
+[data-ds-theme="pinwheel"] .ds-progress { height: 14px; }
+[data-ds-theme="pinwheel"] .ds-progress__bar { background: conic-gradient(from 0deg at 50% 50%, rgba(255, 255, 255, 0.35) 0 25%, transparent 0 50%, rgba(255, 255, 255, 0.35) 0 75%, transparent 0) 0 0 / 14px 14px, var(--_tone); }
+@keyframes pw-spin { to { transform: rotate(360deg); } }

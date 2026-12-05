@@ -1,0 +1,14 @@
+/* Piano personality: grand piano: ebony and ivory keys, lacquer gloss, felt hammers. */
+
+[data-ds-theme="piano"] { --pn-keys: linear-gradient(90deg, transparent 6%, #121212 6% 10%, transparent 10% 20%, #121212 20% 24%, transparent 24% 48%, #121212 48% 52%, transparent 52% 62%, #121212 62% 66%, transparent 66% 76%, #121212 76% 80%, transparent 80%) 0 0 / 140px 60% repeat-x, linear-gradient(90deg, #cfcabc 0 1px, transparent 1px) 0 0 / 20px 100% repeat-x, #fffefa; }
+[data-ds-theme="piano"] .ds-card[data-variant="elevated"] { --ds-color-text: #f5f2e8; --ds-color-text-muted: #c2bfb4; --ds-color-surface: #1c1c1c; --ds-color-border: #3a3a3a; --ds-color-primary: #f5f2e8; --ds-color-on-primary: #121212; color: var(--ds-color-text); background: linear-gradient(165deg, rgba(255, 255, 255, 0.16) 0 18%, transparent 18.5%), linear-gradient(180deg, #2a2a2a, #0d0d0d); border: 0; border-bottom: 3px solid #c9a24a; }
+[data-ds-theme="piano"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(0, 0, 0, 0.08) 0 1px, transparent 1.5px) 0 0 / 3px 3px, #8a1c28; color: #f8e8e0; }
+[data-ds-theme="piano"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="piano"] .ds-avatar { background: radial-gradient(circle at 40% 30%, rgba(255, 255, 255, 0.35), transparent 50%), radial-gradient(circle, #2a2a2a 0 64%, #121212 66%); color: #f5f2e8; box-shadow: 0 0 0 2px #c9a24a; font-family: var(--ds-font-display); }
+[data-ds-theme="piano"] .ds-button { border-radius: 0 0 4px 4px; box-shadow: inset 0 -5px 0 rgba(0, 0, 0, 0.12); }
+[data-ds-theme="piano"] .ds-button:active { transform: translateY(2px); box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.12); }
+[data-ds-theme="piano"] .ds-divider { border: 0; height: 4px; background: linear-gradient(90deg, #8a6a1e, #f2d78a 50%, #8a6a1e); }
+[data-ds-theme="piano"] .ds-progress { height: 22px; border-radius: 0; background: var(--pn-keys); box-shadow: inset 0 0 0 1px #cfcabc; }
+[data-ds-theme="piano"] .ds-progress__bar { border-radius: 0; opacity: 0.45; }
+[data-ds-theme="piano"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; background: var(--ds-color-accent); }
+[data-ds-theme="piano"] .ds-heading[data-size="6"], [data-ds-theme="piano"] .ds-heading[data-size="5"] { font-weight: 900; }

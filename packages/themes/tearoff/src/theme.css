@@ -1,0 +1,13 @@
+/* Tear-Off personality: desk calendars: tear-off day pages, ring bindings, big date numerals. */
+
+[data-ds-theme="tearoff"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-5) + 18px); background: radial-gradient(circle, #8a8a8a 0 3px, #4a4a4a 3.5px 4px, transparent 4.5px) 12px 6px / 28px 12px repeat-x, linear-gradient(var(--ds-color-primary) 0 0) 0 0 / 100% 6px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="tearoff"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; left: 0; right: 0; top: 6px; height: 8px; background: linear-gradient(135deg, var(--ds-color-surface-alt) 4px, transparent 0) 0 0 / 8px 8px repeat-x, linear-gradient(-135deg, var(--ds-color-surface-alt) 4px, transparent 0) 0 0 / 8px 8px repeat-x; }
+[data-ds-theme="tearoff"] .ds-heading[data-size="6"] { font-size: calc(var(--ds-text-6) * 1.15); color: var(--ds-color-primary); line-height: 0.95; }
+[data-ds-theme="tearoff"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, transparent calc(100% / 7 * 5), color-mix(in srgb, var(--ds-color-primary) 10%, transparent) 0) 0 0 / 100% 100%, repeating-linear-gradient(90deg, var(--ds-color-border) 0 1px, transparent 1px calc(100% / 7)), repeating-linear-gradient(0deg, var(--ds-color-border) 0 1px, transparent 1px 26px), var(--ds-color-surface); }
+[data-ds-theme="tearoff"] .ds-avatar { background: var(--ds-color-surface); border: 2px solid var(--ds-color-text); color: var(--ds-color-text); font-weight: 800; }
+[data-ds-theme="tearoff"] .ds-avatar:first-child { background: var(--ds-color-primary); color: #fff; border-color: var(--ds-color-primary); }
+[data-ds-theme="tearoff"] .ds-button[data-variant="solid"] { background-image: radial-gradient(circle, var(--ds-color-surface) 0 1.5px, transparent 2px); background-size: 6px 6px; background-position: 0 calc(100% + 1px); background-repeat: repeat-x; }
+[data-ds-theme="tearoff"] .ds-badge { border-radius: 0 6px 6px 0; }
+[data-ds-theme="tearoff"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle, var(--ds-color-bg) 0 3px, var(--ds-color-border) 3.5px 4px, transparent 4.5px) 0 50% / 20px 10px repeat-x; }
+[data-ds-theme="tearoff"] .ds-progress { height: 10px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--ds-color-surface-alt) 0 calc(100% / 52 - 1px), var(--ds-color-surface) calc(100% / 52 - 1px) calc(100% / 52)); }
+[data-ds-theme="tearoff"] .ds-progress__bar { border-radius: 0; }

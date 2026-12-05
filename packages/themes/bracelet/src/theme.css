@@ -1,0 +1,14 @@
+/* Bracelet personality: friendship bracelets: knotted chevrons, letter beads, embroidery floss. */
+
+[data-ds-theme="bracelet"] { --br-chev: linear-gradient(135deg, #f49ac4 25%, transparent 25%) -6px 0 / 12px 12px, linear-gradient(225deg, #f49ac4 25%, transparent 25%) -6px 0 / 12px 12px, linear-gradient(315deg, #8ad8c4 25%, transparent 25%) 0 0 / 12px 12px, linear-gradient(45deg, #8ad8c4 25%, transparent 25%) 0 0 / 12px 12px, #f6e08a; }
+[data-ds-theme="bracelet"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 14px); background: linear-gradient(var(--ds-color-surface) 0 0) 0 14px / 100% 100% no-repeat, var(--br-chev); }
+[data-ds-theme="bracelet"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(45deg, rgba(244, 154, 196, 0.3) 0 8px, rgba(138, 216, 196, 0.3) 8px 16px, rgba(246, 224, 138, 0.35) 16px 24px, rgba(196, 170, 240, 0.3) 24px 32px); }
+[data-ds-theme="bracelet"] .ds-avatar { background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.8) 0 10%, transparent 24%), #ffffff; color: #2c2230; box-shadow: inset 0 0 0 2px #ecdce2, 0 2px 3px rgba(0, 0, 0, 0.1); font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.5); }
+[data-ds-theme="bracelet"] .ds-avatar:nth-child(3n+2) { background-color: #ffd8ea; }
+[data-ds-theme="bracelet"] .ds-avatar:nth-child(3n) { background-color: #d4f2ea; }
+[data-ds-theme="bracelet"] .ds-button[data-variant="solid"] { background-image: radial-gradient(ellipse 40% 30% at 30% 25%, rgba(255, 255, 255, 0.45), transparent); }
+[data-ds-theme="bracelet"] .ds-badge { border-radius: 999px; }
+[data-ds-theme="bracelet"] .ds-divider { border: 0; height: 12px; background: radial-gradient(circle at 35% 35%, #fff 0 1px, #f49ac4 1.5px 5px, transparent 5.5px) 0 50% / 36px 12px repeat-x, radial-gradient(circle at 35% 35%, #fff 0 1px, #8ad8c4 1.5px 5px, transparent 5.5px) 12px 50% / 36px 12px repeat-x, radial-gradient(circle at 35% 35%, #fff 0 1px, #c4aaf0 1.5px 5px, transparent 5.5px) 24px 50% / 36px 12px repeat-x; }
+[data-ds-theme="bracelet"] .ds-progress { height: 12px; background: var(--ds-color-surface-alt); }
+[data-ds-theme="bracelet"] .ds-progress__bar { background: var(--br-chev); }
+[data-ds-theme="bracelet"] .ds-heading[data-size="6"], [data-ds-theme="bracelet"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }

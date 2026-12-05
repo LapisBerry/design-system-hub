@@ -1,0 +1,14 @@
+/* Ballet personality: ballet: tulle layers, pointe-shoe satin ribbons, barre lines. */
+
+[data-ds-theme="ballet"] .ds-card[data-variant="elevated"] { position: relative; margin-bottom: 12px; }
+[data-ds-theme="ballet"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; left: 6%; right: 6%; top: calc(100% - 6px); height: 18px; z-index: -1; background: radial-gradient(ellipse 12px 10px at 50% 0, rgba(240, 184, 198, 0.45) 92%, transparent) 0 0 / 20px 18px repeat-x; filter: blur(1px); }
+[data-ds-theme="ballet"] .ds-card[data-variant="filled"] { background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.7) 45%, transparent 60%), var(--ds-color-surface-alt); }
+[data-ds-theme="ballet"] .ds-avatar { border-radius: 50% 50% 46% 46% / 44% 44% 56% 56%; background: linear-gradient(45deg, transparent 44%, #c87a8c 44% 52%, transparent 52%), linear-gradient(-45deg, transparent 44%, #c87a8c 44% 52%, transparent 52%), radial-gradient(circle at 40% 30%, #fff2f4, #f0c4cc 70%); color: transparent; }
+[data-ds-theme="ballet"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="ballet"] .ds-button[data-variant="solid"] { background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.3), transparent 50%); letter-spacing: 0.14em; }
+[data-ds-theme="ballet"] .ds-badge { border-radius: 999px; letter-spacing: 0.14em; }
+[data-ds-theme="ballet"] .ds-divider { border: 0; height: 6px; border-radius: 3px; background: linear-gradient(180deg, #d8b48a, #a8784a 60%, #7a5432); }
+[data-ds-theme="ballet"] .ds-spinner { animation-duration: 2.4s; border-color: color-mix(in srgb, currentColor 15%, transparent); border-top-color: currentColor; border-width: 1px; }
+[data-ds-theme="ballet"] .ds-progress { height: 4px; }
+[data-ds-theme="ballet"] .ds-progress__bar { background: linear-gradient(90deg, transparent, var(--_tone) 30%); }
+[data-ds-theme="ballet"] .ds-heading[data-size="6"], [data-ds-theme="ballet"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }

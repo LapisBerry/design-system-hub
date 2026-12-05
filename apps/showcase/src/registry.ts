@@ -319,6 +319,38 @@ import { matryoshka } from "@dsh/theme-matryoshka";
 import { stela } from "@dsh/theme-stela";
 import { saucer } from "@dsh/theme-saucer";
 import { theorem } from "@dsh/theme-theorem";
+import { stomp } from "@dsh/theme-stomp";
+import { piano } from "@dsh/theme-piano";
+import { bebop } from "@dsh/theme-bebop";
+import { lofi } from "@dsh/theme-lofi";
+import { verdigris } from "@dsh/theme-verdigris";
+import { corten } from "@dsh/theme-corten";
+import { license } from "@dsh/theme-license";
+import { barber } from "@dsh/theme-barber";
+import { carpet } from "@dsh/theme-carpet";
+import { locker } from "@dsh/theme-locker";
+import { interoffice } from "@dsh/theme-interoffice";
+import { tearoff } from "@dsh/theme-tearoff";
+import { seeds } from "@dsh/theme-seeds";
+import { cubist } from "@dsh/theme-cubist";
+import { pointil } from "@dsh/theme-pointil";
+import { colorfield } from "@dsh/theme-colorfield";
+import { ditto } from "@dsh/theme-ditto";
+import { dos } from "@dsh/theme-dos";
+import { reactor } from "@dsh/theme-reactor";
+import { bourse } from "@dsh/theme-bourse";
+import { ballet } from "@dsh/theme-ballet";
+import { sauna } from "@dsh/theme-sauna";
+import { highway } from "@dsh/theme-highway";
+import { jali } from "@dsh/theme-jali";
+import { kite } from "@dsh/theme-kite";
+import { pinwheel } from "@dsh/theme-pinwheel";
+import { bracelet } from "@dsh/theme-bracelet";
+import { spooky } from "@dsh/theme-spooky";
+import { mardi } from "@dsh/theme-mardi";
+import { evidence } from "@dsh/theme-evidence";
+import { vault } from "@dsh/theme-vault";
+import { lexicon } from "@dsh/theme-lexicon";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -641,6 +673,38 @@ import "@dsh/theme-matryoshka/theme.css";
 import "@dsh/theme-stela/theme.css";
 import "@dsh/theme-saucer/theme.css";
 import "@dsh/theme-theorem/theme.css";
+import "@dsh/theme-stomp/theme.css";
+import "@dsh/theme-piano/theme.css";
+import "@dsh/theme-bebop/theme.css";
+import "@dsh/theme-lofi/theme.css";
+import "@dsh/theme-verdigris/theme.css";
+import "@dsh/theme-corten/theme.css";
+import "@dsh/theme-license/theme.css";
+import "@dsh/theme-barber/theme.css";
+import "@dsh/theme-carpet/theme.css";
+import "@dsh/theme-locker/theme.css";
+import "@dsh/theme-interoffice/theme.css";
+import "@dsh/theme-tearoff/theme.css";
+import "@dsh/theme-seeds/theme.css";
+import "@dsh/theme-cubist/theme.css";
+import "@dsh/theme-pointil/theme.css";
+import "@dsh/theme-colorfield/theme.css";
+import "@dsh/theme-ditto/theme.css";
+import "@dsh/theme-dos/theme.css";
+import "@dsh/theme-reactor/theme.css";
+import "@dsh/theme-bourse/theme.css";
+import "@dsh/theme-ballet/theme.css";
+import "@dsh/theme-sauna/theme.css";
+import "@dsh/theme-highway/theme.css";
+import "@dsh/theme-jali/theme.css";
+import "@dsh/theme-kite/theme.css";
+import "@dsh/theme-pinwheel/theme.css";
+import "@dsh/theme-bracelet/theme.css";
+import "@dsh/theme-spooky/theme.css";
+import "@dsh/theme-mardi/theme.css";
+import "@dsh/theme-evidence/theme.css";
+import "@dsh/theme-vault/theme.css";
+import "@dsh/theme-lexicon/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -964,6 +1028,38 @@ export const THEMES: ThemeDefinition[] = [
   stela,
   saucer,
   theorem,
+  stomp,
+  piano,
+  bebop,
+  lofi,
+  verdigris,
+  corten,
+  license,
+  barber,
+  carpet,
+  locker,
+  interoffice,
+  tearoff,
+  seeds,
+  cubist,
+  pointil,
+  colorfield,
+  ditto,
+  dos,
+  reactor,
+  bourse,
+  ballet,
+  sauna,
+  highway,
+  jali,
+  kite,
+  pinwheel,
+  bracelet,
+  spooky,
+  mardi,
+  evidence,
+  vault,
+  lexicon,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

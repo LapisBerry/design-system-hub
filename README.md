@@ -328,6 +328,38 @@ packages/
     stela/              Maya stelae: carved glyph blocks, stepped frets, jade and limestone (light only)
     saucer/             1950s B-movie: flying saucers, tractor beams, ray-gun chrome (dark only)
     theorem/            Mathematical papers: QED squares, numbered equations, proof boxes
+    stomp/              Guitar pedals: hammered enclosures, footswitches, chicken-head knobs
+    piano/              Grand piano: ebony and ivory keys, lacquer gloss, felt hammers
+    bebop/              Jazz record sleeves: bold colour blocks, tall condensed type, offset shapes (light only)
+    lofi/               Lo-fi study room: dusk window glow, cassette grain, steaming mug (dark only)
+    verdigris/          Oxidised copper: verdigris bloom, cast ironwork, rivet bands
+    corten/             Weathering steel: rust bloom, laser-cut perforations, welded seams (light only)
+    license/            Licence plates: embossed characters, bolt holes, registration stickers (light only)
+    barber/             Barbershop: spiralling poles, straight razors, chrome chairs
+    carpet/             Arcade carpet: neon squiggles, planets and zigzags glowing on black (dark only)
+    locker/             School lockers: painted steel doors, vent slats, combination dials
+    interoffice/        Interoffice mail: string-tie envelopes, crossed-out routing grids (light only)
+    tearoff/            Desk calendars: tear-off day pages, ring bindings, big date numerals (light only)
+    seeds/              Seed packets: illustrated envelopes, planting charts, garden twine
+    cubist/             Cubism: fractured planes, faceted shading, muted ochre and grey (light only)
+    pointil/            Pointillism: stippled colour dots, optical mixing, sunlit parks (light only)
+    colorfield/         Colour-field painting: soft-edged stacked rectangles, glowing washes
+    ditto/              Spirit duplicator: purple ditto ink, fuzzy copies, hand-cranked sheets (light only)
+    dos/                DOS text mode: blue screens, box-drawing frames, block shadows (dark only)
+    reactor/            Control room: mint-green consoles, annunciator tiles, toggle guards (light only)
+    bourse/             Trading terminal: amber data on black, dense tickers, flashing deltas (dark only)
+    ballet/             Ballet: tulle layers, pointe-shoe satin ribbons, barre lines
+    sauna/              Finnish sauna: cedar slat benches, hot stones, rising steam
+    highway/            Interstate signs: green guide panels, route shields, exit tabs (light only)
+    jali/               Jali screens: pierced stone lattice, dappled light, cusped arches
+    kite/               Kite festival: diamond sails, ribbon tails, wind-blown string (light only)
+    pinwheel/           Paper pinwheels: spinning four-blade vanes, striped sticks, fairground colour (light only)
+    bracelet/           Friendship bracelets: knotted chevrons, letter beads, embroidery floss (light only)
+    spooky/             Halloween: jack-o'-lanterns, bat wings, candy-corn stripes, cobwebs (dark only)
+    mardi/              Carnival parade: bead strands, feathered masks, purple-green-gold
+    evidence/           Forensics: evidence bags, chain-of-custody tags, crime-scene tape (light only)
+    vault/              Bank vault: round steel doors, locking bolts, spoked wheel handles (dark only)
+    lexicon/            Dictionaries: headword entries, pronunciation keys, thumb-index tabs
 apps/
   showcase/             Vite + React gallery, compare view, token docs
 scripts/
@@ -668,6 +700,38 @@ pnpm check:contrast
 | **Stela** | Recessed limestone slabs with stepped-fret borders, glyph-block grid fills, jade-inlaid cartouche avatars, chiselled inset buttons, bar-and-dot numeral badges | Museums and archaeology, travel and culture, history education | Light only |
 | **Saucer** | Domed flying-saucer avatars with rings of lights, lobby cards with tractor beams, green nebula fills, ray-gun chrome buttons, wavy energy-beam dividers, a spinning saucer | Sci-fi games and film nights, novelty food and drink, playful tech | Dark only |
 | **Theorem** | Theorem cards with run-in labels and hollow QED squares, left-ruled proof blocks, italic-initial avatars, parenthesised equation-number badges, number-line progress | Research and academia, technical docs, maths education, publishing | Light, dark |
+| **Stomp** | Hammertone stompbox cards with corner screws and side jacks, hook-and-loop fills, chicken-head knob avatars, clicky chrome footswitch buttons, glowing LED badges | Music gear and studios, audio apps, gig listings, product pages | Light, dark |
+| **Piano** | Black-lacquer cards with a reflective highlight, felt-rail fills, ivory-and-ebony key progress, key-press buttons with a soft landing, gilt fallboard dividers | Music schools and concerts, recitals and venues, luxury retail | Light, dark |
+| **Bebop** | Tall stacked condensed headings, sleeve cards with off-square colour blocks behind, duotone halftone fills, off-centre tinted circle avatars, thick-and-thin spot-colour rules | Music and venues, editorial and culture, cocktail bars, portfolios | Light only |
+| **Lo-Fi** | Dusk window glow with film grain, faded soft-edged cards, rain-streaked window fills, sticker-portrait avatars, pillowy buttons, hand-drawn wavy dividers, a steaming-mug spinner | Study and focus apps, music streams, journaling, chill communities | Dark only |
+| **Verdigris** | Copper panels with verdigris creeping in from the edges, mottled patina fills, green-crusted cast medallion avatars, copper buttons, finialled cast-iron rail dividers | Architecture and heritage, distilleries, botanical gardens, craft makers | Light, dark |
+| **Corten** | Rust-bloomed corten plates with drip streaks, laser-cut perforated fills, rusted disc avatars, welded-seam buttons, plasma-cut tags, weld-bead dividers | Architecture and landscaping, outdoor brands, urban regeneration | Light only |
+| **License** | Embossed aluminium plate cards with bolt holes and slogan strips, reflective sheeting fills, punched registration-sticker avatars, embossed-letter buttons | Automotive and parking, road trips and travel, transport services | Light only |
+| **Barber** | Turning red-white-and-blue pole stripes, chrome-bevelled mirror cards, checkerboard floor fills, shaving-brush avatars, stitched strop buttons | Barbers and grooming, men's products, salons, neighbourhood services | Light, dark |
+| **Carpet** | Black carpet strewn with neon planets and squiggles, glowing magenta-edged panels, dense pattern fills, ringed-planet avatars, blacklit buttons, electric zigzag dividers | Arcades and bowling, cinemas and family fun, game launches, 90s nostalgia | Dark only |
+| **Locker** | Painted steel locker-door cards with vent slats and number plates, perforated mesh fills, combination-dial avatars, lift-latch buttons, stencilled tags, louvre dividers | Schools and education, sports and gyms, storage, youth programmes | Light, dark |
+| **Interoffice** | Manila routing-envelope cards with crossed-out name grids and string ties, punched-hole fills, tie-button avatars, rubber-stamp buttons, routing-line dividers | Internal tools and HR, workflow and approvals, admin dashboards | Light only |
+| **Tear-Off** | Ring-bound day-page cards with torn stubs, huge date-numeral headings, month-grid fills with tinted weekends, weekday roundel avatars, perforated-edge buttons | Planning and scheduling, booking and events, habit trackers, reminders | Light only |
+| **Seeds** | Pointed-flap seed-envelope cards with ribbon names and planting charts, planting-month bar fills, seed-head avatars, twine-tied buttons, seeds-at-spacing dividers | Garden centres and allotments, farm-to-table, sustainability, seasonal guides | Light, dark |
+| **Cubist** | Overlapping angular shaded planes on cards, tilted-triangle still-life fills, split offset portrait avatars, faceted button corners, jagged line dividers | Galleries and art schools, architecture, editorial, thoughtful brands | Light only |
+| **Pointil** | Fills built from dots of pure colour, stippled card halos thinning to the centre, sunlit-grass dot fields, stippled disc avatars, shimmering dot hovers | Galleries and art education, creative studios, summer events | Light only |
+| **Colorfield** | Canvases of two soft-edged stacked colour rectangles glowing at the seams, single deep-wash fills, stacked-block avatars, feather-edged matte buttons, blurred band dividers | Galleries and museums, meditation and wellness, premium editorial | Light, dark |
+| **Ditto** | Soft fuzzy violet ink everywhere, cranked-worksheet cards fading where the master ran dry, ghost-copy fills, smudged stamp avatars, doubled offset outlines | Teachers and classrooms, worksheets and quizzes, school clubs, newsletters | Light only |
+| **DOS** | Deep blue text screen, double-line box windows with black block shadows, light-shade fills, character-cell avatars, bracketed hotkey buttons, reversed cyan tab bars | Developer tools, retro computing, installers and setup flows, admin panels | Dark only |
+| **Reactor** | Mint-green console panels with engraved labels, backlit annunciator-tile fills, chrome-bezel indicator-lamp avatars, guarded square push-buttons, red-zone bar meters | Monitoring dashboards, infrastructure and energy, industrial software | Light only |
+| **Bourse** | Dense amber-on-black data, panels with orange function-key strips, tight quote-cell grids, ticker chip avatars, up-green and down-red badges, session-range progress | Finance and trading, data-dense dashboards, crypto, analytics tools | Dark only |
+| **Ballet** | Layered tulle cards with gathered hems, satin-sheen fills, ribbon-wrapped pointe-toe avatars, satin buttons, polished-barre dividers, a slow pirouette spinner | Dance schools and studios, performances and tickets, beauty, fashion | Light, dark |
+| **Sauna** | Cedar-slat bench cards with vertical grain, hot-stone fills, glowing stone avatars, polished wood buttons, single-slat dividers, cool-to-ember progress | Spas and wellness, bathhouses and hotels, Nordic brands, relaxation apps | Light, dark |
+| **Highway** | Green guide-sign cards with reflective borders and exit tabs, blacktop fills with lane lines, red-crowned route-shield avatars, mile-marker badges, dashed lane dividers | Maps and navigation, transport and logistics, road trips, wayfinding | Light only |
+| **Jali** | Cusped-arch sandstone cards with pierced lattice bands, dappled lattice-light fills, pierced rosette avatars, marble buttons with inlaid borders, pierced-star dividers | Heritage and architecture, hotels and restaurants, culture and travel | Light, dark |
+| **Kite** | Diamond-kite avatars with spars and ribbon tails, paper-sail cards trailing a tail of bows, breezy cloudy-sky fills, ripstop buttons, knotted wind-blown string dividers | Festivals and outdoor events, kids and families, seaside towns | Light only |
+| **Pinwheel** | Four-bladed pinwheel avatars that spin on hover, corner pinwheels on striped sticks, folded-vane fills, folded-corner buttons, striped candy-stick dividers | Kids and families, fairs and fêtes, playful launches, birthday brands | Light only |
+| **Bracelet** | Knotted chevron floss bands on cards, woven diagonal-knot fills, alphabet-bead avatars, pony-bead buttons, beaded-strand dividers, knot-by-knot progress | Teen and kids' brands, crafts and DIY, camps and clubs, social apps | Light only |
+| **Spooky** | Purple night with a low moon, cobweb-cornered cards, candy-corn stripe fills, carved jack-o'-lantern avatars, wobbling ghost buttons, flapping-bat dividers | Seasonal campaigns, parties and events, costume shops, kids' games | Dark only |
+| **Mardi** | Float-panel cards with swags of throw beads, harlequin diamond fills, feathered mask avatars, beaded glitter buttons, doubloon badges, bead-strand dividers | Festivals and parades, nightlife and events, party brands | Light, dark |
+| **Evidence** | Evidence-bag cards with red tamper seals and write-on blocks, fingerprint-dust fills, yellow tent-marker avatars, perforated tear-strip buttons, scene-tape dividers | Legal and compliance tools, true crime, mystery games, audit apps | Light only |
+| **Vault** | Brushed-steel vault panels ringed with locking bolts, safe-deposit box-door fills, spoked wheel-handle avatars, machined steel buttons, bolt-head dividers | Finance and security, password and storage apps, fintech | Dark only |
+| **Lexicon** | Dictionary-page cards with guide words and column rules, etymology-box fills, thumb-index cut-out avatars, italic part-of-speech badges, swung-dash dividers | Reference and education, language learning, glossaries and docs, word games | Light, dark |
 
 Every theme passes the contrast checks in `packages/core/src/tokens/contrast.ts` (4.5:1 for body text and primary button labels, 3:1 for large text and UI parts) in every mode it supports.
 

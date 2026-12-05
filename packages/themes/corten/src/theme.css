@@ -1,0 +1,13 @@
+/* Corten personality: weathering steel: rust bloom, laser-cut perforations, welded seams. */
+
+[data-ds-theme="corten"] .ds-card[data-variant="elevated"] { background: repeating-linear-gradient(90deg, transparent 0 31px, rgba(80, 30, 10, 0.08) 31px 33px, transparent 33px 53px), linear-gradient(180deg, rgba(154, 63, 20, 0.14), rgba(154, 63, 20, 0.04) 70%), var(--ds-color-surface); border: 1px solid #c4bfb8; border-top: 6px solid #9a3f14; }
+[data-ds-theme="corten"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, var(--ds-color-bg) 0 2.5px, transparent 3px) 0 0 / 10px 10px, radial-gradient(circle at 30% 30%, #b85a2a, #8a3510 50%, #6a2a0e); color: #fff4ea; }
+[data-ds-theme="corten"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="corten"] .ds-avatar { border-radius: 999px; background: radial-gradient(circle, rgba(0, 0, 0, 0.12) 0 1px, transparent 1.5px) 0 0 / 4px 4px, radial-gradient(circle at 35% 30%, #c8743a, #8a3510 70%); color: var(--ds-color-bg); font-family: var(--ds-font-display); font-weight: 700; }
+[data-ds-theme="corten"] .ds-button { border-radius: 2px; text-transform: uppercase; letter-spacing: 0.1em; }
+[data-ds-theme="corten"] .ds-button[data-variant="solid"] { background-image: radial-gradient(ellipse 4px 3px, rgba(255, 255, 255, 0.35) 92%, transparent) 0 100% / 7px 4px repeat-x; }
+[data-ds-theme="corten"] .ds-badge { border-radius: 0; clip-path: polygon(6px 0, 100% 0, 100% 100%, 6px 100%, 0 50%); padding-left: 1em; }
+[data-ds-theme="corten"] .ds-divider { border: 0; height: 6px; background: radial-gradient(ellipse 4px 3px, #8a8580 92%, transparent) 0 50% / 6px 6px repeat-x, linear-gradient(#5a5550 0 0) 0 50% / 100% 2px no-repeat; }
+[data-ds-theme="corten"] .ds-progress { height: 8px; border-radius: 0; background: #b8b4ae; }
+[data-ds-theme="corten"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, #8a8580, #b85a2a 50%, var(--_tone)); }
+[data-ds-theme="corten"] .ds-heading { text-transform: uppercase; }
