@@ -1,0 +1,13 @@
+/* Pinstripe personality: bespoke suiting: chalk pinstripes, lapel notches, cufflinks. */
+
+[data-ds-theme="pinstripe"] { background: repeating-linear-gradient(90deg, transparent 0 13px, color-mix(in srgb, var(--ds-color-text) 6%, transparent) 13px 14px), var(--ds-color-bg); }
+[data-ds-theme="pinstripe"] .ds-card[data-variant="elevated"] { position: relative; border-radius: 0 var(--ds-radius-md) var(--ds-radius-md) var(--ds-radius-md); clip-path: polygon(22px 0, 100% 0, 100% 100%, 0 100%, 0 22px, 10px 16px); }
+[data-ds-theme="pinstripe"] .ds-card[data-variant="elevated"]::after { content: ""; position: absolute; top: 0; right: 18px; width: 26px; height: 10px; background: linear-gradient(135deg, var(--ds-color-accent) 50%, color-mix(in srgb, var(--ds-color-accent) 70%, #fff) 50%); clip-path: polygon(0 0, 100% 0, 80% 100%, 50% 30%, 20% 100%); }
+[data-ds-theme="pinstripe"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(45deg, transparent 0 4px, color-mix(in srgb, var(--ds-color-text) 6%, transparent) 4px 5px) 0 0 / 10px 10px, repeating-linear-gradient(-45deg, transparent 0 4px, color-mix(in srgb, var(--ds-color-text) 6%, transparent) 4px 5px) 5px 0 / 10px 10px, var(--ds-color-surface-alt); }
+[data-ds-theme="pinstripe"] .ds-avatar { background: radial-gradient(circle, var(--ds-color-accent) 0 52%, #d9b45a 55% 66%, #f4e2a8 70%, #a8842e 82%); color: #fff; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3); font-family: var(--ds-font-display); }
+[data-ds-theme="pinstripe"] .ds-button[data-variant="solid"] { background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.12), transparent 60%); letter-spacing: 0.06em; }
+[data-ds-theme="pinstripe"] .ds-divider { border: 0; height: 2px; background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--ds-color-text) 40%, transparent) 0 5px, transparent 5px 8px); }
+[data-ds-theme="pinstripe"] .ds-badge { border-radius: 1px; border-left: 3px solid var(--ds-color-accent); letter-spacing: 0.14em; }
+[data-ds-theme="pinstripe"] .ds-heading { letter-spacing: -0.01em; }
+[data-ds-theme="pinstripe"] .ds-progress { height: 4px; border-radius: 0; }
+[data-ds-theme="pinstripe"] .ds-progress__bar { border-radius: 0; }

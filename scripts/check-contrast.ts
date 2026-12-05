@@ -259,6 +259,38 @@ import { lift } from "@dsh/theme-lift";
 import { amphora } from "@dsh/theme-amphora";
 import { toile } from "@dsh/theme-toile";
 import { loom } from "@dsh/theme-loom";
+import { sashiko } from "@dsh/theme-sashiko";
+import { lace } from "@dsh/theme-lace";
+import { radar } from "@dsh/theme-radar";
+import { zest } from "@dsh/theme-zest";
+import { maki } from "@dsh/theme-maki";
+import { steamer } from "@dsh/theme-steamer";
+import { noren } from "@dsh/theme-noren";
+import { truckart } from "@dsh/theme-truckart";
+import { kolam } from "@dsh/theme-kolam";
+import { henna } from "@dsh/theme-henna";
+import { otomi } from "@dsh/theme-otomi";
+import { cell } from "@dsh/theme-cell";
+import { mount } from "@dsh/theme-mount";
+import { passport } from "@dsh/theme-passport";
+import { tintype } from "@dsh/theme-tintype";
+import { rubberhose } from "@dsh/theme-rubberhose";
+import { kawaii } from "@dsh/theme-kawaii";
+import { datamosh } from "@dsh/theme-datamosh";
+import { safari } from "@dsh/theme-safari";
+import { sakura } from "@dsh/theme-sakura";
+import { lantern } from "@dsh/theme-lantern";
+import { murano } from "@dsh/theme-murano";
+import { candle } from "@dsh/theme-candle";
+import { granny } from "@dsh/theme-granny";
+import { tiedye } from "@dsh/theme-tiedye";
+import { ikat } from "@dsh/theme-ikat";
+import { paisley } from "@dsh/theme-paisley";
+import { pinstripe } from "@dsh/theme-pinstripe";
+import { sneaker } from "@dsh/theme-sneaker";
+import { surf } from "@dsh/theme-surf";
+import { lucha } from "@dsh/theme-lucha";
+import { darts } from "@dsh/theme-darts";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -283,6 +315,10 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   morpho, photobooth, hopscotch, snowglobe, burrow, zipper, balloon, goban, almanac, runway, screenplay, cargo,
   deck, barn, jukebox, hello, karaoke, cloisonne, rosette, rotary, abacus, spine, cutout, bonsai,
   vista, blocks, paintby, vend, lift, amphora, toile, loom,
+  sashiko, lace, radar, zest, maki, steamer, noren, truckart, kolam, henna, otomi, cell,
+  mount, passport, tintype, rubberhose,
+  kawaii, datamosh, safari, sakura, lantern, murano, candle, granny, tiedye, ikat, paisley, pinstripe,
+  sneaker, surf, lucha, darts,
 ];
 let failures = 0;
 

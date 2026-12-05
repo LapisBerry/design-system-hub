@@ -255,6 +255,38 @@ import { lift } from "@dsh/theme-lift";
 import { amphora } from "@dsh/theme-amphora";
 import { toile } from "@dsh/theme-toile";
 import { loom } from "@dsh/theme-loom";
+import { sashiko } from "@dsh/theme-sashiko";
+import { lace } from "@dsh/theme-lace";
+import { radar } from "@dsh/theme-radar";
+import { zest } from "@dsh/theme-zest";
+import { maki } from "@dsh/theme-maki";
+import { steamer } from "@dsh/theme-steamer";
+import { noren } from "@dsh/theme-noren";
+import { truckart } from "@dsh/theme-truckart";
+import { kolam } from "@dsh/theme-kolam";
+import { henna } from "@dsh/theme-henna";
+import { otomi } from "@dsh/theme-otomi";
+import { cell } from "@dsh/theme-cell";
+import { mount } from "@dsh/theme-mount";
+import { passport } from "@dsh/theme-passport";
+import { tintype } from "@dsh/theme-tintype";
+import { rubberhose } from "@dsh/theme-rubberhose";
+import { kawaii } from "@dsh/theme-kawaii";
+import { datamosh } from "@dsh/theme-datamosh";
+import { safari } from "@dsh/theme-safari";
+import { sakura } from "@dsh/theme-sakura";
+import { lantern } from "@dsh/theme-lantern";
+import { murano } from "@dsh/theme-murano";
+import { candle } from "@dsh/theme-candle";
+import { granny } from "@dsh/theme-granny";
+import { tiedye } from "@dsh/theme-tiedye";
+import { ikat } from "@dsh/theme-ikat";
+import { paisley } from "@dsh/theme-paisley";
+import { pinstripe } from "@dsh/theme-pinstripe";
+import { sneaker } from "@dsh/theme-sneaker";
+import { surf } from "@dsh/theme-surf";
+import { lucha } from "@dsh/theme-lucha";
+import { darts } from "@dsh/theme-darts";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -513,6 +545,38 @@ import "@dsh/theme-lift/theme.css";
 import "@dsh/theme-amphora/theme.css";
 import "@dsh/theme-toile/theme.css";
 import "@dsh/theme-loom/theme.css";
+import "@dsh/theme-sashiko/theme.css";
+import "@dsh/theme-lace/theme.css";
+import "@dsh/theme-radar/theme.css";
+import "@dsh/theme-zest/theme.css";
+import "@dsh/theme-maki/theme.css";
+import "@dsh/theme-steamer/theme.css";
+import "@dsh/theme-noren/theme.css";
+import "@dsh/theme-truckart/theme.css";
+import "@dsh/theme-kolam/theme.css";
+import "@dsh/theme-henna/theme.css";
+import "@dsh/theme-otomi/theme.css";
+import "@dsh/theme-cell/theme.css";
+import "@dsh/theme-mount/theme.css";
+import "@dsh/theme-passport/theme.css";
+import "@dsh/theme-tintype/theme.css";
+import "@dsh/theme-rubberhose/theme.css";
+import "@dsh/theme-kawaii/theme.css";
+import "@dsh/theme-datamosh/theme.css";
+import "@dsh/theme-safari/theme.css";
+import "@dsh/theme-sakura/theme.css";
+import "@dsh/theme-lantern/theme.css";
+import "@dsh/theme-murano/theme.css";
+import "@dsh/theme-candle/theme.css";
+import "@dsh/theme-granny/theme.css";
+import "@dsh/theme-tiedye/theme.css";
+import "@dsh/theme-ikat/theme.css";
+import "@dsh/theme-paisley/theme.css";
+import "@dsh/theme-pinstripe/theme.css";
+import "@dsh/theme-sneaker/theme.css";
+import "@dsh/theme-surf/theme.css";
+import "@dsh/theme-lucha/theme.css";
+import "@dsh/theme-darts/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -772,6 +836,38 @@ export const THEMES: ThemeDefinition[] = [
   amphora,
   toile,
   loom,
+  sashiko,
+  lace,
+  radar,
+  zest,
+  maki,
+  steamer,
+  noren,
+  truckart,
+  kolam,
+  henna,
+  otomi,
+  cell,
+  mount,
+  passport,
+  tintype,
+  rubberhose,
+  kawaii,
+  datamosh,
+  safari,
+  sakura,
+  lantern,
+  murano,
+  candle,
+  granny,
+  tiedye,
+  ikat,
+  paisley,
+  pinstripe,
+  sneaker,
+  surf,
+  lucha,
+  darts,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

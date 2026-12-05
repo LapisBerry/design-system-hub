@@ -1,0 +1,14 @@
+/* Rubberhose personality: 1930s cartoon: bouncy rubber-hose shapes, film grain, inkwell black. */
+
+[data-ds-theme="rubberhose"] { background: radial-gradient(circle, rgba(0, 0, 0, 0.06) 0 0.6px, transparent 1px) 0 0 / 3px 3px, var(--ds-color-bg); }
+[data-ds-theme="rubberhose"] .ds-card[data-variant="elevated"] { border: 3px solid var(--ds-color-text); border-radius: 28px 28px 28px 6px; }
+[data-ds-theme="rubberhose"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(0, 0, 0, 0.12) 0 0.7px, transparent 1px) 0 0 / 4px 4px, var(--ds-color-surface-alt); border: 2.5px solid var(--ds-color-text); }
+[data-ds-theme="rubberhose"] .ds-avatar { background: radial-gradient(ellipse 12% 20% at 38% 40%, var(--ds-color-text) 92%, transparent), radial-gradient(ellipse 12% 20% at 62% 40%, var(--ds-color-text) 92%, transparent), radial-gradient(ellipse 30% 20% at 50% 30%, #faf8f2 0 96%, transparent), var(--ds-color-surface); border: 2.5px solid var(--ds-color-text); color: transparent; }
+[data-ds-theme="rubberhose"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="rubberhose"] .ds-button { border: 2.5px solid var(--ds-color-text); font-family: var(--ds-font-display); font-size: 1.1em; letter-spacing: 0.04em; }
+[data-ds-theme="rubberhose"] .ds-button:hover { animation: rh-bounce 0.5s var(--ds-easing); }
+[data-ds-theme="rubberhose"] .ds-button:active { transform: scale(1.08, 0.86); }
+[data-ds-theme="rubberhose"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle at 50% 0, transparent 0 7px, var(--ds-color-text) 7.5px 9.5px, transparent 10px) 0 0 / 20px 10px repeat-x, radial-gradient(circle at 50% 100%, transparent 0 7px, var(--ds-color-text) 7.5px 9.5px, transparent 10px) 10px 0 / 20px 10px repeat-x; }
+[data-ds-theme="rubberhose"] .ds-progress { height: 16px; border: 2.5px solid var(--ds-color-text); background: repeating-linear-gradient(90deg, transparent 0 6px, var(--ds-color-text) 6px 10px) 0 2px / 100% 3px no-repeat, repeating-linear-gradient(90deg, transparent 0 6px, var(--ds-color-text) 6px 10px) 0 calc(100% - 2px) / 100% 3px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="rubberhose"] .ds-badge { border: 2px solid var(--ds-color-text); }
+@keyframes rh-bounce { 0%, 100% { transform: scale(1); } 30% { transform: scale(1.1, 0.88); } 60% { transform: scale(0.94, 1.08); } }

@@ -1,0 +1,13 @@
+/* Lantern personality: paper lanterns: ribbed red globes, gold caps, silk tassels. */
+
+[data-ds-theme="lantern"] { background: radial-gradient(circle, rgba(255, 107, 87, 0.55) 0 4px, rgba(255, 107, 87, 0.12) 6px, transparent 12px) 0 24px / 70px 40px repeat-x, var(--ds-color-bg); }
+[data-ds-theme="lantern"] .ds-card[data-variant="elevated"] { border: 0; border-radius: 40px / 24px; padding-top: calc(var(--ds-space-5) + 10px); padding-bottom: calc(var(--ds-space-5) + 10px); background: linear-gradient(#f2c35a 0 0) 50% 0 / 60% 8px no-repeat, linear-gradient(#f2c35a 0 0) 50% 100% / 60% 8px no-repeat, repeating-linear-gradient(90deg, transparent 0 22px, rgba(0, 0, 0, 0.18) 22px 24px), radial-gradient(ellipse at 50% 50%, #a8322a, #6e1c22 90%); color: #fbeee2; box-shadow: 0 0 40px rgba(255, 107, 87, 0.25); }
+[data-ds-theme="lantern"] .ds-card[data-variant="elevated"] * { color: inherit; }
+[data-ds-theme="lantern"] .ds-avatar { background: repeating-linear-gradient(90deg, transparent 0 6px, rgba(0, 0, 0, 0.2) 6px 7px), radial-gradient(circle at 50% 50%, #ffcf7a, #e0402e 55%, #8a1e1e); color: #1b1220; border-radius: 46% / 40%; box-shadow: 0 -4px 0 -1px #f2c35a, 0 4px 0 -1px #f2c35a, 0 0 18px rgba(255, 107, 87, 0.5); }
+[data-ds-theme="lantern"] .ds-badge { position: relative; margin-bottom: 10px; }
+[data-ds-theme="lantern"] .ds-badge::after { content: ""; position: absolute; left: 50%; top: 100%; width: 4px; height: 10px; margin-left: -2px; background: linear-gradient(#f2c35a 0 3px, #ff6b57 3px); border-radius: 0 0 2px 2px; }
+[data-ds-theme="lantern"] .ds-divider { border: 0; height: 14px; background: radial-gradient(ellipse 5px 6px, #ff6b57 92%, transparent) 0 6px / 30px 14px repeat-x, linear-gradient(#8a6a4a 0 0) 0 2px / 100% 1px no-repeat; filter: drop-shadow(0 0 3px rgba(255, 107, 87, 0.6)); }
+[data-ds-theme="lantern"] .ds-spinner { border-radius: 46% / 40%; border: 2px solid #f2c35a; background: radial-gradient(circle, #ffcf7a, #e0402e 70%); animation: ln-sway 1.6s ease-in-out infinite; transform-origin: 50% -6px; }
+[data-ds-theme="lantern"] .ds-progress__bar { box-shadow: 0 0 12px var(--_tone); background: linear-gradient(90deg, color-mix(in srgb, var(--_tone) 60%, #fff), var(--_tone)); }
+[data-ds-theme="lantern"] .ds-heading[data-size="6"], [data-ds-theme="lantern"] .ds-heading[data-size="5"] { color: #f2c35a; text-shadow: 0 0 16px rgba(242, 195, 90, 0.35); }
+@keyframes ln-sway { 0%, 100% { transform: rotate(-8deg); } 50% { transform: rotate(8deg); } }

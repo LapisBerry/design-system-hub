@@ -1,0 +1,14 @@
+/* Datamosh personality: datamosh glitch: RGB split, smeared blocks, sliced frames. */
+
+[data-ds-theme="datamosh"] .ds-heading { text-shadow: -2px 0 #ff2e63, 2px 0 #00e5ff; }
+[data-ds-theme="datamosh"] .ds-heading:hover { animation: dm-jit 0.3s steps(2) 2; }
+[data-ds-theme="datamosh"] .ds-card[data-variant="elevated"] { border: 1px solid #2a2a33; background: linear-gradient(90deg, transparent 0 6px, rgba(0, 229, 255, 0.08) 6px) 0 32% / 100% 6px no-repeat, linear-gradient(90deg, rgba(255, 46, 99, 0.1) 0 70%, transparent 70%) 14px 68% / 100% 4px no-repeat, var(--ds-color-surface); box-shadow: 6px 0 0 -2px rgba(255, 46, 99, 0.6), -6px 0 0 -2px rgba(0, 229, 255, 0.6); }
+[data-ds-theme="datamosh"] .ds-card[data-variant="filled"] { background: conic-gradient(from 90deg at 50% 50%, #1a1a20 0 25%, #22222b 0 50%, #16161b 0 75%, #1f1f27 0) 0 0 / 16px 16px, var(--ds-color-surface-alt); }
+[data-ds-theme="datamosh"] .ds-avatar { border-radius: 0; background: linear-gradient(90deg, #ff2e63 0 20%, #ffd23c 20% 35%, #b8ff3c 35% 55%, #00e5ff 55% 80%, #7a5cff 80%); background-size: 100% 25%; color: #09090b; font-family: var(--ds-font-mono); box-shadow: 3px 0 0 #00e5ff; }
+[data-ds-theme="datamosh"] .ds-divider { border: 0; height: 3px; background: linear-gradient(90deg, #2a2a33 0 40%, transparent 40% 41%, #ff2e63 41% 55%, transparent 55% 56%, #2a2a33 56%); transform: skewX(-20deg); }
+[data-ds-theme="datamosh"] .ds-progress { border-radius: 0; height: 10px; }
+[data-ds-theme="datamosh"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, var(--_tone) 0 70%, transparent 70% 74%, var(--_tone) 74% 90%, transparent 90% 93%, var(--_tone) 93%); }
+[data-ds-theme="datamosh"] .ds-button { text-transform: uppercase; letter-spacing: 0.12em; }
+[data-ds-theme="datamosh"] .ds-button:active { transform: translateX(3px) skewX(-8deg); box-shadow: -3px 0 0 #ff2e63, 3px 0 0 #00e5ff; }
+[data-ds-theme="datamosh"] .ds-badge { border-radius: 0; font-family: var(--ds-font-mono); }
+@keyframes dm-jit { 0% { transform: translate(0); } 50% { transform: translate(-2px, 1px); clip-path: inset(10% 0 40% 0); } 100% { transform: translate(2px, -1px); } }

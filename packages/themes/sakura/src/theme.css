@@ -1,0 +1,13 @@
+/* Sakura personality: hanami: cherry blossoms, drifting petals, spring haze. */
+
+[data-ds-theme="sakura"] { --sk-bloom: radial-gradient(circle at 50% 30%, #f7b7cc 0 22%, transparent 24%), radial-gradient(circle at 70% 46%, #f7b7cc 0 22%, transparent 24%), radial-gradient(circle at 62% 70%, #f7b7cc 0 22%, transparent 24%), radial-gradient(circle at 38% 70%, #f7b7cc 0 22%, transparent 24%), radial-gradient(circle at 30% 46%, #f7b7cc 0 22%, transparent 24%), radial-gradient(circle, #fde7a8 0 12%, transparent 13%); background: radial-gradient(ellipse 4px 2.5px, rgba(240, 150, 180, 0.45) 98%, transparent) 0 0 / 140px 110px, radial-gradient(ellipse 3px 2px, rgba(240, 150, 180, 0.35) 98%, transparent) 60px 50px / 170px 130px, var(--ds-color-bg); }
+[data-ds-theme="sakura"] .ds-card[data-variant="elevated"] { position: relative; overflow: visible; }
+[data-ds-theme="sakura"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: -10px; right: -10px; width: 34px; height: 34px; background: var(--sk-bloom); transform: rotate(18deg); }
+[data-ds-theme="sakura"] .ds-card[data-variant="filled"] { background: var(--sk-bloom) 0 0 / 40px 40px, var(--sk-bloom) 20px 20px / 40px 40px, var(--ds-color-surface-alt); background-blend-mode: normal; }
+[data-ds-theme="sakura"] .ds-avatar { background: var(--sk-bloom), #fff4f7; color: #8c4a3a; box-shadow: 0 0 0 1px #efd6dc; }
+[data-ds-theme="sakura"] .ds-avatar > * { background: #fde7a8; border-radius: 999px; padding: 1px 4px; font-size: 0.8em; }
+[data-ds-theme="sakura"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle, #f7b7cc 0 3.5px, transparent 4px) 6px 0 / 46px 6px repeat-x, radial-gradient(circle, #e78fae 0 2.5px, transparent 3px) 28px 6px / 46px 6px repeat-x, linear-gradient(#8c4a3a 0 0) 0 50% / 100% 1.5px no-repeat; }
+[data-ds-theme="sakura"] .ds-spinner { border: 0; background: var(--sk-bloom); animation-duration: 2.4s; }
+[data-ds-theme="sakura"] .ds-progress { height: 8px; background: linear-gradient(#8c4a3a 0 0) 0 50% / 100% 2px no-repeat; }
+[data-ds-theme="sakura"] .ds-progress__bar { background: radial-gradient(circle, var(--_tone) 0 3.5px, transparent 4px) 0 50% / 10px 8px repeat-x; }
+[data-ds-theme="sakura"] .ds-heading[data-size="6"], [data-ds-theme="sakura"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }

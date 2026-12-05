@@ -1,0 +1,13 @@
+/* Passport personality: passport pages: entry stamps, machine-readable lines, visas. */
+
+[data-ds-theme="passport"] .ds-card[data-variant="elevated"] { position: relative; padding-bottom: calc(var(--ds-space-5) + 30px); background: repeating-radial-gradient(ellipse at 0 120%, transparent 0 9px, rgba(31, 107, 107, 0.08) 9px 10px), repeating-radial-gradient(ellipse at 100% -20%, transparent 0 11px, rgba(109, 31, 47, 0.06) 11px 12px), var(--ds-color-surface); }
+[data-ds-theme="passport"] .ds-card[data-variant="elevated"]::after { content: "P<UTOPIA<<TRAVELLER<<<<<<<<<<<<<<<<<<<<<<"; position: absolute; left: var(--ds-space-5); right: var(--ds-space-5); bottom: 10px; overflow: hidden; white-space: nowrap; font: 12px var(--ds-font-mono); letter-spacing: 0.18em; color: var(--ds-color-text-muted); }
+[data-ds-theme="passport"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 50% 45%, transparent 0 26px, rgba(226, 194, 122, 0.55) 27px 29px, transparent 30px), #6d1f2f; color: #f5e6c8; }
+[data-ds-theme="passport"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="passport"] .ds-avatar { border-radius: 3px; background: linear-gradient(transparent 55%, rgba(0, 0, 0, 0.08) 55%), linear-gradient(135deg, #d9d2bd, #b7ae95); color: #1f1e2a; box-shadow: 10px 0 0 -3px rgba(109, 31, 47, 0.18); filter: grayscale(0.5); }
+[data-ds-theme="passport"] .ds-badge { border-radius: 999px; border: 2px solid currentColor; background: transparent !important; color: #6a2e8a; transform: rotate(-8deg); font-family: var(--ds-font-display); letter-spacing: 0.1em; box-shadow: inset 0 0 0 2px var(--ds-color-surface), inset 0 0 0 3px currentColor; }
+[data-ds-theme="passport"] .ds-badge:nth-child(2n) { transform: rotate(6deg); color: #1f6b6b; }
+[data-ds-theme="passport"] .ds-divider { border: 0; height: 10px; background: linear-gradient(135deg, transparent 0 50%, var(--ds-color-border) 50% 60%, transparent 60%) 0 0 / 10px 10px repeat-x, linear-gradient(45deg, transparent 0 40%, var(--ds-color-border) 40% 50%, transparent 50%) 0 0 / 10px 10px repeat-x; }
+[data-ds-theme="passport"] .ds-heading { text-transform: uppercase; color: var(--ds-color-primary); }
+[data-ds-theme="passport"] .ds-progress { border-radius: 0; height: 6px; }
+[data-ds-theme="passport"] .ds-progress__bar { border-radius: 0; }

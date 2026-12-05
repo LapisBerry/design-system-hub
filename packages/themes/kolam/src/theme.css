@@ -1,0 +1,12 @@
+/* Kolam personality: kolam: rice-flour dot grids, looping lines on earth. */
+
+[data-ds-theme="kolam"] { background: radial-gradient(circle, color-mix(in srgb, var(--ds-color-primary) 20%, transparent) 0 1.5px, transparent 2px) 0 0 / 24px 24px, var(--ds-color-bg); }
+[data-ds-theme="kolam"] .ds-card[data-variant="elevated"] { outline: 2px solid color-mix(in srgb, var(--ds-color-primary) 70%, transparent); outline-offset: -8px; border-radius: 18px; background: radial-gradient(circle at 8px 8px, var(--ds-color-primary) 0 3px, transparent 3.5px), radial-gradient(circle at calc(100% - 8px) 8px, var(--ds-color-primary) 0 3px, transparent 3.5px), radial-gradient(circle at 8px calc(100% - 8px), var(--ds-color-primary) 0 3px, transparent 3.5px), radial-gradient(circle at calc(100% - 8px) calc(100% - 8px), var(--ds-color-primary) 0 3px, transparent 3.5px), var(--ds-color-surface); }
+[data-ds-theme="kolam"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, #fffaf4 0 2px, transparent 2.5px) 0 0 / 20px 20px, #9a3b22; color: #fffaf4; }
+[data-ds-theme="kolam"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="kolam"] .ds-avatar { background: radial-gradient(circle, #fffaf4 0 12%, transparent 13%), repeating-conic-gradient(#9a3b22 0 22.5deg, #b7791f 22.5deg 45deg); color: #fffaf4; box-shadow: 0 0 0 2px #fffaf4, 0 0 0 4px #9a3b22; }
+[data-ds-theme="kolam"] .ds-divider { border: 0; height: 14px; background: radial-gradient(circle, var(--ds-color-accent) 0 2.5px, transparent 3px) 7px 50% / 14px 14px repeat-x, radial-gradient(circle, transparent 0 5px, var(--ds-color-primary) 5.5px 6.5px, transparent 7px) 0 50% / 14px 14px repeat-x; }
+[data-ds-theme="kolam"] .ds-progress { height: 10px; background: radial-gradient(circle, var(--ds-color-border) 0 3.5px, transparent 4px) 0 50% / 12px 10px repeat-x; border-radius: 0; }
+[data-ds-theme="kolam"] .ds-progress__bar { border-radius: 0; background: radial-gradient(circle, var(--_tone) 0 3.5px, transparent 4px) 0 50% / 12px 10px repeat-x; }
+[data-ds-theme="kolam"] .ds-heading[data-size="6"], [data-ds-theme="kolam"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+[data-ds-theme="kolam"] .ds-badge { border-radius: 999px; }

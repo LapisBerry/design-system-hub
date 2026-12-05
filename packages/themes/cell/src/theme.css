@@ -1,0 +1,14 @@
+/* Cell personality: spreadsheet: lettered column headers, cell grids, fill handles. */
+
+[data-ds-theme="cell"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-5) + 20px); padding-left: calc(var(--ds-space-5) + 26px); background: linear-gradient(var(--ds-color-surface-alt) 0 0) 0 0 / 100% 20px no-repeat, linear-gradient(var(--ds-color-surface-alt) 0 0) 0 0 / 26px 100% no-repeat, repeating-linear-gradient(90deg, transparent 0 79px, var(--ds-color-border) 79px 80px) 26px 0 / 100% 20px no-repeat, var(--ds-color-surface); border: 1px solid var(--ds-color-border); }
+[data-ds-theme="cell"] .ds-card[data-variant="elevated"]::before { content: "A          B          C          D"; position: absolute; top: 2px; left: 60px; font: 600 11px var(--ds-font-display); color: var(--ds-color-text-muted); white-space: pre; letter-spacing: 0.4em; }
+[data-ds-theme="cell"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(0deg, var(--ds-color-border) 0 1px, transparent 1px 24px), repeating-linear-gradient(90deg, var(--ds-color-border) 0 1px, transparent 1px 80px), var(--ds-color-surface); }
+[data-ds-theme="cell"] :focus-visible { outline: 2px solid var(--ds-color-primary) !important; outline-offset: 0 !important; box-shadow: 4px 4px 0 -1px var(--ds-color-surface), 4px 4px 0 1px var(--ds-color-primary) !important; }
+[data-ds-theme="cell"] .ds-badge { border-radius: 0; border: 0; font-family: var(--ds-font-mono); }
+[data-ds-theme="cell"] .ds-divider { border-top: 1px solid var(--ds-color-border); box-shadow: 0 3px 0 -2px var(--ds-color-border); }
+[data-ds-theme="cell"] .ds-progress { height: 16px; border-radius: 0; background: var(--ds-color-surface); border: 1px solid var(--ds-color-border); }
+[data-ds-theme="cell"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, var(--_tone), color-mix(in srgb, var(--_tone) 25%, var(--ds-color-surface))); }
+[data-ds-theme="cell"] .ds-avatar { border-radius: 2px; background: var(--ds-color-surface-alt); border: 1px solid var(--ds-color-border); color: var(--ds-color-primary); font-family: var(--ds-font-mono); }
+[data-ds-theme="cell"] .ds-tabs[data-variant="enclosed"] .ds-tabs__tab { border-radius: 0; font-size: 0.9em; }
+[data-ds-theme="cell"] .ds-tabs[data-variant="enclosed"] .ds-tabs__tab[data-state="active"] { color: var(--ds-color-primary); box-shadow: inset 0 -3px 0 var(--ds-color-primary); }
+[data-ds-theme="cell"] .ds-input, [data-ds-theme="cell"] .ds-select__control, [data-ds-theme="cell"] .ds-textarea { border-radius: 0; }
