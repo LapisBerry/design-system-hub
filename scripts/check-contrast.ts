@@ -291,6 +291,38 @@ import { sneaker } from "@dsh/theme-sneaker";
 import { surf } from "@dsh/theme-surf";
 import { lucha } from "@dsh/theme-lucha";
 import { darts } from "@dsh/theme-darts";
+import { cue } from "@dsh/theme-cue";
+import { tennis } from "@dsh/theme-tennis";
+import { dugout } from "@dsh/theme-dugout";
+import { pitlane } from "@dsh/theme-pitlane";
+import { boulder } from "@dsh/theme-boulder";
+import { campfire } from "@dsh/theme-campfire";
+import { merit } from "@dsh/theme-merit";
+import { jetset } from "@dsh/theme-jetset";
+import { rarity } from "@dsh/theme-rarity";
+import { pocket } from "@dsh/theme-pocket";
+import { typebar } from "@dsh/theme-typebar";
+import { eyechart } from "@dsh/theme-eyechart";
+import { insecta } from "@dsh/theme-insecta";
+import { starchart } from "@dsh/theme-starchart";
+import { koi } from "@dsh/theme-koi";
+import { aviary } from "@dsh/theme-aviary";
+import { dairy } from "@dsh/theme-dairy";
+import { bakery } from "@dsh/theme-bakery";
+import { crema } from "@dsh/theme-crema";
+import { cellar } from "@dsh/theme-cellar";
+import { taproom } from "@dsh/theme-taproom";
+import { nutrition } from "@dsh/theme-nutrition";
+import { scoop } from "@dsh/theme-scoop";
+import { spice } from "@dsh/theme-spice";
+import { boba } from "@dsh/theme-boba";
+import { dancheong } from "@dsh/theme-dancheong";
+import { bojagi } from "@dsh/theme-bojagi";
+import { kranok } from "@dsh/theme-kranok";
+import { matryoshka } from "@dsh/theme-matryoshka";
+import { stela } from "@dsh/theme-stela";
+import { saucer } from "@dsh/theme-saucer";
+import { theorem } from "@dsh/theme-theorem";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -319,6 +351,10 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   mount, passport, tintype, rubberhose,
   kawaii, datamosh, safari, sakura, lantern, murano, candle, granny, tiedye, ikat, paisley, pinstripe,
   sneaker, surf, lucha, darts,
+  cue, tennis, dugout, pitlane, boulder, campfire, merit, jetset, rarity, pocket, typebar, eyechart,
+  insecta, starchart, koi, aviary,
+  dairy, bakery, crema, cellar, taproom, nutrition, scoop, spice, boba, dancheong, bojagi, kranok,
+  matryoshka, stela, saucer, theorem,
 ];
 let failures = 0;
 

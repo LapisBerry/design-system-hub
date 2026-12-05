@@ -1,0 +1,13 @@
+/* Dugout personality: ballpark: red stitched seams, diamond infield, scoreboard script. */
+
+[data-ds-theme="dugout"] { --dg-stitch: repeating-linear-gradient(60deg, transparent 0 3px, #c0262d 3px 5px, transparent 5px 8px); }
+[data-ds-theme="dugout"] .ds-card[data-variant="elevated"] { position: relative; overflow: hidden; }
+[data-ds-theme="dugout"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; top: -60px; right: -60px; width: 120px; height: 120px; border-radius: 50%; border: 2px solid rgba(192, 38, 45, 0.4); box-shadow: 0 0 0 6px transparent; background: radial-gradient(circle, transparent 0 57px, transparent 57px); outline: 2px dashed rgba(192, 38, 45, 0.55); outline-offset: 4px; }
+[data-ds-theme="dugout"] .ds-card[data-variant="filled"] { background: linear-gradient(45deg, transparent calc(50% - 1px), rgba(255, 255, 255, 0.8) calc(50% - 1px) calc(50% + 1px), transparent 0), linear-gradient(-45deg, transparent calc(50% - 1px), rgba(255, 255, 255, 0.8) calc(50% - 1px) calc(50% + 1px), transparent 0), radial-gradient(circle, rgba(0, 0, 0, 0.06) 0 1px, transparent 1.5px) 0 0 / 4px 4px, #d9a676; color: #18213a; }
+[data-ds-theme="dugout"] .ds-avatar { background: radial-gradient(circle at -18% 50%, transparent 0 52%, #c0262d 53% 55%, transparent 56%), radial-gradient(circle at 118% 50%, transparent 0 52%, #c0262d 53% 55%, transparent 56%), radial-gradient(circle at 35% 30%, #ffffff, #efe8d8 70%); color: #1b2a52; font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.45); box-shadow: inset -3px -4px 6px rgba(0, 0, 0, 0.12); }
+[data-ds-theme="dugout"] .ds-button { font-family: var(--ds-font-display); font-size: 1.25em; text-transform: none; letter-spacing: 0; }
+[data-ds-theme="dugout"] .ds-badge { border-radius: 2px 12px 12px 2px; }
+[data-ds-theme="dugout"] .ds-divider { border: 0; height: 6px; background: var(--dg-stitch); }
+[data-ds-theme="dugout"] .ds-progress { height: 14px; background: linear-gradient(45deg, transparent 40%, #fffbf2 40% 60%, transparent 60%) 0 50% / 25% 14px repeat-x, var(--ds-color-surface-alt); }
+[data-ds-theme="dugout"] .ds-progress__bar { background: var(--_tone); }
+[data-ds-theme="dugout"] .ds-heading[data-size="6"], [data-ds-theme="dugout"] .ds-heading[data-size="5"], [data-ds-theme="dugout"] .ds-heading[data-size="4"] { color: var(--ds-color-primary); transform: rotate(-3deg); transform-origin: left; text-shadow: 2px 2px 0 rgba(192, 38, 45, 0.25); }

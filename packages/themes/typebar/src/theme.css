@@ -1,0 +1,13 @@
+/* Typebar personality: manual typewriters: round glass keys, two-tone ribbon, carriage return. */
+
+[data-ds-theme="typebar"] .ds-card[data-variant="elevated"] { position: relative; padding-top: calc(var(--ds-space-5) + 18px); background: repeating-linear-gradient(90deg, #4d514c 0 1px, transparent 1px 10px) 0 0 / 100% 6px no-repeat, linear-gradient(#cdd3c9 0 0) 0 12px / 100% 1px no-repeat, var(--ds-color-surface); box-shadow: 0 -6px 0 -2px #2f4a3c, var(--ds-shadow-md); }
+[data-ds-theme="typebar"] .ds-card[data-variant="filled"] { background: linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)), radial-gradient(circle, rgba(0, 0, 0, 0.05) 0 1px, transparent 1.5px) 0 0 / 3px 3px, #e9eef7; }
+[data-ds-theme="typebar"] .ds-button { border-radius: 999px; aspect-ratio: auto; box-shadow: inset 0 0 0 3px #b9bdc0, inset 0 0 0 5px #6f7376, 0 4px 0 #2f4a3c; }
+[data-ds-theme="typebar"] .ds-button[data-variant="solid"] { background-image: radial-gradient(ellipse 70% 40% at 50% 20%, rgba(255, 255, 255, 0.35), transparent); }
+[data-ds-theme="typebar"] .ds-button:active { transform: translateY(4px); box-shadow: inset 0 0 0 3px #b9bdc0, inset 0 0 0 5px #6f7376, 0 0 0 #2f4a3c; }
+[data-ds-theme="typebar"] .ds-badge { border-radius: 2px; background: linear-gradient(#1b1d1b 0 50%, #b3261e 50%) !important; color: #fff !important; font-family: var(--ds-font-mono); }
+[data-ds-theme="typebar"] .ds-avatar { border-radius: 3px; background: linear-gradient(90deg, #a6a9ab, #e3e5e6 40%, #8a8d90); color: #1b1d1b; font-family: var(--ds-font-mono); font-weight: 700; }
+[data-ds-theme="typebar"] .ds-divider { border: 0; height: 8px; background: repeating-linear-gradient(90deg, #4d514c 0 1px, transparent 1px 8px) 0 100% / 100% 4px no-repeat, repeating-linear-gradient(90deg, #4d514c 0 1px, transparent 1px 40px) 0 0 / 100% 8px no-repeat; }
+[data-ds-theme="typebar"] .ds-progress { height: 8px; border-radius: 0; background: repeating-linear-gradient(90deg, #cdd3c9 0 1px, transparent 1px 6px), var(--ds-color-surface-alt); }
+[data-ds-theme="typebar"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, transparent calc(100% - 4px), #1b1d1b 0), color-mix(in srgb, var(--_tone) 40%, transparent); }
+[data-ds-theme="typebar"] .ds-heading { letter-spacing: 0.01em; }

@@ -1,0 +1,12 @@
+/* Campfire personality: summer camp: crackling embers, felt patches, pine silhouettes. */
+
+[data-ds-theme="campfire"] { background: radial-gradient(circle, rgba(255, 148, 71, 0.7) 0 1.5px, transparent 2px) 20px 30px / 160px 140px, radial-gradient(circle, rgba(255, 196, 90, 0.5) 0 1px, transparent 1.5px) 90px 80px / 190px 170px, linear-gradient(180deg, transparent calc(100% - 50px), rgba(255, 148, 71, 0.08) 100%), var(--ds-color-bg); }
+[data-ds-theme="campfire"] .ds-card[data-variant="elevated"] { background: linear-gradient(0deg, rgba(255, 148, 71, 0.16), transparent 60%), repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.02) 0 1px, transparent 1px 4px), var(--ds-color-surface); border: 1px solid #33443a; }
+[data-ds-theme="campfire"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(90deg, rgba(180, 40, 30, 0.35) 0 14px, transparent 14px 28px), repeating-linear-gradient(0deg, rgba(180, 40, 30, 0.35) 0 14px, transparent 14px 28px), repeating-linear-gradient(45deg, rgba(0, 0, 0, 0.15) 0 1px, transparent 1px 3px), #2a3a30; }
+[data-ds-theme="campfire"] .ds-avatar { background: radial-gradient(circle, #ff9447 0 20%, transparent 22%), #2f5a3a; color: #f6eedd; box-shadow: 0 0 0 3px #f2e1b8, 0 0 0 5px #6b4a2a; outline: 1px dashed rgba(242, 225, 184, 0.6); outline-offset: -5px; font-family: var(--ds-font-display); font-size: calc(var(--_s) * 0.3); }
+[data-ds-theme="campfire"] .ds-button:hover { box-shadow: 0 0 16px rgba(255, 148, 71, 0.45); }
+[data-ds-theme="campfire"] .ds-divider { border: 0; height: 10px; border-radius: 5px; background: repeating-linear-gradient(90deg, #6b4a2a 0 40px, #5a3c20 40px 42px), linear-gradient(#7a5632, #4a321c); background-blend-mode: multiply; }
+[data-ds-theme="campfire"] .ds-spinner { border: 0; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: radial-gradient(ellipse at 50% 80%, #fff2c8, #ff9447 45%, #c8401a 70%, transparent 74%); animation: cf-fl 0.5s ease-in-out infinite alternate; }
+[data-ds-theme="campfire"] .ds-heading[data-size="6"], [data-ds-theme="campfire"] .ds-heading[data-size="5"] { color: #f2e1b8; }
+[data-ds-theme="campfire"] .ds-progress__bar { background: linear-gradient(90deg, #c8401a, var(--_tone)); box-shadow: 0 0 10px var(--_tone); }
+@keyframes cf-fl { from { transform: scale(1, 1); } to { transform: scale(0.92, 1.08) translateY(-1px); } }

@@ -296,6 +296,38 @@ packages/
     surf/               Longboard surf: resin tints, wax bumps, curling wave lips
     lucha/              Lucha libre: masked heroes, ring ropes, fight-night posters (light only)
     darts/              Pub darts: dartboard rings, chalk scoreboards, oche lines
+    cue/                Billiard hall: numbered balls, diamond sights, rail cushions
+    tennis/             Grass-court tennis: mown stripes, white lines, felt balls
+    dugout/             Ballpark: red stitched seams, diamond infield, scoreboard script (light only)
+    pitlane/            Motor racing: chequered flags, tyre treads, start lights
+    boulder/            Climbing gym: coloured holds, chalk dust, plywood walls (light only)
+    campfire/           Summer camp: crackling embers, felt patches, pine silhouettes (dark only)
+    merit/              Merit badges: embroidered roundels, twill sashes, achievement rows
+    jetset/             Jet-age airline: swoosh liveries, porthole windows, departure boards
+    rarity/             Trading cards: framed art boxes, cost gems, rarity symbols
+    pocket/             Handheld console LCD: four shades of pea green, pixel sprites (light only)
+    typebar/            Manual typewriters: round glass keys, two-tone ribbon, carriage return (light only)
+    eyechart/           Optometry: descending letter charts, test lenses, ruled lines
+    insecta/            Entomology drawers: pinned specimens, hand labels, glass-topped cases (light only)
+    starchart/          Celestial atlas: constellation lines, star magnitudes, coordinate grids (dark only)
+    koi/                Koi pond: swimming carp, lily pads, spreading ripples
+    aviary/             Ornithology: speckled eggs, barred feathers, field-note plates
+    dairy/              Creamery: cow spots, glass milk bottles, foil caps (light only)
+    bakery/             Artisan bakery: scored sourdough, floured linen, paper bags
+    crema/              Espresso bar: tiger-striped crema, latte-art hearts, cup rings
+    cellar/             Wine cellar: barrel staves, foil-capped labels, cork rounds (dark only)
+    taproom/            Craft brewery taproom: tap handles, foam heads, keg rings, chalk lists
+    nutrition/          Nutrition facts panels: heavy rules, bold numerals, percent columns (light only)
+    scoop/              Ice-cream parlour: waffle cones, melting drips, rainbow sprinkles (light only)
+    spice/              Spice market: heaped powder cones, brass scoops, burlap sacks
+    boba/               Bubble tea: tapioca pearls, sealed cup film, fat straws (light only)
+    dancheong/          Dancheong: painted temple eaves, lotus rosettes, five-colour bands
+    bojagi/             Bojagi: translucent ramie patchwork, gekki seams, wrapping cloth (light only)
+    kranok/             Thai temple art: gilded kranok flames, lai rot nam gold on black (dark only)
+    matryoshka/         Nesting dolls: rounded doll shapes, painted aprons, folk florals (light only)
+    stela/              Maya stelae: carved glyph blocks, stepped frets, jade and limestone (light only)
+    saucer/             1950s B-movie: flying saucers, tractor beams, ray-gun chrome (dark only)
+    theorem/            Mathematical papers: QED squares, numbered equations, proof boxes
 apps/
   showcase/             Vite + React gallery, compare view, token docs
 scripts/
@@ -604,6 +636,38 @@ pnpm check:contrast
 | **Surf** | Resin-tinted board cards with a wooden stringer, bumpy wax fills, fin and leash-plug avatars, curling wave-lip dividers, building-wave progress | Surf and beach shops, coastal travel, swimwear, outdoor events | Light, dark |
 | **Lucha** | Wrestling-mask avatars, three-rope ring frames with turnbuckle corners, two-ink poster halftone fills, slam-down buttons, belt-plate badges | Events and entertainment, sports bars, games, street food | Light only |
 | **Darts** | Mini dartboard avatars, framed chalkboard scoreboard cards, sisal board fills, numbered segment-plate badges, oche-line dividers, chalk-tick countdown progress | Pubs and bars, sports leagues, scoring apps, game nights | Light, dark |
+| **Cue** | Padded-rail table cards with diamond sights, napped cloth fills with chalk smudges, numbered solid and stripe ball avatars, cue-wood buttons, rack-filling progress | Bars and pool halls, sports leagues, social games, nightlife | Light, dark |
+| **Tennis** | Mown-lawn stripes, white tramline card markings, net-mesh fills, felt-ball avatars with curving seams, grip-wrapped buttons, net-tape dividers | Clubs and tournaments, sports apps, summer events, sportswear | Light, dark |
+| **Dugout** | Red double-stitched baseball avatars, scorecard cards with a seam across the corner, clay infield fills with chalk lines, red stitch-chain dividers, base-rounding progress | Sports leagues, ballpark food, fan merchandise, community teams | Light only |
+| **Pitlane** | Chequered flag card strips, tyre-tread fills, glowing start-light avatars, chamfered pit-board buttons, red and white kerb dividers, sector-coloured lap progress | Motorsport and cars, gaming, energy drinks, fast delivery | Light, dark |
+| **Boulder** | Bolt-hole plywood wall, chunky coloured holds on card corners, chalk-handprint fills, grade-coloured hold avatars, taped grade badges, route-tape dividers | Climbing gyms, fitness and outdoor brands, community sports | Light only |
+| **Campfire** | Pine-silhouette forest night with drifting embers, firelit tent-canvas cards, plaid blanket fills, merrow-edged patch avatars, glowing ember hovers | Camps and outdoor education, scouting, festivals, adventure brands | Dark only |
+| **Merit** | Merrow-edged embroidered roundel avatars, buttoned pocket-flap cards, twill sash fills dotted with badges, stitched tape buttons, badge-by-badge progress | Clubs and youth programmes, courses, achievement apps, community groups | Light, dark |
+| **Jetset** | Two-colour livery swooshes along card bottoms, quilted seat-back fills, porthole-window avatars, tail-fin buttons, cabin-window dividers, arcing flight-path progress | Travel booking, hospitality, retro events, lifestyle brands | Light, dark |
+| **Rarity** | Thick-framed game cards with title bars and corner stat boxes, watermark rules-text fills, elemental cost-gem avatars, rarity-symbol badges, bevelled title-plate buttons | Games and tabletop, collectibles, fantasy fiction, fan communities | Light, dark |
+| **Pocket** | Four-shade green LCD palette, grey-bezel screen cards with a battery lamp, pixel-grid fills, sprite-face avatars, rubbery A and B buttons, segmented health-bar progress | Retro games, indie game studios, toys, playful dashboards | Light only |
+| **Typebar** | Round glass keys in chrome rings that press deep, platen-paper cards with a guide scale, onion-skin fills, two-tone ribbon badges, carriage-slide progress | Writers and journals, newsletters, editorial tools, literary events | Light only |
+| **Eye Chart** | Letter-chart heading steps with a red target line, row-numbered chart boards, astigmatism-fan fills, metal-rim trial-lens avatars, duochrome dividers | Opticians and eyewear, healthcare, accessibility tools, clinics | Light, dark |
+| **Insecta** | Glass-topped mahogany specimen drawers with brass label holders, pin-pocked cork-lining fills, pinned iridescent beetle avatars, tiny specimen-label badges | Natural history, science communication, collectors, nature education | Light only |
+| **Starchart** | Star field with a coordinate grid, degree-ticked chart plates, dotted constellation fills, magnitude-star avatars with spikes, dotted-ecliptic dividers | Astronomy and science, meditation and sleep, horoscopes, night brands | Dark only |
+| **Koi** | Slow ripples on jade water, notched lily-pad cards, rippled fills with passing fish shadows, kohaku and ogon koi avatars, ripple-ring presses | Gardens and wellness, Japanese food and culture, meditation apps | Light, dark |
+| **Aviary** | Speckled robin's-egg and quail-egg avatars, field-guide plates with feather-barred edges, partridge-barring fills, leg-ring badges, quill dividers, nest-filling progress | Birdwatching and nature apps, farm shops, stationery, children's books | Light, dark |
+| **Dairy** | Milk-bottle cards with foil caps, cow-spot hide fills, crimped foil-cap avatars, cream-top buttons, a picket of bottles as dividers, milk-glass progress | Dairies and farm shops, ice-cream and breakfast, grocery delivery | Light only |
+| **Bakery** | Crimped paper-bag cards, flour-dusted linen fills, scored sourdough-loaf avatars, crusty baked-rim buttons, twine price-tag badges, baguette-score dividers | Bakeries and cafés, food markets, recipe sites, neighbourhood shops | Light, dark |
+| **Crema** | Latte-art heart cup avatars, coffee-ring stains on cards, tiger-striped crema fills, dark-roast buttons with a crema lip, bean-row dividers, blonde-to-dark shot progress | Coffee shops and roasters, café apps, breakfast brands, co-working | Light, dark |
+| **Cellar** | Candlelit brick-vault page, deckle-edged engraved label cards, iron-hooped stave fills, stamped cork avatars, claret foil-capsule buttons, rosé-to-red progress | Wineries and wine shops, sommeliers and tastings, fine dining, gifting | Dark only |
+| **Taproom** | Pint-glass cards with foam heads, welded-ring keg-steel fills, crimped bottle-cap avatars, tall tap-handle buttons, ABV tags, amber-to-foam progress | Breweries and bars, beer festivals, menus and delivery, food halls | Light, dark |
+| **Nutrition** | Heavy-framed facts panels with thick and thin rules, plain carton fills, serving-size roundel avatars, flush-right percentage badges, daily-value progress | Food and health apps, nutrition tracking, grocery and meal kits | Light only |
+| **Scoop** | Melting-scoop drips over card tops, waffle-cone grid fills, glossy flavour-scoop avatars, sprinkle-topped buttons, rainbow-sprinkle dividers | Ice-cream and dessert shops, kids' brands, summer campaigns | Light only |
+| **Spice** | Burlap-sack cards with heaped spice cones, coarse burlap fills, ground-spice mound avatars, polished brass-scoop buttons, chalked price badges, whole-spice dividers | Food and grocery, Indian and Middle Eastern restaurants, recipe apps | Light, dark |
+| **Boba** | Sealed-cup cards with tapioca pearls settled at the bottom, milk-tea jelly fills, straw-through-seal avatars, chewy buttons, sweetness chips, pearl-row dividers | Bubble-tea and dessert shops, ordering apps, student brands | Light only |
+| **Dancheong** | Painted eave bands with lotus rosettes on card tops, rosette-pattern fills, five-colour lotus medallion avatars, graded colour-band dividers, cinnabar buttons with malachite edges | Culture and heritage, Korean food and travel, museums, festivals | Light, dark |
+| **Bojagi** | Translucent pieced-ramie cards with gekki seams, overlapping sheer-patch fills, small pieced-square avatars, wrapping-knot buttons, double-stitched seam dividers | Craft and textiles, gift wrap and stationery, Korean culture, calm editorial | Light only |
+| **Kranok** | Black-lacquer page, gilded kranok-flame card frames curling at the corners, gold-leaf pattern fills, gilded lotus-bud avatars, flame-tip gold buttons, kranok-chain dividers | Thai food and culture, spas and hotels, heritage and festivals | Dark only |
+| **Matryoshka** | Headscarf-framed doll-face avatars, rounded doll-shouldered cards with floral apron panels, berry-and-leaf fills on black, lacquer-red buttons, nested outline badges | Toys and gifts, folk craft, children's books, festive retail | Light only |
+| **Stela** | Recessed limestone slabs with stepped-fret borders, glyph-block grid fills, jade-inlaid cartouche avatars, chiselled inset buttons, bar-and-dot numeral badges | Museums and archaeology, travel and culture, history education | Light only |
+| **Saucer** | Domed flying-saucer avatars with rings of lights, lobby cards with tractor beams, green nebula fills, ray-gun chrome buttons, wavy energy-beam dividers, a spinning saucer | Sci-fi games and film nights, novelty food and drink, playful tech | Dark only |
+| **Theorem** | Theorem cards with run-in labels and hollow QED squares, left-ruled proof blocks, italic-initial avatars, parenthesised equation-number badges, number-line progress | Research and academia, technical docs, maths education, publishing | Light, dark |
 
 Every theme passes the contrast checks in `packages/core/src/tokens/contrast.ts` (4.5:1 for body text and primary button labels, 3:1 for large text and UI parts) in every mode it supports.
 

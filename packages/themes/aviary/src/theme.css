@@ -1,0 +1,12 @@
+/* Aviary personality: ornithology: speckled eggs, barred feathers, field-note plates. */
+
+[data-ds-theme="aviary"] .ds-card[data-variant="elevated"] { border-left: 10px solid transparent; border-image: repeating-linear-gradient(170deg, #8a5c22 0 3px, #d8c3a0 3px 6px) 0 0 0 10; background: var(--ds-color-surface) padding-box; }
+[data-ds-theme="aviary"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(170deg, color-mix(in srgb, var(--ds-color-accent) 12%, transparent) 0 2px, transparent 2px 7px), repeating-linear-gradient(10deg, color-mix(in srgb, var(--ds-color-text) 5%, transparent) 0 1px, transparent 1px 9px), var(--ds-color-surface-alt); }
+[data-ds-theme="aviary"] .ds-avatar { border-radius: 50% 50% 50% 50% / 58% 58% 42% 42%; background: radial-gradient(circle, rgba(60, 50, 40, 0.45) 0 1px, transparent 1.5px) 0 0 / 6px 7px, radial-gradient(circle, rgba(60, 50, 40, 0.3) 0 1.5px, transparent 2px) 3px 3px / 9px 8px, #a8d8e0; color: #262019; }
+[data-ds-theme="aviary"] .ds-avatar:nth-child(2n) { background: radial-gradient(ellipse 3px 2px, rgba(40, 30, 20, 0.7) 92%, transparent) 0 0 / 8px 7px, radial-gradient(ellipse 4px 3px, rgba(90, 60, 30, 0.5) 92%, transparent) 4px 3px / 11px 9px, #efe2c6; }
+[data-ds-theme="aviary"] .ds-badge { border-radius: 999px; background-image: linear-gradient(90deg, rgba(255, 255, 255, 0.3) 0 2px, transparent 2px calc(100% - 2px), rgba(255, 255, 255, 0.3) 0); }
+[data-ds-theme="aviary"] .ds-button { border-radius: 999px; }
+[data-ds-theme="aviary"] .ds-divider { border: 0; height: 12px; background: linear-gradient(90deg, transparent 5%, #5c4128 5% 95%, transparent 95%) 0 50% / 100% 1px no-repeat, repeating-linear-gradient(60deg, transparent 0 4px, rgba(92, 65, 40, 0.35) 4px 5px) 10% 0 / 80% 6px no-repeat, repeating-linear-gradient(-60deg, transparent 0 4px, rgba(92, 65, 40, 0.35) 4px 5px) 10% 100% / 80% 6px no-repeat; }
+[data-ds-theme="aviary"] .ds-progress { height: 12px; background: repeating-linear-gradient(80deg, #c9a874 0 2px, #b48e56 2px 4px); }
+[data-ds-theme="aviary"] .ds-progress__bar { background: radial-gradient(ellipse 5px 6px, #a8d8e0 92%, transparent) 0 50% / 12px 12px repeat-x, rgba(0, 0, 0, 0.1); }
+[data-ds-theme="aviary"] .ds-heading[data-size="6"], [data-ds-theme="aviary"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }

@@ -1,0 +1,13 @@
+/* Koi personality: koi pond: swimming carp, lily pads, spreading ripples. */
+
+[data-ds-theme="koi"] { background: repeating-radial-gradient(circle at 80% 20%, transparent 0 30px, rgba(44, 94, 58, 0.05) 30px 31px), repeating-radial-gradient(circle at 15% 85%, transparent 0 24px, rgba(44, 94, 58, 0.05) 24px 25px), var(--ds-color-bg); }
+[data-ds-theme="koi"] .ds-card[data-variant="elevated"] { border-radius: 50% 50% 46% 50% / 30px 30px 30px 30px; border-radius: 34px; background: conic-gradient(from 20deg at 100% 0, var(--ds-color-bg) 0 25deg, transparent 25deg), radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.5), transparent 60%), var(--ds-color-surface); box-shadow: inset 0 0 0 1px rgba(44, 94, 58, 0.15), var(--ds-shadow-md); }
+[data-ds-theme="koi"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 40px 12px at 70% 60%, rgba(20, 36, 32, 0.12) 92%, transparent), repeating-radial-gradient(ellipse at 30% 40%, transparent 0 14px, rgba(255, 255, 255, 0.35) 14px 15px), var(--ds-color-surface-alt); }
+[data-ds-theme="koi"] .ds-avatar { border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: radial-gradient(ellipse 30% 22% at 40% 30%, #d8321f 92%, transparent), radial-gradient(ellipse 24% 18% at 62% 62%, #d8321f 92%, transparent), #fbf8f0; color: transparent; box-shadow: 0 3px 6px rgba(20, 36, 32, 0.2); }
+[data-ds-theme="koi"] .ds-avatar:nth-child(3n+2) { background: radial-gradient(ellipse 30% 22% at 40% 30%, #d8321f 92%, transparent), radial-gradient(circle at 60% 60%, #1a1a1a 0 6%, transparent 7%), radial-gradient(circle at 34% 64%, #1a1a1a 0 5%, transparent 6%), #fbf8f0; }
+[data-ds-theme="koi"] .ds-avatar:nth-child(3n) { background: radial-gradient(ellipse at 40% 30%, #fff2b0, #e2a92a 60%, #b8800a); }
+[data-ds-theme="koi"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="koi"] .ds-button:active { box-shadow: 0 0 0 6px color-mix(in srgb, var(--ds-color-primary) 20%, transparent), 0 0 0 12px color-mix(in srgb, var(--ds-color-primary) 8%, transparent); }
+[data-ds-theme="koi"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 5px 3px, #f2a6a0 92%, transparent) 0 50% / 44px 10px repeat-x, radial-gradient(circle, rgba(44, 94, 58, 0.4) 0 4px, transparent 4.5px) 22px 50% / 44px 10px repeat-x; }
+[data-ds-theme="koi"] .ds-progress { height: 10px; background: color-mix(in srgb, var(--ds-color-primary) 12%, var(--ds-color-surface)); }
+[data-ds-theme="koi"] .ds-progress__bar { background: radial-gradient(ellipse 8px 4px at calc(100% - 9px) 50%, #fbf8f0 0 50%, transparent 55%), var(--_tone); }

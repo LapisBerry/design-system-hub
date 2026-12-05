@@ -1,0 +1,14 @@
+/* Pitlane personality: motor racing: chequered flags, tyre treads, start lights. */
+
+[data-ds-theme="pitlane"] .ds-card[data-variant="elevated"] { padding-left: calc(var(--ds-space-5) + 16px); background: conic-gradient(#121212 25%, #ffffff 0 50%, #121212 0 75%, #ffffff 0) 0 0 / 16px 16px repeat-y, var(--ds-color-surface); }
+[data-ds-theme="pitlane"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(60deg, transparent 0 8px, rgba(0, 0, 0, 0.08) 8px 12px), repeating-linear-gradient(-60deg, transparent 0 8px, rgba(0, 0, 0, 0.08) 8px 12px), var(--ds-color-surface-alt); }
+[data-ds-theme="pitlane"] .ds-avatar { background: radial-gradient(circle, #ff3a4a 0 34%, #7a0a16 50%, #1a1a1a 54%); color: #fff; box-shadow: 0 0 0 3px #1a1a1a, 0 0 12px rgba(255, 58, 74, 0.55); }
+[data-ds-theme="pitlane"] .ds-button { clip-path: polygon(10px 0, 100% 0, calc(100% - 10px) 100%, 0 100%); border-radius: 0; font-style: italic; font-weight: 700; text-transform: uppercase; padding-inline: 1.4em; }
+[data-ds-theme="pitlane"] .ds-badge { border-radius: 0; font-style: italic; transform: skewX(-12deg); }
+[data-ds-theme="pitlane"] .ds-divider { border: 0; height: 8px; background: repeating-linear-gradient(90deg, #c8102e 0 20px, #ffffff 20px 40px); box-shadow: 0 0 0 1px var(--ds-color-border); }
+[data-ds-theme="pitlane"] .ds-progress { height: 8px; border-radius: 0; transform: skewX(-20deg); }
+[data-ds-theme="pitlane"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, #a020c8 0 33%, #2e7d32 33% 66%, #f2c80f 66%); }
+[data-ds-theme="pitlane"] .ds-heading { font-style: italic; color: var(--ds-color-text); }
+[data-ds-theme="pitlane"] .ds-heading[data-size="6"], [data-ds-theme="pitlane"] .ds-heading[data-size="5"] { color: var(--ds-color-primary); }
+[data-ds-theme="pitlane"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 4px; transform: skewX(-20deg) scaleX(0); }
+[data-ds-theme="pitlane"] .ds-tabs[data-variant="line"] .ds-tabs__tab[data-state="active"]::after { transform: skewX(-20deg) scaleX(1); }

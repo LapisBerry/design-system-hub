@@ -1,0 +1,14 @@
+/* Nutrition personality: nutrition facts panels: heavy rules, bold numerals, percent columns. */
+
+[data-ds-theme="nutrition"] .ds-card[data-variant="elevated"] { border: 2px solid #000; box-shadow: none; border-top: 10px solid #000; background: var(--ds-color-surface); }
+[data-ds-theme="nutrition"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(0, 0, 0, 0.04) 0 1px, transparent 1.5px) 0 0 / 4px 4px, #e9dfc8; }
+[data-ds-theme="nutrition"] .ds-heading { font-weight: 700; letter-spacing: -0.02em; }
+[data-ds-theme="nutrition"] .ds-heading[data-size="6"], [data-ds-theme="nutrition"] .ds-heading[data-size="5"] { font-weight: 700; border-bottom: 8px solid #000; padding-bottom: 4px; }
+[data-ds-theme="nutrition"] .ds-avatar { border-radius: 999px; background: #fff; border: 2px solid #000; color: #000; font-weight: 700; }
+[data-ds-theme="nutrition"] .ds-badge { border-radius: 0; border: 0; background: transparent !important; color: #000 !important; font-weight: 700; font-variant-numeric: tabular-nums; border-bottom: 1px solid #000; }
+[data-ds-theme="nutrition"] .ds-divider { border: 0; height: 9px; background: linear-gradient(#000 0 0) 0 0 / 100% 5px no-repeat, linear-gradient(#000 0 0) 0 8px / 100% 1px no-repeat; }
+[data-ds-theme="nutrition"] .ds-progress { height: 12px; border-radius: 0; border: 1px solid #000; background: linear-gradient(90deg, transparent calc(100% - 2px), #000 0), #fff; }
+[data-ds-theme="nutrition"] .ds-progress__bar { border-radius: 0; }
+[data-ds-theme="nutrition"] .ds-button { border-radius: 0; font-weight: 700; }
+[data-ds-theme="nutrition"] .ds-tabs[data-variant="line"] .ds-tabs__tab::after { height: 5px; background: #000; }
+[data-ds-theme="nutrition"] .ds-input, [data-ds-theme="nutrition"] .ds-select__control, [data-ds-theme="nutrition"] .ds-textarea { border-radius: 0; border-color: #000; }

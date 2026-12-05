@@ -1,0 +1,15 @@
+/* Spice personality: spice market: heaped powder cones, brass scoops, burlap sacks. */
+
+[data-ds-theme="spice"] { --sp-burlap: repeating-linear-gradient(0deg, rgba(90, 60, 30, 0.12) 0 2px, transparent 2px 4px), repeating-linear-gradient(90deg, rgba(90, 60, 30, 0.12) 0 2px, transparent 2px 4px); }
+[data-ds-theme="spice"] .ds-card[data-variant="elevated"] { position: relative; margin-top: 16px; border-top: 10px solid #c8a46a; background: var(--sp-burlap), var(--ds-color-surface); }
+[data-ds-theme="spice"] .ds-card[data-variant="elevated"]::before { content: ""; position: absolute; left: 20%; right: 20%; top: -26px; height: 16px; border-radius: 50% 50% 0 0 / 100% 100% 0 0; background: radial-gradient(circle, rgba(0, 0, 0, 0.12) 0 1px, transparent 1.5px) 0 0 / 3px 3px, #e0a21a; }
+[data-ds-theme="spice"] .ds-card[data-variant="filled"] { background: var(--sp-burlap), #d8bf8e; color: #2c1d12; }
+[data-ds-theme="spice"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="spice"] .ds-avatar { background: radial-gradient(circle at 40% 35%, rgba(255, 255, 255, 0.3), transparent 50%), radial-gradient(circle, rgba(0, 0, 0, 0.18) 0 0.8px, transparent 1.2px) 0 0 / 3px 3px, #e0a21a; color: #2c1d12; }
+[data-ds-theme="spice"] .ds-avatar:nth-child(3n+2) { background-color: #c43a1a; color: #fff; }
+[data-ds-theme="spice"] .ds-avatar:nth-child(3n) { background-color: #7a2a3a; color: #fff; }
+[data-ds-theme="spice"] .ds-button[data-variant="solid"] { background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.3), transparent 45%, rgba(0, 0, 0, 0.15)); }
+[data-ds-theme="spice"] .ds-badge { border-radius: 3px; background: #2f2a24 !important; color: #f4ead8 !important; }
+[data-ds-theme="spice"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 5px 2.5px, #6a3a1a 98%, transparent) 0 3px / 34px 10px repeat-x, radial-gradient(circle, #3a2a1a 0 2px, transparent 2.5px) 14px 2px / 34px 10px repeat-x, radial-gradient(ellipse 3px 4px, #7a8a3a 98%, transparent) 24px 4px / 34px 10px repeat-x; }
+[data-ds-theme="spice"] .ds-progress { height: 12px; background: var(--sp-burlap), var(--ds-color-surface-alt); }
+[data-ds-theme="spice"] .ds-progress__bar { background: radial-gradient(circle, rgba(0, 0, 0, 0.15) 0 0.8px, transparent 1.2px) 0 0 / 3px 3px, var(--_tone); }

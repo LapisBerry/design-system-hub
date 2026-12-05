@@ -1,0 +1,13 @@
+/* Dancheong personality: dancheong: painted temple eaves, lotus rosettes, five-colour bands. */
+
+[data-ds-theme="dancheong"] { --dc-band: linear-gradient(#1f6b56 0 3px, #f1ede4 3px 5px, #2a4f8e 5px 8px, #f1ede4 8px 10px, #b3321e 10px 13px, #e0a83a 13px 16px); }
+[data-ds-theme="dancheong"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 26px); background: radial-gradient(circle, #e0a83a 0 3px, #b3321e 3.5px 6px, #f1ede4 6.5px 7.5px, #1f6b56 8px 10px, transparent 10.5px) 12px 16px / 28px 22px repeat-x, var(--dc-band) 0 0 / 100% 16px no-repeat, linear-gradient(#1f6b56 0 0) 0 0 / 100% 26px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="dancheong"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, #e0a83a 0 3px, transparent 3.5px) 0 0 / 30px 30px, radial-gradient(circle, transparent 0 6px, rgba(179, 50, 30, 0.35) 6.5px 8px, transparent 8.5px) 0 0 / 30px 30px, radial-gradient(circle, rgba(31, 107, 86, 0.25) 0 4px, transparent 4.5px) 15px 15px / 30px 30px, var(--ds-color-surface-alt); }
+[data-ds-theme="dancheong"] .ds-avatar { background: radial-gradient(circle, #e0a83a 0 12%, #b3321e 13% 28%, #f1ede4 29% 34%, #2a4f8e 35% 52%, #f1ede4 53% 58%, #1f6b56 59%); color: transparent; }
+[data-ds-theme="dancheong"] .ds-avatar > * { opacity: 0; }
+[data-ds-theme="dancheong"] .ds-divider { border: 0; height: 12px; background: linear-gradient(90deg, #cfe8dd, #6fb89a, #1f6b56 33%, #9ab4e0 33%, #2a4f8e 66%, #f0b8a8 66%, #b3321e); }
+[data-ds-theme="dancheong"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 3px #1f6b56, inset 0 0 0 4px #f1ede4; }
+[data-ds-theme="dancheong"] .ds-badge { border-radius: 2px 2px 8px 8px; box-shadow: inset 0 -3px 0 #e0a83a; }
+[data-ds-theme="dancheong"] .ds-progress { border-radius: 0; height: 10px; }
+[data-ds-theme="dancheong"] .ds-progress__bar { border-radius: 0; background: linear-gradient(90deg, #1f6b56 0 33%, #2a4f8e 33% 66%, #b3321e 66%); }
+[data-ds-theme="dancheong"] .ds-heading[data-size="6"], [data-ds-theme="dancheong"] .ds-heading[data-size="5"] { color: var(--ds-color-accent); }

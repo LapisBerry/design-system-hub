@@ -1,0 +1,12 @@
+/* Tennis personality: grass-court tennis: mown stripes, white lines, felt balls. */
+
+[data-ds-theme="tennis"] { background: repeating-linear-gradient(90deg, rgba(45, 106, 47, 0.06) 0 60px, transparent 60px 120px), var(--ds-color-bg); }
+[data-ds-theme="tennis"] .ds-card[data-variant="elevated"] { border: 2px solid #ffffff; outline: 1px solid var(--ds-color-border); background: linear-gradient(90deg, transparent calc(50% - 1px), rgba(45, 106, 47, 0.25) 0 calc(50% + 1px), transparent 0) 0 0 / 100% 40% no-repeat, linear-gradient(transparent 12px, var(--ds-color-surface) 12px), linear-gradient(90deg, rgba(45, 106, 47, 0.18) 0 2px, transparent 2px calc(100% - 2px), rgba(45, 106, 47, 0.18) 0); }
+[data-ds-theme="tennis"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(0deg, rgba(23, 36, 26, 0.12) 0 1px, transparent 1px 8px), repeating-linear-gradient(90deg, rgba(23, 36, 26, 0.12) 0 1px, transparent 1px 8px), var(--ds-color-surface-alt); border-top: 6px solid #ffffff; box-shadow: inset 0 1px 0 var(--ds-color-border); }
+[data-ds-theme="tennis"] .ds-avatar { background: radial-gradient(circle at -10% 50%, transparent 0 46%, #ffffff 48% 54%, transparent 56%), radial-gradient(circle at 110% 50%, transparent 0 46%, #ffffff 48% 54%, transparent 56%), radial-gradient(circle at 35% 30%, #f2ff8a, #d4e83a 60%, #b8c826); color: #17241a; font-weight: 600; }
+[data-ds-theme="tennis"] .ds-button[data-variant="solid"] { background-image: repeating-linear-gradient(-60deg, rgba(255, 255, 255, 0.12) 0 4px, transparent 4px 9px); }
+[data-ds-theme="tennis"] .ds-divider { border: 0; height: 8px; background: linear-gradient(#ffffff 0 0) 0 0 / 100% 3px no-repeat, repeating-linear-gradient(0deg, rgba(23, 36, 26, 0.3) 0 1px, transparent 1px 3px) 0 3px / 100% 5px no-repeat, repeating-linear-gradient(90deg, rgba(23, 36, 26, 0.3) 0 1px, transparent 1px 3px) 0 3px / 100% 5px no-repeat; box-shadow: 0 -1px 0 var(--ds-color-border); }
+[data-ds-theme="tennis"] .ds-progress { height: 10px; border-radius: 0; background: repeating-linear-gradient(90deg, var(--ds-color-surface-alt) 0 calc(33.33% - 2px), var(--ds-color-surface) calc(33.33% - 2px) 33.33%); }
+[data-ds-theme="tennis"] .ds-progress__bar { border-radius: 0; }
+[data-ds-theme="tennis"] .ds-badge { font-variant-numeric: tabular-nums; border-radius: 999px; }
+[data-ds-theme="tennis"] .ds-heading { text-transform: uppercase; }

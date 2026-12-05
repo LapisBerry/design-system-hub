@@ -1,0 +1,13 @@
+/* Eye Chart personality: optometry: descending letter charts, test lenses, ruled lines. */
+
+[data-ds-theme="eyechart"] .ds-heading { letter-spacing: 0.14em; text-transform: uppercase; }
+[data-ds-theme="eyechart"] .ds-heading[data-size="6"] { box-shadow: 0 2px 0 -1px transparent; }
+[data-ds-theme="eyechart"] .ds-heading[data-size="4"] { border-bottom: 2px solid #b3261e; display: inline-block; padding-bottom: 2px; }
+[data-ds-theme="eyechart"] .ds-card[data-variant="elevated"] { position: relative; padding-left: calc(var(--ds-space-5) + 22px); background: repeating-linear-gradient(transparent 0 38px, var(--ds-color-border) 38px 39px), var(--ds-color-surface); }
+[data-ds-theme="eyechart"] .ds-card[data-variant="elevated"]::before { content: "1\A 2\A 3\A 4\A 5"; white-space: pre; position: absolute; left: 10px; top: var(--ds-space-5); font: 11px/39px var(--ds-font-mono); color: var(--ds-color-text-muted); }
+[data-ds-theme="eyechart"] .ds-card[data-variant="filled"] { background: repeating-conic-gradient(from -60deg at 50% 100%, color-mix(in srgb, var(--ds-color-text) 10%, transparent) 0 1deg, transparent 1deg 10deg), var(--ds-color-surface-alt); }
+[data-ds-theme="eyechart"] .ds-avatar { background: radial-gradient(circle, rgba(255, 255, 255, 0.5) 0 20%, transparent 40%), color-mix(in srgb, var(--ds-color-primary) 30%, #ffffff); color: var(--ds-color-text); box-shadow: inset 0 0 0 3px #9aa3a6, inset 0 0 0 4px #5c6467, 0 0 0 2px #c9d0d2; }
+[data-ds-theme="eyechart"] .ds-avatar:nth-child(2n) { background: radial-gradient(circle, rgba(255, 255, 255, 0.5) 0 20%, transparent 40%), #f2c6c2; }
+[data-ds-theme="eyechart"] .ds-divider { border: 0; height: 8px; background: linear-gradient(90deg, #c8352c 0 50%, #2e8a3a 50%); }
+[data-ds-theme="eyechart"] .ds-progress { height: 10px; border-radius: 999px; }
+[data-ds-theme="eyechart"] .ds-badge { font-family: var(--ds-font-mono); border-radius: 2px; }

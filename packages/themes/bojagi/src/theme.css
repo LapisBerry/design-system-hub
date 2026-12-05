@@ -1,0 +1,11 @@
+/* Bojagi personality: bojagi: translucent ramie patchwork, gekki seams, wrapping cloth. */
+
+[data-ds-theme="bojagi"] .ds-card[data-variant="elevated"] { border: 1px solid rgba(36, 34, 31, 0.25); background: linear-gradient(90deg, transparent 38%, rgba(36, 34, 31, 0.25) 38% calc(38% + 1px), transparent 0), linear-gradient(transparent 55%, rgba(36, 34, 31, 0.25) 55% calc(55% + 1px), transparent 0) 38% 0 / 62% 100% no-repeat, linear-gradient(rgba(226, 120, 70, 0.14) 0 0) 0 0 / 38% 100% no-repeat, linear-gradient(rgba(47, 106, 90, 0.1) 0 0) 100% 100% / 62% 45% no-repeat, rgba(253, 252, 249, 0.85); }
+[data-ds-theme="bojagi"] .ds-card[data-variant="filled"] { background: linear-gradient(rgba(106, 58, 90, 0.16) 0 0) 10% 15% / 50% 55% no-repeat, linear-gradient(rgba(47, 106, 90, 0.16) 0 0) 70% 70% / 55% 50% no-repeat, linear-gradient(rgba(226, 120, 70, 0.16) 0 0) 85% 10% / 30% 40% no-repeat, var(--ds-color-surface-alt); }
+[data-ds-theme="bojagi"] .ds-avatar { border-radius: 2px; background: linear-gradient(rgba(106, 58, 90, 0.55) 0 0) 0 0 / 55% 60% no-repeat, linear-gradient(rgba(47, 106, 90, 0.5) 0 0) 100% 0 / 45% 40% no-repeat, linear-gradient(rgba(226, 120, 70, 0.5) 0 0) 100% 100% / 45% 60% no-repeat, linear-gradient(rgba(51, 82, 138, 0.45) 0 0) 0 100% / 55% 40% no-repeat; color: #24221f; box-shadow: inset 0 0 0 1px rgba(36, 34, 31, 0.3); }
+[data-ds-theme="bojagi"] .ds-button { border-radius: 3px; }
+[data-ds-theme="bojagi"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35), inset 0 0 0 3px var(--_tone), inset 0 0 0 4px rgba(255, 255, 255, 0.25); }
+[data-ds-theme="bojagi"] .ds-divider { border: 0; height: 4px; background: linear-gradient(rgba(36, 34, 31, 0.35) 0 0) 0 0 / 100% 1px no-repeat, linear-gradient(rgba(36, 34, 31, 0.35) 0 0) 0 3px / 100% 1px no-repeat; }
+[data-ds-theme="bojagi"] .ds-badge { border-radius: 1px; opacity: 0.92; }
+[data-ds-theme="bojagi"] .ds-progress { border-radius: 0; height: 6px; }
+[data-ds-theme="bojagi"] .ds-progress__bar { border-radius: 0; opacity: 0.8; }
