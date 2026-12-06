@@ -483,6 +483,38 @@ import { marigold } from "@dsh/theme-marigold";
 import { prairie } from "@dsh/theme-prairie";
 import { slime } from "@dsh/theme-slime";
 import { boombox } from "@dsh/theme-boombox";
+import { bib } from "@dsh/theme-bib";
+import { rumpus } from "@dsh/theme-rumpus";
+import { storyboard } from "@dsh/theme-storyboard";
+import { pastels } from "@dsh/theme-pastels";
+import { stringart } from "@dsh/theme-stringart";
+import { claw } from "@dsh/theme-claw";
+import { paperdoll } from "@dsh/theme-paperdoll";
+import { plush } from "@dsh/theme-plush";
+import { treehouse } from "@dsh/theme-treehouse";
+import { galley } from "@dsh/theme-galley";
+import { dig } from "@dsh/theme-dig";
+import { carbon } from "@dsh/theme-carbon";
+import { neoprene } from "@dsh/theme-neoprene";
+import { windbreaker } from "@dsh/theme-windbreaker";
+import { felt } from "@dsh/theme-felt";
+import { topiary } from "@dsh/theme-topiary";
+import { olive } from "@dsh/theme-olive";
+import { valentine } from "@dsh/theme-valentine";
+import { glam } from "@dsh/theme-glam";
+import { hexsign } from "@dsh/theme-hexsign";
+import { greetings } from "@dsh/theme-greetings";
+import { lunar } from "@dsh/theme-lunar";
+import { sundial } from "@dsh/theme-sundial";
+import { prism } from "@dsh/theme-prism";
+import { parasol } from "@dsh/theme-parasol";
+import { jadeite } from "@dsh/theme-jadeite";
+import { dew } from "@dsh/theme-dew";
+import { dandelion } from "@dsh/theme-dandelion";
+import { fauve } from "@dsh/theme-fauve";
+import { secession } from "@dsh/theme-secession";
+import { yurt } from "@dsh/theme-yurt";
+import { havana } from "@dsh/theme-havana";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -531,6 +563,9 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   highlighter, birthday, lichen, sunflower, flamingo, timber, candyfloss, allsorts, hotsauce, biscuit, court, gridiron,
   pingpong, musicbox, pinata, tapestry, aerobics, barnstorm, cel, charcoal, savon, gauge, regalia, dollhouse,
   lifeguard, anodize, resin, orrery, marigold, prairie, slime, boombox,
+  bib, rumpus, storyboard, pastels, stringart, claw, paperdoll, plush, treehouse, galley, dig, carbon,
+  neoprene, windbreaker, felt, topiary, olive, valentine, glam, hexsign, greetings, lunar, sundial, prism,
+  parasol, jadeite, dew, dandelion, fauve, secession, yurt, havana,
 ];
 let failures = 0;
 

@@ -1,0 +1,9 @@
+/* Neoprene personality: wetsuits: flatlock stitching, rubbery panels, colour-block seams. */
+
+[data-ds-theme="neoprene"] .ds-card[data-variant="elevated"] { border-bottom: 0; background: linear-gradient(135deg, transparent 33%, #8a9696 33% 50%, transparent 50% 83%, #8a9696 83%) 0 100% / 8px 6px repeat-x, var(--ds-color-surface); padding-bottom: calc(var(--ds-space-5) + 6px); }
+[data-ds-theme="neoprene"] .ds-card[data-variant="filled"] { background: linear-gradient(160deg, transparent 0 70%, #0a6a6e 70%), #1a2222; color: #fafcfc; }
+[data-ds-theme="neoprene"] .ds-card[data-variant="filled"] * { color: #fafcfc; }
+[data-ds-theme="neoprene"] .ds-avatar { border-radius: 30%; background: radial-gradient(circle, rgba(255, 255, 255, 0.18) 0 1px, transparent 1.5px) 0 0 / 4px 4px, #1a2222; box-shadow: 0 0 0 2px #0a6a6e; color: #fff; text-shadow: 0 0 2px #000, 0 0 4px #000; font-weight: 700; }
+[data-ds-theme="neoprene"] .ds-button[data-variant="solid"] { border-radius: 12px; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.2); }
+[data-ds-theme="neoprene"] .ds-divider { border: 0; height: 6px; background: linear-gradient(135deg, transparent 33%, var(--ds-color-border-strong) 33% 50%, transparent 50% 83%, var(--ds-color-border-strong) 83%) 0 0 / 8px 6px repeat-x; }
+[data-ds-theme="neoprene"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: linear-gradient(160deg, transparent 0 70%, #0a5a5e 70%), #0e1414; }

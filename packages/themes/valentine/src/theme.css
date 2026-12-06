@@ -1,0 +1,9 @@
+/* Valentine personality: valentine's cards: paper lace doilies, foil hearts, candy conversation hearts. */
+
+[data-ds-theme="valentine"] { background: radial-gradient(circle at 40% 40%, rgba(192, 18, 46, 0.14) 0 3px, transparent 3.5px) 0 0 / 70px 70px, radial-gradient(circle at 60% 40%, rgba(192, 18, 46, 0.14) 0 3px, transparent 3.5px) 0 0 / 70px 70px, var(--ds-color-bg); }
+[data-ds-theme="valentine"] .ds-card[data-variant="elevated"] { box-shadow: 0 0 0 5px #fff, 0 0 0 6px rgba(240, 138, 168, 0.5), 0 10px 22px -12px rgba(46, 16, 24, 0.35); outline: 3px dotted rgba(240, 138, 168, 0.6); outline-offset: 8px; }
+[data-ds-theme="valentine"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse at 30% 20%, rgba(255, 255, 255, 0.35), transparent 50%), linear-gradient(135deg, #d8203e, #a00e26); color: #fffbfc; }
+[data-ds-theme="valentine"] .ds-card[data-variant="filled"] * { color: #fffbfc; }
+[data-ds-theme="valentine"] .ds-avatar { border-radius: 50% 50% 46% 46%; background: #ffc8d8; color: #c0122e; font-weight: 700; box-shadow: inset 0 -2px 0 rgba(192, 18, 46, 0.15); }
+[data-ds-theme="valentine"] .ds-button[data-variant="solid"] { background: radial-gradient(ellipse at 50% 0, rgba(255, 255, 255, 0.35), transparent 60%), var(--_bg); }
+[data-ds-theme="valentine"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle at 35% 40%, var(--ds-color-primary) 0 3px, transparent 3.5px) 0 0 / 22px 10px repeat-x, radial-gradient(circle at 65% 40%, var(--ds-color-primary) 0 3px, transparent 3.5px) 0 0 / 22px 10px repeat-x, conic-gradient(from 135deg at 50% 100%, var(--ds-color-primary) 0 90deg, transparent 0) 0 -1px / 22px 10px repeat-x; }

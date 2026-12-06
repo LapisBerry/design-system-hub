@@ -1,0 +1,11 @@
+/* Havana personality: old Havana: cigar-box bands, pastel colonnades, gold-foil seals. */
+
+[data-ds-theme="havana"] { background: linear-gradient(90deg, rgba(42, 160, 160, 0.06) 0 33%, rgba(240, 130, 120, 0.06) 33% 66%, rgba(240, 200, 100, 0.06) 66%), var(--ds-color-bg); }
+[data-ds-theme="havana"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 14px); background: radial-gradient(circle at 50% 9px, #f0d080 0 7px, #b8902a 7px 8px, transparent 8.5px), linear-gradient(180deg, #b8902a 0 2px, #8a1e1a 2px 16px, #b8902a 16px 18px) 0 0 / 100% 18px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="havana"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 12px 16px at 50% 100%, rgba(255, 250, 242, 0.85) 0 98%, transparent 100%) 0 100% / 32px 22px repeat-x, linear-gradient(180deg, #a8dcd8 0 70%, #f0a090 70%); color: #24160e; }
+[data-ds-theme="havana"] .ds-card[data-variant="filled"] * { color: #24160e; }
+[data-ds-theme="havana"] .ds-avatar { background: repeating-conic-gradient(#f0d080 0 10deg, #c8a040 10deg 20deg); box-shadow: 0 0 0 2px #8a1e1a; color: #fff; text-shadow: 0 0 2px #3a2008, 0 0 4px #3a2008; font-weight: 700; }
+[data-ds-theme="havana"] .ds-divider { border: 0; height: 6px; background: repeating-linear-gradient(60deg, #d8b048 0 4px, #8a6a20 4px 6px); }
+[data-ds-theme="havana"][data-ds-mode="dark"] { background: linear-gradient(90deg, rgba(90, 208, 200, 0.03) 0 33%, rgba(240, 130, 120, 0.03) 33% 66%, rgba(240, 200, 100, 0.03) 66%), var(--ds-color-bg); }
+[data-ds-theme="havana"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 12px 16px at 50% 100%, rgba(20, 14, 11, 0.7) 0 98%, transparent 100%) 0 100% / 32px 22px repeat-x, linear-gradient(180deg, #1a4a48 0 70%, #6a3a32 70%); color: #f6ebdc; }
+[data-ds-theme="havana"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #f6ebdc; }

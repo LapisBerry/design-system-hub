@@ -1,0 +1,9 @@
+/* Storyboard personality: film storyboards: marker-sketch panels, camera arrows, shot numbers. */
+
+[data-ds-theme="storyboard"] { background: radial-gradient(circle, rgba(0, 0, 0, 0.05) 0 1px, transparent 1.5px) 0 0 / 7px 7px, var(--ds-color-bg); }
+[data-ds-theme="storyboard"] .ds-card[data-variant="elevated"] { border: 3px solid #141414; box-shadow: 4px 4px 0 rgba(20, 20, 20, 0.15); }
+[data-ds-theme="storyboard"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, transparent 0 calc(100% - 64px), #d0281e calc(100% - 64px) calc(100% - 24px), transparent calc(100% - 24px)) 0 calc(100% - 16px) / 100% 3px no-repeat, conic-gradient(from 45deg at calc(100% - 20px) calc(100% - 14.5px), #d0281e 0 90deg, transparent 0) 0 0 / 100% 100% no-repeat, linear-gradient(170deg, #d6d4d0, #b8b6b2); border: 3px solid #141414; }
+[data-ds-theme="storyboard"] .ds-avatar { border-radius: 2px; border: 2px solid #141414; background: #fdfcfa; color: #141414; font-weight: 700; }
+[data-ds-theme="storyboard"] .ds-button[data-variant="solid"] { border-radius: 3px 10px 3px 8px; }
+[data-ds-theme="storyboard"] .ds-badge { font-family: var(--ds-font-mono); }
+[data-ds-theme="storyboard"] .ds-divider { border: 0; height: 2px; background: linear-gradient(90deg, #141414 0 8px, transparent 8px 14px) 0 0 / 14px 2px repeat-x; }

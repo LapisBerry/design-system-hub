@@ -1,0 +1,9 @@
+/* Sundial personality: garden sundials: bronze gnomons, engraved hour lines, Roman numerals. */
+
+[data-ds-theme="sundial"] { background: linear-gradient(135deg, rgba(255, 240, 200, 0.5), transparent 50%), var(--ds-color-bg); }
+[data-ds-theme="sundial"] .ds-card[data-variant="elevated"] { background: repeating-conic-gradient(from 270deg at 100% 100%, transparent 0 7deg, rgba(122, 74, 26, 0.3) 7deg 7.6deg) 100% 100% / 90px 90px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="sundial"] .ds-card[data-variant="filled"] { background: linear-gradient(200deg, transparent 0 60%, rgba(30, 20, 10, 0.3) 60% 66%, transparent 66%) , radial-gradient(ellipse at 30% 20%, rgba(255, 230, 180, 0.35), transparent 50%), linear-gradient(135deg, #a8743a, #7a4a1a); color: #fbf6ea; }
+[data-ds-theme="sundial"] .ds-card[data-variant="filled"] * { color: #fbf6ea; }
+[data-ds-theme="sundial"] .ds-avatar { background: repeating-conic-gradient(from 0deg, rgba(34, 26, 16, 0.4) 0 2deg, transparent 2deg 30deg), radial-gradient(circle, #e8d8b4 0 62%, #3a8a7a 64%); color: #fff; text-shadow: 0 0 2px #221a10, 0 0 4px #221a10; font-weight: 700; }
+[data-ds-theme="sundial"] .ds-button[data-variant="solid"] { background: radial-gradient(circle at 80% 80%, rgba(58, 138, 122, 0.35), transparent 50%), var(--_bg); }
+[data-ds-theme="sundial"] .ds-divider { border: 0; height: 10px; background: linear-gradient(90deg, var(--ds-color-primary) 0 2px, transparent 2px) 0 0 / 40px 10px repeat-x, linear-gradient(90deg, var(--ds-color-border-strong) 0 1px, transparent 1px) 0 5px / 10px 5px repeat-x; }

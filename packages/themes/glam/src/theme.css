@@ -1,0 +1,8 @@
+/* Glam personality: glam rock: glitter platforms, lightning bolts, lamé and stage lights. */
+
+[data-ds-theme="glam"] { background: radial-gradient(ellipse at 20% 0, rgba(255, 90, 200, 0.18), transparent 45%), radial-gradient(ellipse at 80% 0, rgba(90, 200, 255, 0.15), transparent 45%), var(--ds-color-bg); }
+[data-ds-theme="glam"] .ds-card[data-variant="elevated"] { border: 2px solid transparent; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, radial-gradient(circle, #fff 0 0.8px, transparent 1.2px) 0 0 / 5px 5px border-box, linear-gradient(90deg, #ff5ac8, #f0c85a, #5ac8ff) border-box; }
+[data-ds-theme="glam"] .ds-card[data-variant="filled"] { background: conic-gradient(from 200deg at 85% 50%, transparent 0 25deg, rgba(240, 200, 90, 0.85) 25deg 35deg, transparent 35deg) 0 0 / 100% 100% no-repeat, radial-gradient(circle, rgba(255, 255, 255, 0.5) 0 0.8px, transparent 1.2px) 0 0 / 6px 6px, linear-gradient(135deg, #3a1a4a, #1a2a4a); }
+[data-ds-theme="glam"] .ds-avatar { background: conic-gradient(#c8c8d8 0 25%, #8a8aa0 0 50%, #e8e8f4 0 75%, #a0a0b8 0) 0 0 / 6px 6px; box-shadow: 0 0 10px rgba(255, 90, 200, 0.5); color: #fff; text-shadow: 0 0 2px #0e0a16, 0 0 4px #0e0a16; font-weight: 700; }
+[data-ds-theme="glam"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.45), transparent 45%, rgba(255, 255, 255, 0.15) 80%), var(--_bg); }
+[data-ds-theme="glam"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle, #fff 0 1px, rgba(255, 90, 200, 0.6) 2px, transparent 4px) 0 0 / 18px 10px repeat-x, radial-gradient(circle, #fff 0 1px, rgba(90, 200, 255, 0.6) 2px, transparent 3px) 9px 3px / 18px 10px repeat-x; }

@@ -1,0 +1,12 @@
+/* Dig personality: archaeological digs: string grids, trowels, soil layers, finds trays. */
+
+[data-ds-theme="dig"] { background: linear-gradient(rgba(122, 58, 26, 0.1) 1px, transparent 1px) 0 0 / 64px 64px, linear-gradient(90deg, rgba(122, 58, 26, 0.1) 1px, transparent 1px) 0 0 / 64px 64px, var(--ds-color-bg); }
+[data-ds-theme="dig"] .ds-card[data-variant="elevated"] { border: 2px solid #b8a080; box-shadow: inset 0 0 0 4px var(--ds-color-surface), inset 0 0 0 5px rgba(122, 58, 26, 0.2); }
+[data-ds-theme="dig"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, #ecdcbc 0 70%, #c8a878 70% 80%, #a0704a 80% 90%, #7a4a2a 90%); color: #22180e; }
+[data-ds-theme="dig"] .ds-card[data-variant="filled"] * { color: #22180e; }
+[data-ds-theme="dig"] .ds-avatar { border-radius: 42% 58% 50% 40% / 50% 40% 60% 50%; background: linear-gradient(180deg, #c0502a 0 60%, #1a1410 60% 66%, #c0502a 66%); color: #fff; text-shadow: 0 0 2px #3a1a0a, 0 0 4px #3a1a0a; font-weight: 700; }
+[data-ds-theme="dig"] .ds-divider { border: 0; height: 6px; background: linear-gradient(90deg, #c0281e 0 50%, #ffffff 50%) 0 0 / 40px 6px repeat-x; box-shadow: 0 0 0 1px rgba(34, 24, 14, 0.25); }
+[data-ds-theme="dig"][data-ds-mode="dark"] { background: linear-gradient(rgba(232, 168, 120, 0.05) 1px, transparent 1px) 0 0 / 64px 64px, linear-gradient(90deg, rgba(232, 168, 120, 0.05) 1px, transparent 1px) 0 0 / 64px 64px, var(--ds-color-bg); }
+[data-ds-theme="dig"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { border-color: #4a3a28; box-shadow: none; }
+[data-ds-theme="dig"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, #3a2e20 0 70%, #4a3622 70% 80%, #5a3a22 80% 90%, #6a3a1e 90%); color: #f2e8d8; }
+[data-ds-theme="dig"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #f2e8d8; }

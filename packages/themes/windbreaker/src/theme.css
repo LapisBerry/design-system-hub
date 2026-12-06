@@ -1,0 +1,10 @@
+/* Windbreaker personality: nineties shell jackets: colour-block nylon, zip pulls, crinkly sheen. */
+
+[data-ds-theme="windbreaker"] { background: linear-gradient(120deg, rgba(255, 255, 255, 0.5), transparent 30%, rgba(255, 255, 255, 0.35) 60%, transparent 80%), var(--ds-color-bg); }
+[data-ds-theme="windbreaker"] .ds-card[data-variant="elevated"] { background: linear-gradient(150deg, transparent 0 40%, #18a8a0 40% 58%, #5a2a9a 58% 76%, #ff7a6a 76%) 100% 100% / 110px 70px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="windbreaker"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(180deg, #c8ccd4 0 3px, transparent 3px 6px) calc(100% - 30px) 0 / 8px 100% no-repeat, linear-gradient(90deg, transparent 0 calc(100% - 32px), #2a2a3a calc(100% - 32px) calc(100% - 20px), transparent calc(100% - 20px)), linear-gradient(120deg, #e4f6f4, #ece6fa); }
+[data-ds-theme="windbreaker"] .ds-avatar { border-radius: 35%; background: linear-gradient(180deg, #2a2a3a 0 40%, #18a8a0 40%); color: #fff; text-shadow: 0 0 2px #161626, 0 0 4px #161626; font-weight: 700; }
+[data-ds-theme="windbreaker"] .ds-button[data-variant="solid"] { background: linear-gradient(170deg, rgba(255, 255, 255, 0.3), transparent 40%, rgba(255, 255, 255, 0.12) 70%, transparent), var(--_bg); }
+[data-ds-theme="windbreaker"] .ds-divider { border: 0; height: 8px; background: linear-gradient(90deg, var(--ds-color-border-strong) 0 4px, transparent 4px) 0 0 / 7px 4px repeat-x, linear-gradient(90deg, transparent 0 3px, var(--ds-color-border-strong) 3px 7px) 0 4px / 7px 4px repeat-x; }
+[data-ds-theme="windbreaker"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(180deg, #5a5e6a 0 3px, transparent 3px 6px) calc(100% - 30px) 0 / 8px 100% no-repeat, linear-gradient(120deg, #1a2a34, #261e3a); }
+[data-ds-theme="windbreaker"][data-ds-mode="dark"] { background: linear-gradient(120deg, rgba(255, 255, 255, 0.03), transparent 30%, rgba(255, 255, 255, 0.025) 60%, transparent 80%), var(--ds-color-bg); }

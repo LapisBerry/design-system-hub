@@ -1,0 +1,9 @@
+/* Greetings personality: large-letter postcards: 'Greetings from' with scenes inside the letters. */
+
+[data-ds-theme="greetings"] { background: repeating-linear-gradient(0deg, transparent 0 2px, rgba(30, 20, 16, 0.03) 2px 3px), repeating-linear-gradient(90deg, transparent 0 2px, rgba(30, 20, 16, 0.03) 2px 3px), var(--ds-color-bg); }
+[data-ds-theme="greetings"] .ds-card[data-variant="elevated"] { border: 6px solid transparent; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, repeating-linear-gradient(135deg, #c0301a 0 10px, #fffaf0 10px 18px, #18a0b0 18px 28px, #fffaf0 28px 36px) border-box; }
+[data-ds-theme="greetings"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, transparent 0 78%, #0a7a8a 78%), radial-gradient(circle at 80% 78%, #ffd84a 0 20px, transparent 21px), linear-gradient(180deg, #ffb070, #ff7a4a 78%); color: #1e1410; }
+[data-ds-theme="greetings"] .ds-card[data-variant="filled"] * { color: #1e1410; }
+[data-ds-theme="greetings"] .ds-avatar { background: repeating-linear-gradient(0deg, transparent 0 4px, rgba(30, 20, 16, 0.25) 4px 5px) 50% 50% / 100% 40% no-repeat, #f6eedc; border: 2px solid rgba(30, 20, 16, 0.5); color: #1e1410; font-weight: 700; }
+[data-ds-theme="greetings"] .ds-badge { outline: 1px dashed currentColor; outline-offset: 1px; }
+[data-ds-theme="greetings"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 10px 4px at 50% 100%, transparent 70%, var(--ds-color-text) 72% 90%, transparent 92%) 0 0 / 20px 5px repeat-x, radial-gradient(ellipse 10px 4px at 50% 100%, transparent 70%, var(--ds-color-text) 72% 90%, transparent 92%) 0 5px / 20px 5px repeat-x; opacity: 0.45; }

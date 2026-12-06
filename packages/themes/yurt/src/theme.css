@@ -1,0 +1,11 @@
+/* Yurt personality: steppe yurts: felt walls, lattice frames, roof crowns, woven bands. */
+
+[data-ds-theme="yurt"] { background: linear-gradient(180deg, #e2ecf2, var(--ds-color-bg) 45%); }
+[data-ds-theme="yurt"] .ds-card[data-variant="elevated"] { padding-bottom: calc(var(--ds-space-5) + 12px); background: linear-gradient(45deg, transparent 42%, #a8281e 42% 58%, transparent 58%) 0 100% / 14px 14px repeat-x, linear-gradient(-45deg, transparent 42%, #a8281e 42% 58%, transparent 58%) 0 100% / 14px 14px repeat-x, var(--ds-color-surface); }
+[data-ds-theme="yurt"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 85% 50%, #e8b84a 0 8px, transparent 9px), repeating-conic-gradient(from 0deg at 85% 50%, rgba(168, 40, 30, 0.3) 0 2deg, transparent 2deg 15deg), #f0e6d0; }
+[data-ds-theme="yurt"] .ds-avatar { border-radius: 50% 50% 20% 20%; background: radial-gradient(circle at 50% 30%, #e8b84a 0 18%, transparent 20%), #a8281e; color: #fff; text-shadow: 0 0 2px #3a0a06, 0 0 4px #3a0a06; font-weight: 700; }
+[data-ds-theme="yurt"] .ds-button[data-variant="solid"] { background: repeating-linear-gradient(90deg, transparent 0 3px, rgba(0, 0, 0, 0.08) 3px 4px), var(--_bg); }
+[data-ds-theme="yurt"] .ds-divider { border: 0; height: 10px; background: linear-gradient(45deg, transparent 40%, var(--ds-color-primary) 40% 60%, transparent 60%) 0 0 / 10px 10px repeat-x, linear-gradient(-45deg, transparent 40%, var(--ds-color-accent) 40% 60%, transparent 60%) 0 0 / 10px 10px repeat-x; }
+[data-ds-theme="yurt"][data-ds-mode="dark"] { background: linear-gradient(180deg, #151820, var(--ds-color-bg) 45%); }
+[data-ds-theme="yurt"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 85% 50%, #e8b84a 0 8px, transparent 9px), repeating-conic-gradient(from 0deg at 85% 50%, rgba(255, 122, 98, 0.22) 0 2deg, transparent 2deg 15deg), #24201a; }
+[data-ds-theme="yurt"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { background: linear-gradient(45deg, transparent 42%, #7a2a1e 42% 58%, transparent 58%) 0 100% / 14px 14px repeat-x, linear-gradient(-45deg, transparent 42%, #7a2a1e 42% 58%, transparent 58%) 0 100% / 14px 14px repeat-x, var(--ds-color-surface); }

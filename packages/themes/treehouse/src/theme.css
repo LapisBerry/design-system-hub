@@ -1,0 +1,10 @@
+/* Treehouse personality: backyard treehouses: nailed planks, rope ladders, leafy canopy, secret signs. */
+
+[data-ds-theme="treehouse"] { background: radial-gradient(circle at 20% 15%, rgba(255, 250, 200, 0.5), transparent 18%), radial-gradient(circle at 70% 35%, rgba(255, 250, 200, 0.4), transparent 15%), var(--ds-color-bg); }
+[data-ds-theme="treehouse"] .ds-card[data-variant="elevated"] { background: repeating-linear-gradient(180deg, transparent 0 29px, rgba(90, 50, 20, 0.2) 29px 31px), var(--ds-color-surface); }
+[data-ds-theme="treehouse"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, transparent 0 calc(100% - 56px), #b89060 calc(100% - 56px) calc(100% - 52px), transparent calc(100% - 52px) calc(100% - 28px), #b89060 calc(100% - 28px) calc(100% - 24px), transparent calc(100% - 24px)), repeating-linear-gradient(180deg, transparent 0 14px, #b89060 14px 17px) calc(100% - 52px) 0 / 24px 100% no-repeat, radial-gradient(circle at 80% 90%, #5aa03a, transparent 50%), #cfe4b8; }
+[data-ds-theme="treehouse"] .ds-avatar { background: repeating-radial-gradient(ellipse at 50% 50%, #3a2210 0 3px, #6a4020 3px 5px); color: #fff; text-shadow: 0 0 2px #1e1a0e, 0 0 4px #1e1a0e; font-weight: 700; }
+[data-ds-theme="treehouse"] .ds-divider { border: 0; height: 8px; background: repeating-linear-gradient(60deg, #b89060 0 4px, #8a6a40 4px 6px) 0 2px / 100% 4px no-repeat, radial-gradient(circle, #8a6a40 0 4px, transparent 4.5px) 0 0 / 70px 8px repeat-x; }
+[data-ds-theme="treehouse"][data-ds-mode="dark"] { background: radial-gradient(circle at 20% 15%, rgba(200, 240, 140, 0.06), transparent 18%), var(--ds-color-bg); }
+[data-ds-theme="treehouse"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { background: repeating-linear-gradient(180deg, transparent 0 29px, rgba(0, 0, 0, 0.35) 29px 31px), var(--ds-color-surface); }
+[data-ds-theme="treehouse"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(180deg, transparent 0 14px, #8a6a40 14px 17px) calc(100% - 52px) 0 / 24px 100% no-repeat, radial-gradient(circle at 80% 90%, #2a5a1a, transparent 50%), #182a14; }

@@ -1,0 +1,6 @@
+/* String Art personality: string art: nails on dark board, taut coloured thread, curved envelopes. */
+
+[data-ds-theme="stringart"] .ds-card[data-variant="elevated"] { background: repeating-linear-gradient(135deg, transparent 0 7px, rgba(255, 106, 200, 0.5) 7px 8px) 100% 100% / 60px 60px no-repeat, radial-gradient(circle, #d8b060 0 2px, transparent 2.5px) 0 2px / 20px 8px repeat-x, var(--ds-color-surface); }
+[data-ds-theme="stringart"] .ds-card[data-variant="filled"] { background: repeating-conic-gradient(from 270deg at 100% 100%, transparent 0 3deg, rgba(90, 216, 240, 0.4) 3deg 3.6deg) 100% 100% / 45% 70% no-repeat, repeating-conic-gradient(from 180deg at 0 100%, transparent 0 3deg, rgba(255, 106, 200, 0.3) 3deg 3.6deg) 100% 100% / 45% 70% no-repeat, #261c16; }
+[data-ds-theme="stringart"] .ds-avatar { background: repeating-conic-gradient(rgba(255, 106, 200, 0.7) 0 4deg, transparent 4deg 12deg), radial-gradient(circle, #201812 0 60%, #d8b060 62% 66%, #201812 68%); color: #fff; text-shadow: 0 0 2px #000, 0 0 4px #000; font-weight: 700; }
+[data-ds-theme="stringart"] .ds-divider { border: 0; height: 12px; background: linear-gradient(26deg, transparent 47%, rgba(90, 216, 240, 0.8) 47% 53%, transparent 53%) 0 0 / 24px 12px repeat-x, linear-gradient(-26deg, transparent 47%, rgba(90, 216, 240, 0.8) 47% 53%, transparent 53%) 12px 0 / 24px 12px repeat-x; }

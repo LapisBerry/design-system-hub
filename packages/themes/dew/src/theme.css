@@ -1,0 +1,8 @@
+/* Dew personality: morning dew: water beads on leaves, spider-silk threads, cool dawn light. */
+
+[data-ds-theme="dew"] { background: linear-gradient(180deg, #e2eef4, var(--ds-color-bg) 40%); }
+[data-ds-theme="dew"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at 35% 35%, #fff 0 1px, rgba(90, 168, 208, 0.35) 2px 4px, transparent 4.5px) 0 0 / 22px 100% repeat-x, var(--ds-color-surface); background-size: 22px 14px, auto; background-repeat: repeat-x, no-repeat; }
+[data-ds-theme="dew"] .ds-card[data-variant="filled"] { background: repeating-conic-gradient(from 0deg at 85% 15%, transparent 0 14deg, rgba(160, 180, 190, 0.45) 14deg 15deg) 0 0 / 100% 100% no-repeat, repeating-radial-gradient(circle at 85% 15%, transparent 0 15px, rgba(160, 180, 190, 0.35) 15px 16px), #e6f0ec; }
+[data-ds-theme="dew"] .ds-avatar { background: radial-gradient(circle at 32% 28%, #fff 0 12%, transparent 18%), radial-gradient(circle at 50% 60%, rgba(31, 106, 70, 0.4), rgba(90, 168, 208, 0.5) 70%); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.8), 0 2px 6px rgba(18, 32, 28, 0.2); color: #fff; text-shadow: 0 0 2px #0a2a1e, 0 0 4px #0a2a1e; font-weight: 700; }
+[data-ds-theme="dew"] .ds-button[data-variant="solid"] { background: radial-gradient(ellipse at 30% 0, rgba(255, 255, 255, 0.4), transparent 55%), var(--_bg); }
+[data-ds-theme="dew"] .ds-divider { border: 0; height: 8px; background: radial-gradient(circle, rgba(90, 168, 208, 0.6) 0 2.5px, transparent 3px) 0 0 / 30px 8px repeat-x, linear-gradient(transparent 3.5px, rgba(160, 180, 190, 0.6) 3.5px 4.5px, transparent 4.5px); }

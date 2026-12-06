@@ -1,0 +1,8 @@
+/* Plush personality: teddy bears: soft fur, stitched seams, button eyes, ribbon bows. */
+
+[data-ds-theme="plush"] .ds-card[data-variant="elevated"] { outline: 2px dashed rgba(168, 50, 42, 0.45); outline-offset: -8px; }
+[data-ds-theme="plush"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(255, 255, 255, 0.25) 0 1px, transparent 1.5px) 0 0 / 5px 5px, radial-gradient(circle, rgba(90, 50, 20, 0.15) 0 1px, transparent 1.5px) 2px 3px / 6px 6px, #d8a868; color: #2c1c10; }
+[data-ds-theme="plush"] .ds-card[data-variant="filled"] * { color: #2c1c10; }
+[data-ds-theme="plush"] .ds-avatar { background: radial-gradient(circle at 36% 42%, #1a1008 0 2.5px, transparent 3px), radial-gradient(circle at 64% 42%, #1a1008 0 2.5px, transparent 3px), radial-gradient(circle, #c08a4a 0 70%, #a8723a 72%); box-shadow: -8px -8px 0 -4px #a8723a, 8px -8px 0 -4px #a8723a; color: #fff; text-shadow: 0 0 2px #2c1c10, 0 0 4px #2c1c10; font-weight: 700; }
+[data-ds-theme="plush"] .ds-button[data-variant="solid"] { outline: 1.5px dashed rgba(255, 255, 255, 0.6); outline-offset: -4px; }
+[data-ds-theme="plush"] .ds-divider { border: 0; height: 2px; background: linear-gradient(90deg, var(--ds-color-primary) 0 8px, transparent 8px 13px) 0 0 / 13px 2px repeat-x; }

@@ -1,0 +1,8 @@
+/* Jadeite personality: carved jade: translucent green stone, mutton-fat white, gold mounts. */
+
+[data-ds-theme="jadeite"] .ds-card[data-variant="elevated"] { box-shadow: inset 0 0 24px rgba(90, 216, 154, 0.12), inset 0 0 0 1px rgba(232, 196, 106, 0.5), 0 0 0 3px #1c1410, 0 0 0 4px rgba(232, 196, 106, 0.35); }
+[data-ds-theme="jadeite"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 50% 20% at 70% 40%, rgba(240, 255, 245, 0.25), transparent 70%), radial-gradient(ellipse 40% 14% at 30% 75%, rgba(240, 255, 245, 0.18), transparent 70%), radial-gradient(ellipse at 40% 30%, #2a9a62, #0e5a36 80%); color: #f2fff8; }
+[data-ds-theme="jadeite"] .ds-card[data-variant="filled"] * { color: #f2fff8; }
+[data-ds-theme="jadeite"] .ds-avatar { background: radial-gradient(circle, #1c1410 0 18%, transparent 20%), radial-gradient(circle at 35% 30%, #c8f0d8, #3aa070 70%); box-shadow: 0 0 10px rgba(90, 216, 154, 0.35); color: #fff; text-shadow: 0 0 2px #0a2a1a, 0 0 4px #0a2a1a; font-weight: 700; }
+[data-ds-theme="jadeite"] .ds-button[data-variant="solid"] { background: radial-gradient(ellipse at 40% 20%, rgba(255, 255, 255, 0.45), transparent 55%), var(--_bg); }
+[data-ds-theme="jadeite"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle at 50% 100%, transparent 0 4px, rgba(232, 196, 106, 0.7) 4px 5.5px, transparent 6px) 0 0 / 20px 10px repeat-x, radial-gradient(circle at 50% 0, transparent 0 4px, rgba(232, 196, 106, 0.7) 4px 5.5px, transparent 6px) 10px 0 / 20px 10px repeat-x; }

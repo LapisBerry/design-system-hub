@@ -1,0 +1,7 @@
+/* Dandelion personality: dandelion clocks: drifting seed parachutes, yellow heads, meadow grass. */
+
+[data-ds-theme="dandelion"] { background: radial-gradient(circle, rgba(24, 32, 14, 0.12) 0 1px, transparent 1.5px) 0 0 / 90px 70px, radial-gradient(circle, rgba(24, 32, 14, 0.08) 0 1px, transparent 1.5px) 45px 35px / 110px 90px, var(--ds-color-bg); }
+[data-ds-theme="dandelion"] .ds-card[data-variant="elevated"] { background: repeating-conic-gradient(from 0deg at calc(100% - 26px) 26px, rgba(140, 150, 130, 0.5) 0 1deg, transparent 1deg 15deg) calc(100% - 52px) 0 / 52px 52px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="dandelion"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at calc(100% - 36px) 50%, #e8a010 0 6px, transparent 7px), radial-gradient(circle at calc(100% - 36px) 50%, transparent 0 26px, #fbf4d0 27px), repeating-conic-gradient(from 0deg at calc(100% - 36px) 50%, #f0c418 0 8deg, #ffd84a 8deg 16deg); }
+[data-ds-theme="dandelion"] .ds-avatar { background: repeating-conic-gradient(from 270deg at 50% 70%, transparent 0 4deg, rgba(120, 130, 110, 0.6) 4deg 6deg, transparent 6deg 180deg), #ffffff; box-shadow: 0 0 0 1px rgba(24, 32, 14, 0.2); color: #18200e; font-weight: 700; }
+[data-ds-theme="dandelion"] .ds-divider { border: 0; height: 8px; background: radial-gradient(circle, rgba(120, 130, 110, 0.6) 0 1.5px, transparent 2px) 0 0 / 26px 8px repeat-x, radial-gradient(circle, rgba(120, 130, 110, 0.4) 0 1.5px, transparent 2px) 13px 4px / 26px 8px repeat-x; }
