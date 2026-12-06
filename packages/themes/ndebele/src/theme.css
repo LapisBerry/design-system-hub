@@ -1,0 +1,8 @@
+/* Ndebele personality: ndebele wall painting: thick black outlines, stepped geometry, flat brights. */
+
+[data-ds-theme="ndebele"] .ds-card[data-variant="elevated"] { border: 6px solid #0e0e0e; box-shadow: 0 0 0 6px #f0c020, 0 0 0 10px #0e0e0e; }
+[data-ds-theme="ndebele"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, #6ab0e8 0 30%, #0e0e0e 30% 33%, #fff 33% 67%, #0e0e0e 67% 70%, #f0c020 70%); border: 5px solid #0e0e0e; }
+[data-ds-theme="ndebele"] .ds-card[data-variant="filled"] .ds-heading, [data-ds-theme="ndebele"] .ds-card[data-variant="filled"] p { background: #fff; display: inline-block; padding: 0 6px; }
+[data-ds-theme="ndebele"] .ds-avatar { border-radius: 0; background: conic-gradient(from 45deg, #d02a2a 0 25%, #1a7a3a 0 50%, #6ab0e8 0 75%, #f0c020 0); color: #fff; text-shadow: 0 0 2px #000, 0 0 4px #000; border: 3px solid #0e0e0e; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+[data-ds-theme="ndebele"] .ds-button { border: 3px solid #0e0e0e; }
+[data-ds-theme="ndebele"] .ds-divider { border: 0; height: 12px; background: linear-gradient(135deg, #0e0e0e 25%, transparent 25%) -6px 0 / 12px 12px, linear-gradient(225deg, #0e0e0e 25%, transparent 25%) -6px 0 / 12px 12px, linear-gradient(315deg, #f0c020 25%, transparent 25%) 0 0 / 12px 12px, linear-gradient(45deg, #f0c020 25%, transparent 25%) 0 0 / 12px 12px; }

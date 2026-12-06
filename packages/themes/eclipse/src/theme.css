@@ -1,0 +1,9 @@
+/* Eclipse personality: total eclipse: black disc, pearly corona, diamond ring flash, totality hush. */
+
+[data-ds-theme="eclipse"] { background: radial-gradient(circle at 80% -10%, rgba(246, 238, 220, 0.08), transparent 40%), var(--ds-color-bg); }
+[data-ds-theme="eclipse"] .ds-card { border-radius: 28px; }
+[data-ds-theme="eclipse"] .ds-card[data-variant="elevated"] { background: #05060a; border: 1px solid rgba(246, 238, 220, 0.35); box-shadow: 0 0 0 1px rgba(246, 238, 220, 0.08), 0 0 24px rgba(246, 238, 220, 0.22), 0 0 70px rgba(246, 238, 220, 0.08); }
+[data-ds-theme="eclipse"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at calc(100% - 24px) 24px, #ffffff 0 3px, rgba(255, 246, 220, 0.6) 4px, transparent 22px), radial-gradient(circle at calc(100% - 50px) 50px, #06070e 0 34px, rgba(246, 238, 220, 0.4) 35px, transparent 46px), var(--ds-color-surface-alt); }
+[data-ds-theme="eclipse"] .ds-avatar { background: radial-gradient(circle at 62% 42%, #06070e 0 42%, transparent 44%), radial-gradient(circle, #ffd890 0 46%, #ffb648 48%, transparent 70%); color: #f2f0ea; text-shadow: 0 0 3px #000, 0 0 5px #000; box-shadow: 0 0 10px rgba(255, 182, 72, 0.4); }
+[data-ds-theme="eclipse"] .ds-button[data-variant="solid"] { box-shadow: 0 0 16px rgba(246, 238, 220, 0.4); }
+[data-ds-theme="eclipse"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle, var(--ds-color-surface) 0 3px, transparent 3.5px) 3px 0 / 40px 10px repeat-x, radial-gradient(circle, rgba(246, 238, 220, 0.7) 0 4.5px, transparent 5px) 0 0 / 40px 10px repeat-x; }

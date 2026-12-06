@@ -1,0 +1,8 @@
+/* Nebula personality: deep-space nebulae: glowing gas clouds, star nurseries, Hubble palettes. */
+
+[data-ds-theme="nebula"] { background: radial-gradient(circle, rgba(255, 255, 255, 0.7) 0 1px, transparent 1.5px) 0 0 / 90px 80px, radial-gradient(ellipse 50% 40% at 15% 20%, rgba(255, 110, 199, 0.18), transparent 70%), radial-gradient(ellipse 40% 50% at 85% 70%, rgba(79, 224, 216, 0.14), transparent 70%), radial-gradient(ellipse 30% 30% at 60% 30%, rgba(255, 200, 90, 0.08), transparent 70%), var(--ds-color-bg); }
+[data-ds-theme="nebula"] .ds-card[data-variant="elevated"] { background: linear-gradient(90deg, rgba(120, 70, 50, 0.35), transparent 18%), rgba(20, 15, 36, 0.85); border: 1px solid rgba(255, 110, 199, 0.3); backdrop-filter: blur(6px); }
+[data-ds-theme="nebula"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 60% 70% at 20% 40%, rgba(255, 110, 199, 0.35), transparent 70%), radial-gradient(ellipse 60% 70% at 85% 60%, rgba(79, 224, 216, 0.3), transparent 70%), #140f24; }
+[data-ds-theme="nebula"] .ds-avatar { background: linear-gradient(90deg, transparent 48%, rgba(255, 255, 255, 0.8) 48% 52%, transparent 52%), linear-gradient(0deg, transparent 48%, rgba(255, 255, 255, 0.8) 48% 52%, transparent 52%), radial-gradient(circle, #fff 0 12%, #ffd6f0 22%, rgba(255, 110, 199, 0.6) 45%, #140f24 72%); color: #fff; text-shadow: 0 0 3px #000, 0 0 6px #000; }
+[data-ds-theme="nebula"] .ds-button[data-variant="solid"] { box-shadow: 0 0 18px color-mix(in srgb, var(--_bg) 55%, transparent); }
+[data-ds-theme="nebula"] .ds-divider { border: 0; height: 8px; background: radial-gradient(circle, #fff 0 1px, transparent 1.5px) 0 0 / 23px 8px, radial-gradient(circle, rgba(79, 224, 216, 0.8) 0 1px, transparent 1.5px) 11px 4px / 37px 8px; }

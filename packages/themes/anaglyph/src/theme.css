@@ -1,0 +1,9 @@
+/* Anaglyph personality: red-cyan 3D: offset colour channels, cardboard glasses, pop-out depth. */
+
+[data-ds-theme="anaglyph"] .ds-heading { text-shadow: -2px 0 rgba(255, 0, 60, 0.7), 2px 0 rgba(0, 200, 220, 0.7); }
+[data-ds-theme="anaglyph"] .ds-card[data-variant="elevated"] { border: 2px solid #121212; box-shadow: -5px 4px 0 rgba(255, 0, 60, 0.6), 5px 8px 0 rgba(0, 200, 220, 0.6); }
+[data-ds-theme="anaglyph"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(255, 0, 60, 0.3) 1.5px, transparent 2px) 0 0 / 7px 7px, radial-gradient(circle, rgba(0, 200, 220, 0.3) 1.5px, transparent 2px) 3px 1px / 7px 7px, #fff; }
+[data-ds-theme="anaglyph"] .ds-avatar { background: linear-gradient(90deg, rgba(255, 0, 60, 0.75) 0 46%, #121212 46% 54%, rgba(0, 200, 220, 0.75) 54%); color: #fff; text-shadow: 0 0 3px #000; border-radius: 30%; border: 3px solid #121212; }
+[data-ds-theme="anaglyph"] .ds-button[data-variant="solid"] { box-shadow: -3px 0 0 rgba(255, 0, 60, 0.8), 3px 0 0 rgba(0, 200, 220, 0.8); }
+[data-ds-theme="anaglyph"] .ds-button:active:not(:disabled) { box-shadow: -6px 0 0 rgba(255, 0, 60, 0.8), 6px 0 0 rgba(0, 200, 220, 0.8); }
+[data-ds-theme="anaglyph"] .ds-divider { border: 0; height: 6px; background: linear-gradient(rgba(255, 0, 60, 0.7), rgba(255, 0, 60, 0.7)) 0 0 / 100% 2px no-repeat, linear-gradient(rgba(0, 200, 220, 0.7), rgba(0, 200, 220, 0.7)) 4px 4px / 100% 2px no-repeat; }

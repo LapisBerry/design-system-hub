@@ -1,0 +1,9 @@
+/* Sardine personality: tinned fish: printed tin lids, ring-pull keys, Iberian label art. */
+
+[data-ds-theme="sardine"] .ds-card[data-variant="elevated"] { border-radius: 18px; border: 4px solid #b8bec6; background: radial-gradient(circle at calc(100% - 22px) 22px, transparent 0 8px, #9aa2ac 8px 11px, transparent 11px), var(--ds-color-surface); box-shadow: inset 0 0 0 2px #e4e8ec, 0 0 0 1px #7a828c, 0 8px 18px -10px rgba(21, 34, 48, 0.4); }
+[data-ds-theme="sardine"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 50% 0, transparent 7px, color-mix(in srgb, var(--ds-color-primary) 22%, transparent) 7px 8px, transparent 8px) 0 0 / 16px 9px, color-mix(in srgb, var(--ds-color-accent) 12%, var(--ds-color-surface)); }
+[data-ds-theme="sardine"] .ds-avatar { background: radial-gradient(circle, #e8ecef 0 55%, #b8bec6 58% 70%, #8a929c 72%); color: #152230; font-family: var(--ds-font-mono); font-weight: 700; }
+[data-ds-theme="sardine"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.3), transparent 50%), var(--_bg); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.25); }
+[data-ds-theme="sardine"] .ds-badge { border-radius: 3px; transform: rotate(-3deg); }
+[data-ds-theme="sardine"] .ds-divider { border: 0; height: 9px; background: radial-gradient(circle at 50% 0, transparent 6px, var(--ds-color-primary) 6px 7.5px, transparent 8px) 0 0 / 14px 9px repeat-x; opacity: 0.7; }
+[data-ds-theme="sardine"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { border-color: #5a626c; box-shadow: inset 0 0 0 2px #2a333e, 0 0 0 1px #8a929c; }

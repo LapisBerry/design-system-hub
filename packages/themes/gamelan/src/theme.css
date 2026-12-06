@@ -1,0 +1,8 @@
+/* Gamelan personality: gamelan orchestras: bronze gong kettles, carved red-and-gold frames. */
+
+[data-ds-theme="gamelan"] .ds-card[data-variant="elevated"] { border: 8px solid #8a1a14; box-shadow: inset 0 0 0 2px #d8a840, 0 0 0 2px #d8a840, 0 12px 24px -14px rgba(36, 20, 10, 0.45); }
+[data-ds-theme="gamelan"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 30% 30%, rgba(255, 230, 170, 0.35), transparent 5px) 0 0 / 12px 12px, radial-gradient(circle at 70% 70%, rgba(60, 30, 10, 0.2), transparent 5px) 0 0 / 12px 12px, linear-gradient(135deg, #e0b060, #b8823a 60%, #d8a84a); color: #24140a; }
+[data-ds-theme="gamelan"] .ds-card[data-variant="filled"] * { color: #24140a; }
+[data-ds-theme="gamelan"] .ds-avatar { background: radial-gradient(circle, #f0d088 0 18%, #a87420 22% 26%, transparent 28%), radial-gradient(circle at 40% 35%, #e8c070, #a87420 70%, #6a4410); color: #24140a; text-shadow: 0 0 3px #f6e0a8; font-weight: 700; }
+[data-ds-theme="gamelan"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 230, 170, 0.3), transparent 50%), var(--_bg); border-radius: 4px 4px 10px 10px; }
+[data-ds-theme="gamelan"] .ds-divider { border: 0; height: 12px; background: radial-gradient(circle, #d8a840 0 2px, #a87420 2.5px 5px, transparent 5.5px) 0 0 / 22px 12px repeat-x; }

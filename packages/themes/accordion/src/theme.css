@@ -1,0 +1,10 @@
+/* Accordion personality: accordions: pleated bellows, mother-of-pearl buttons, musette dance halls. */
+
+[data-ds-theme="accordion"] .ds-card[data-variant="elevated"] { border-top: 10px solid transparent; border-bottom: 10px solid transparent; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, repeating-linear-gradient(90deg, #a01628 0 10px, #6a0e1a 10px 12px, #c81e34 12px 22px, #20202a 22px 24px) border-box; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.08), 0 10px 22px -12px rgba(32, 15, 18, 0.45); }
+[data-ds-theme="accordion"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 40% 30% at 30% 30%, rgba(255, 255, 255, 0.7), transparent 70%), radial-gradient(ellipse 40% 50% at 70% 70%, rgba(220, 200, 230, 0.6), transparent 70%), radial-gradient(ellipse 30% 40% at 80% 20%, rgba(200, 230, 220, 0.5), transparent 70%), #ece4dc; color: #200f12; }
+[data-ds-theme="accordion"] .ds-card[data-variant="filled"] * { color: #200f12; }
+[data-ds-theme="accordion"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 40% 30% at 30% 30%, rgba(255, 255, 255, 0.12), transparent 70%), radial-gradient(ellipse 40% 50% at 70% 70%, rgba(220, 200, 230, 0.12), transparent 70%), #2a1c20; }
+[data-ds-theme="accordion"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #f8ece8; }
+[data-ds-theme="accordion"] .ds-avatar { background: radial-gradient(circle at 35% 30%, #ffffff, #e8dcd0 40%, #c8b8b0 80%); color: #200f12; box-shadow: 0 2px 0 #8a7a70, inset 0 -2px 3px rgba(0, 0, 0, 0.15); font-weight: 700; }
+[data-ds-theme="accordion"] .ds-button[data-variant="solid"] { box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.3); }
+[data-ds-theme="accordion"] .ds-divider { border: 0; height: 10px; background: repeating-linear-gradient(90deg, var(--ds-color-primary) 0 6px, color-mix(in srgb, var(--ds-color-primary) 60%, #000) 6px 8px); clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%); }

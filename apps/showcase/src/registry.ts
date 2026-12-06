@@ -415,6 +415,38 @@ import { velo } from "@dsh/theme-velo";
 import { mod } from "@dsh/theme-mod";
 import { matcha } from "@dsh/theme-matcha";
 import { absinthe } from "@dsh/theme-absinthe";
+import { cereal } from "@dsh/theme-cereal";
+import { sardine } from "@dsh/theme-sardine";
+import { parfum } from "@dsh/theme-parfum";
+import { nib } from "@dsh/theme-nib";
+import { backgammon } from "@dsh/theme-backgammon";
+import { marbles } from "@dsh/theme-marbles";
+import { foliage } from "@dsh/theme-foliage";
+import { boardwalk } from "@dsh/theme-boardwalk";
+import { jungle } from "@dsh/theme-jungle";
+import { bayou } from "@dsh/theme-bayou";
+import { eclipse } from "@dsh/theme-eclipse";
+import { nebula } from "@dsh/theme-nebula";
+import { helix } from "@dsh/theme-helix";
+import { snare } from "@dsh/theme-snare";
+import { accordion } from "@dsh/theme-accordion";
+import { steelpan } from "@dsh/theme-steelpan";
+import { gamelan } from "@dsh/theme-gamelan";
+import { storybook } from "@dsh/theme-storybook";
+import { legalpad } from "@dsh/theme-legalpad";
+import { globe } from "@dsh/theme-globe";
+import { vfd } from "@dsh/theme-vfd";
+import { led } from "@dsh/theme-led";
+import { microfiche } from "@dsh/theme-microfiche";
+import { anaglyph } from "@dsh/theme-anaglyph";
+import { blockprint } from "@dsh/theme-blockprint";
+import { alebrije } from "@dsh/theme-alebrije";
+import { ankara } from "@dsh/theme-ankara";
+import { ndebele } from "@dsh/theme-ndebele";
+import { alpine } from "@dsh/theme-alpine";
+import { cuneiform } from "@dsh/theme-cuneiform";
+import { mesa } from "@dsh/theme-mesa";
+import { promenade } from "@dsh/theme-promenade";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -833,6 +865,38 @@ import "@dsh/theme-velo/theme.css";
 import "@dsh/theme-mod/theme.css";
 import "@dsh/theme-matcha/theme.css";
 import "@dsh/theme-absinthe/theme.css";
+import "@dsh/theme-cereal/theme.css";
+import "@dsh/theme-sardine/theme.css";
+import "@dsh/theme-parfum/theme.css";
+import "@dsh/theme-nib/theme.css";
+import "@dsh/theme-backgammon/theme.css";
+import "@dsh/theme-marbles/theme.css";
+import "@dsh/theme-foliage/theme.css";
+import "@dsh/theme-boardwalk/theme.css";
+import "@dsh/theme-jungle/theme.css";
+import "@dsh/theme-bayou/theme.css";
+import "@dsh/theme-eclipse/theme.css";
+import "@dsh/theme-nebula/theme.css";
+import "@dsh/theme-helix/theme.css";
+import "@dsh/theme-snare/theme.css";
+import "@dsh/theme-accordion/theme.css";
+import "@dsh/theme-steelpan/theme.css";
+import "@dsh/theme-gamelan/theme.css";
+import "@dsh/theme-storybook/theme.css";
+import "@dsh/theme-legalpad/theme.css";
+import "@dsh/theme-globe/theme.css";
+import "@dsh/theme-vfd/theme.css";
+import "@dsh/theme-led/theme.css";
+import "@dsh/theme-microfiche/theme.css";
+import "@dsh/theme-anaglyph/theme.css";
+import "@dsh/theme-blockprint/theme.css";
+import "@dsh/theme-alebrije/theme.css";
+import "@dsh/theme-ankara/theme.css";
+import "@dsh/theme-ndebele/theme.css";
+import "@dsh/theme-alpine/theme.css";
+import "@dsh/theme-cuneiform/theme.css";
+import "@dsh/theme-mesa/theme.css";
+import "@dsh/theme-promenade/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -1252,6 +1316,38 @@ export const THEMES: ThemeDefinition[] = [
   mod,
   matcha,
   absinthe,
+  cereal,
+  sardine,
+  parfum,
+  nib,
+  backgammon,
+  marbles,
+  foliage,
+  boardwalk,
+  jungle,
+  bayou,
+  eclipse,
+  nebula,
+  helix,
+  snare,
+  accordion,
+  steelpan,
+  gamelan,
+  storybook,
+  legalpad,
+  globe,
+  vfd,
+  led,
+  microfiche,
+  anaglyph,
+  blockprint,
+  alebrije,
+  ankara,
+  ndebele,
+  alpine,
+  cuneiform,
+  mesa,
+  promenade,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

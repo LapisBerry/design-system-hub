@@ -424,6 +424,38 @@ packages/
     mod/                1960s mod: target roundels, scooter mirrors, sharp Op-colour blocks
     matcha/             Matcha tea: whisked green foam, chasen tines, chawan bowls, bamboo scoops
     absinthe/           Belle Époque absinthe: green fairy posters, slotted spoons, louche swirl (dark only)
+    cereal/             Breakfast cereal boxes: bursting bowls, milk splashes, prize starbursts (light only)
+    sardine/            Tinned fish: printed tin lids, ring-pull keys, Iberian label art
+    parfum/             Perfume counters: faceted crystal flacons, atomiser bulbs, silk tassels
+    nib/                Fountain pens: steel nibs, ink blots, blotting paper, wet ink sheen
+    backgammon/         Backgammon boards: inlaid triangles, stacked checkers, doubling cubes
+    marbles/            Glass marbles: cat's-eye swirls, chalk rings, drawstring bags (light only)
+    foliage/            Autumn leaves: maple reds, drifting leaf piles, wool scarves, crisp air
+    boardwalk/          Seaside boardwalk: weathered planks, striped beach huts, saltwater taffy (light only)
+    jungle/             Rainforest canopy: layered monstera leaves, hanging vines, misty light
+    bayou/              Bayou at dusk: cypress knees, Spanish moss, fireflies, still black water (dark only)
+    eclipse/            Total eclipse: black disc, pearly corona, diamond ring flash, totality hush (dark only)
+    nebula/             Deep-space nebulae: glowing gas clouds, star nurseries, Hubble palettes (dark only)
+    helix/              Molecular biology: double helices, gel bands, base-pair colour codes
+    snare/              Drum kits: tensioned drumheads, chrome lugs, cymbal shimmer, sticks
+    accordion/          Accordions: pleated bellows, mother-of-pearl buttons, musette dance halls
+    steelpan/           Steel drums: hammered note domes, chrome bowls, carnival brights
+    gamelan/            Gamelan orchestras: bronze gong kettles, carved red-and-gold frames
+    storybook/          Fairy-tale books: decorated drop caps, vine borders, once-upon-a-time
+    legalpad/           Yellow legal pads: blue rules, red double margin, torn perforated tops (light only)
+    globe/              Antique globes: brass meridian rings, parchment oceans, graticules
+    vfd/                Vacuum fluorescent displays: cyan segments, smoked glass, grid mesh (dark only)
+    led/                LED matrix signs: glowing dot grids, scrolling messages, bus destination boards (dark only)
+    microfiche/         Microfiche readers: blue film sheets, tiny page grids, magnifier glow (dark only)
+    anaglyph/           Red-cyan 3D: offset colour channels, cardboard glasses, pop-out depth (light only)
+    blockprint/         Hand block printing: carved teak stamps, indigo and madder repeats, misprints
+    alebrije/           Alebrijes: painted fantasy creatures, dotted stripes, electric colour (light only)
+    ankara/             Wax-print fabric: bold concentric motifs, crackle, saturated colour pairs
+    ndebele/            Ndebele wall painting: thick black outlines, stepped geometry, flat brights (light only)
+    alpine/             Alpine chalets: carved gingerbread trim, edelweiss, gingham, cowbells
+    cuneiform/          Clay tablets: wedge-pressed script, lapis seals, ziggurat steps
+    mesa/               Southwest mesas: adobe walls, turquoise inlay, saguaro, sunset bands
+    promenade/          Wave-mosaic promenades: black-and-white stone waves, palms, beach kiosks
 apps/
   showcase/             Vite + React gallery, compare view, token docs
 scripts/
@@ -862,6 +894,38 @@ Every theme passes the contrast checks in `packages/core/src/tokens/contrast.ts`
 | **Mod** | Two-tone cards with a target roundel in the corner, slanted tangerine-and-teal fills, target avatars, chrome-edged scooter pills, lapel-pin badges | Music venues and records, fashion boutiques, barbershops, posters | Light, dark |
 | **Matcha** | Chawan-bowl cards rimmed with jade foam, whisked-matcha fills with fine bubbles, chasen-tine avatars, powdery tea-green buttons, whisk-trail dividers | Cafes and tea shops, wellness apps, Japanese cuisine, clean beauty | Light, dark |
 | **Absinthe** | Café-wall page with green louche haze, whiplash-bordered poster cards with gilt rules, clouding swirl fills, reservoir-glass avatars, gold-edged emerald buttons | Cocktail bars, nightlife and events, art galleries, theatrical brands | Dark only |
+| **Cereal** | Box-front cards with prize starbursts, milk-splash fills with floating loops, glossy loop avatars, chunky white-outlined buttons, scattered-loop dividers | Kids' products, food brands, playful marketing, morning-routine apps | Light only |
+| **Sardine** | Tin cards with rolled rims and a ring-pull corner, wave-and-scale sleeve fills, stamped tin-end avatars, glossy printed buttons, fish-scale dividers | Delis and food shops, seaside restaurants, packaging, travel guides | Light, dark |
+| **Parfum** | Faceted crystal-flacon cards with bevel light, tinted glass fills with a liquid line, netted atomiser avatars, glassy stopper buttons, silk-cord dividers | Beauty and fragrance, luxury retail, gifting, boutique hotels | Light, dark |
+| **Nib** | Deckle-edged writing-paper cards with ink-blot seals, blotting-paper fills with ghost lines, nib avatars, shining ink buttons, tapering pen-stroke dividers | Writing apps, journals and newsletters, stationery, personal blogs | Light, dark |
+| **Backgammon** | Inlaid board cards with long triangle points and a wooden rail, felt point-pattern fills, stacked checker avatars, brass-hinged wood buttons, doubling-cube badges | Board-game cafes, strategy games, clubs, leisure brands | Light, dark |
+| **Marbles** | Cards in chalk playground rings, scattered cat's-eye fills, glossy twisted-vane avatars, highlighted shooter pills, tiny-marble dividers | Children's games, casual mobile apps, toy shops, nostalgic brands | Light only |
+| **Foliage** | Cards tucked under a fallen leaf, green-to-russet-to-gold fills, leaf medallion avatars, glowing maple buttons, turning-colour progress, tumbling-leaf dividers | Seasonal campaigns, outdoor tourism, cosy cafes, harvest events | Light, dark |
+| **Boardwalk** | Planked page, striped beach-hut cards with pitched roofs, taffy-twist stripe fills, life-ring avatars, hut-door buttons with white trim, deck-gap dividers | Seaside tourism, summer events, snack brands, holiday rentals | Light only |
+| **Jungle** | Filtered canopy page, cards framed by corner leaves, layered understorey-green fills, split monstera avatars, glossy veined leaf buttons, hanging-vine dividers | Eco tourism, plant shops, nature charities, adventurous brands | Light, dark |
+| **Bayou** | Night-water page with fireflies, cards under hanging moss, rippling amber-and-teal reflection fills, glowing jar-lantern avatars, pulsing firefly buttons | Music and storytelling, southern hospitality, night markets, games | Dark only |
+| **Eclipse** | Indigo totality page, black-disc cards with pearly corona glow, diamond-ring flash fills, partial-eclipse avatars, haloed corona buttons, eclipse-sequence dividers | Astronomy and science, launch events, premium dark products, meditation | Dark only |
+| **Nebula** | Drifting magenta-and-teal gas clouds, dark-glass cards with dust pillars, rose-and-cyan nursery fills, diffraction-spike protostar avatars, plasma buttons | Space and science education, games, music artists, portfolios | Dark only |
+| **Helix** | Cards with a twisting double helix and coloured rungs down the edge, glowing gel-lane fills, nucleated-cell avatars, lab-teal buttons, sine-strand dividers | Biotech and health, research labs, science education, data tools | Light, dark |
+| **Snare** | Coated-drumhead cards in chrome hoops with tension lugs, sparkle-wrap fills, lathe-ringed cymbal avatars, chrome rim-shot buttons, lug-row dividers | Music schools and gear shops, bands and venues, rhythm games | Light, dark |
+| **Accordion** | Pleated bellows cards with metal corner guards, swirled mother-of-pearl fills, pearl bass-button avatars, ivory key buttons, register-switch slider, pleat dividers | Folk music and dance, bistros, cultural festivals, community events | Light, dark |
+| **Steelpan** | Pan-bowl cards with hammered note fields in a ring, chrome caustic fills, note-dome avatars, carnival buttons that ripple when struck, sound-ripple dividers | Music education, Caribbean food and events, summer festivals | Light, dark |
+| **Gamelan** | Carved red-lacquer frames with gold tendrils, hammered bronze fills, gong-kettle avatars with raised bosses, saron-key buttons, gong-boss dividers | Music and culture, heritage tourism, sound and meditation apps, crafts | Light, dark |
+| **Storybook** | Book-page cards with twining vine borders, dusky forest illustration fills, round character vignettes, forked ribbon-bookmark buttons, curling vine dividers | Children's publishing, bedtime and reading apps, libraries, family brands | Light, dark |
+| **Legal Pad** | Canary ruled page, torn-sheet cards with perforated tops and red double margins, cardboard-backing fills, paperclip avatars, ballpoint buttons, ruled dividers | Note-taking and tasks, legal and consulting, meeting tools, drafts | Light only |
+| **Globe** | Cards under brass meridian arcs with degree ticks, graticuled parchment-ocean fills, tiny globe avatars, polished brass buttons, cartouche badges, degree-scale dividers | Travel and geography, education, international business, libraries | Light, dark |
+| **VFD** | Smoked-glass page with filament grid, display-window cards with ghost segments, frosted phosphor fills, segment-ring avatars, lit label buttons, segmented level meters | Audio gear and hi-fi, dashboards, retro tech brands, music apps | Dark only |
+| **LED** | Black housings with unlit dot grids, lit red-orange matrix fills, dot-cluster avatars, dotted pixel headings, haloed panel buttons, glowing-dot dividers | Transport and timetables, live events, retail signage, status dashboards | Dark only |
+| **Microfiche** | Dim reading-room page, glowing reader-screen cards with vignettes, blue film fills of tiny page grids, magnifier avatars, crisp reader keys, notch dividers | Archives and research, libraries, genealogy, document search | Dark only |
+| **Anaglyph** | Headings and borders doubled in offset red and cyan, doubled-shadow cards, shifted dot-screen fills, 3D-glasses avatars, buttons that split on press | Entertainment and film, comics and games, launches, youth brands | Light only |
+| **Block Print** | Cotton cards with slightly misregistered stamped borders, all-over buta fills, carved stamp-face avatars, unevenly inked buttons, printed trellis dividers | Textile and fashion labels, home decor, artisan marketplaces, slow craft | Light, dark |
+| **Alebrije** | Painted cards with dotted clashing stripes, spot-zigzag-teardrop fills, painted creature-eye avatars, glossy enamel buttons with dotted rims, colour-dot dividers | Art and craft markets, festivals, children's creativity, bold brands | Light only |
+| **Ankara** | Cloth-bolt cards with printed selvedges, bold concentric circle and leaf fills, bullseye avatars, glossy crackled wax buttons, selvedge-band dividers | Fashion and tailoring, cultural events, creative agencies, lifestyle brands | Light, dark |
+| **Ndebele** | Whitewashed cards framed by thick black stepped outlines, flat colour-block fills split by black bands, stepped-diamond avatars, heavily outlined buttons | Galleries and cultural centres, architecture, education, design studios | Light only |
+| **Alpine** | Cards under carved eaves with scalloped gingerbread trim, red-and-white check fills, edelweiss avatars, shutter-green buttons, fir-silhouette dividers | Mountain tourism, ski and hiking, dairy and bakery brands, winter events | Light, dark |
+| **Cuneiform** | Rounded clay-tablet cards with wedge-marked borders, lapis-brick fills with ziggurat steps, cylinder-seal avatars, terracotta buttons, pressed-wedge dividers | Museums and history education, archaeology, scholarly publishing, puzzles | Light, dark |
+| **Mesa** | Sunset-banded page, rounded adobe cards with viga beam ends, mesa-at-dusk fills, turquoise cabochon avatars, terracotta adobe buttons, stepped-mesa dividers | Travel and hospitality, outdoor brands, artisan goods, road-trip guides | Light, dark |
+| **Promenade** | Black-and-white wave-paving page, white kiosk cards with striped canopy edges, sharp wave-mosaic fills, palm medallion avatars, beach-umbrella buttons | Beach cities and tourism, running and fitness, festivals, lifestyle brands | Light, dark |
 
 ## How it works
 

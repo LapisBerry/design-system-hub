@@ -419,6 +419,38 @@ import { velo } from "@dsh/theme-velo";
 import { mod } from "@dsh/theme-mod";
 import { matcha } from "@dsh/theme-matcha";
 import { absinthe } from "@dsh/theme-absinthe";
+import { cereal } from "@dsh/theme-cereal";
+import { sardine } from "@dsh/theme-sardine";
+import { parfum } from "@dsh/theme-parfum";
+import { nib } from "@dsh/theme-nib";
+import { backgammon } from "@dsh/theme-backgammon";
+import { marbles } from "@dsh/theme-marbles";
+import { foliage } from "@dsh/theme-foliage";
+import { boardwalk } from "@dsh/theme-boardwalk";
+import { jungle } from "@dsh/theme-jungle";
+import { bayou } from "@dsh/theme-bayou";
+import { eclipse } from "@dsh/theme-eclipse";
+import { nebula } from "@dsh/theme-nebula";
+import { helix } from "@dsh/theme-helix";
+import { snare } from "@dsh/theme-snare";
+import { accordion } from "@dsh/theme-accordion";
+import { steelpan } from "@dsh/theme-steelpan";
+import { gamelan } from "@dsh/theme-gamelan";
+import { storybook } from "@dsh/theme-storybook";
+import { legalpad } from "@dsh/theme-legalpad";
+import { globe } from "@dsh/theme-globe";
+import { vfd } from "@dsh/theme-vfd";
+import { led } from "@dsh/theme-led";
+import { microfiche } from "@dsh/theme-microfiche";
+import { anaglyph } from "@dsh/theme-anaglyph";
+import { blockprint } from "@dsh/theme-blockprint";
+import { alebrije } from "@dsh/theme-alebrije";
+import { ankara } from "@dsh/theme-ankara";
+import { ndebele } from "@dsh/theme-ndebele";
+import { alpine } from "@dsh/theme-alpine";
+import { cuneiform } from "@dsh/theme-cuneiform";
+import { mesa } from "@dsh/theme-mesa";
+import { promenade } from "@dsh/theme-promenade";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -461,6 +493,9 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   raku, willow, popup, perler, shibori, suzani, mola, tapa, pysanky, rosemaling, houndstooth, tweed,
   drivein, bodega, lighthouse, pump, rink, putt, carousel, florist, celadon, diesel, shaker, craftsman,
   keycap, phono, wireless, pullman, velo, mod, matcha, absinthe,
+  cereal, sardine, parfum, nib, backgammon, marbles, foliage, boardwalk, jungle, bayou, eclipse, nebula,
+  helix, snare, accordion, steelpan, gamelan, storybook, legalpad, globe, vfd, led, microfiche, anaglyph,
+  blockprint, alebrije, ankara, ndebele, alpine, cuneiform, mesa, promenade,
 ];
 let failures = 0;
 
