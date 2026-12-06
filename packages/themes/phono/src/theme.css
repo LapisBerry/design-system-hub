@@ -1,0 +1,10 @@
+/* Phono personality: gramophones: brass horns, mahogany cabinets, shellac records, needle tins. */
+
+[data-ds-theme="phono"][data-ds-mode="dark"] .ds-avatar { box-shadow: 0 0 0 2px #e6be6a; }
+[data-ds-theme="phono"] .ds-card[data-variant="elevated"] { border: 8px solid #5a2414; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, linear-gradient(90deg, #4a1c0e, #6a2c18 30%, #4a1c0e 60%, #5e2614) border-box; box-shadow: inset 0 0 0 2px #d8b060, 0 12px 26px -14px rgba(34, 21, 14, 0.5); }
+[data-ds-theme="phono"] .ds-card[data-variant="filled"] { background: repeating-conic-gradient(from 0deg at 50% 120%, rgba(255, 230, 160, 0.3) 0 4deg, transparent 4deg 9deg), radial-gradient(ellipse at 50% 120%, #fbe6a8, #e8c060 50%, #c89a3a 90%); color: #22150e; }
+[data-ds-theme="phono"] .ds-card[data-variant="filled"] * { color: #22150e; }
+[data-ds-theme="phono"] .ds-avatar { background: radial-gradient(circle, #f0e7d6 0 2px, #b8202a 2.5px 32%, #0c0806 34%), repeating-radial-gradient(circle, #0c0806 0 1px, #2a221e 1px 2px); color: #fff; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.4); }
+[data-ds-theme="phono"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.2), transparent 50%, rgba(0, 0, 0, 0.15)), var(--_bg); box-shadow: inset 0 0 0 2px var(--_bg), inset 0 0 0 3px rgba(255, 230, 160, 0.6); }
+[data-ds-theme="phono"] .ds-spinner { border-color: #2a221e !important; border-top-color: #b8202a !important; border-width: 4px !important; }
+[data-ds-theme="phono"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle at 6px 50%, var(--ds-color-accent) 5px, transparent 5.5px) 0 0 / 100% 10px no-repeat, linear-gradient(var(--ds-color-accent), var(--ds-color-accent)) 0 50% / 100% 2px no-repeat; }

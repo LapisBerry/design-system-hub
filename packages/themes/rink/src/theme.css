@@ -1,0 +1,10 @@
+/* Rink personality: ice hockey rink: blue lines, faceoff circles, boards and glass. */
+
+[data-ds-theme="rink"][data-ds-mode="dark"] .ds-avatar { box-shadow: 0 0 0 2px #7ea6ff; }
+[data-ds-theme="rink"] { background: repeating-linear-gradient(17deg, transparent 0 60px, rgba(120, 150, 180, 0.08) 60px 61px), repeating-linear-gradient(-23deg, transparent 0 80px, rgba(120, 150, 180, 0.07) 80px 81px), var(--ds-color-bg); }
+[data-ds-theme="rink"] .ds-card[data-variant="elevated"] { border-radius: 24px; border-bottom: 10px solid #f0c400; box-shadow: inset 0 0 0 1px rgba(120, 150, 180, 0.4), 0 -6px 0 -2px rgba(160, 200, 230, 0.35), 0 8px 18px -10px rgba(15, 26, 38, 0.4); }
+[data-ds-theme="rink"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at calc(100% - 50px) 50px, transparent 0 4px, #d01f2e 4px 7px, transparent 7px 34px, #d01f2e 34px 36px, transparent 36px), var(--ds-color-surface-alt); }
+[data-ds-theme="rink"] .ds-avatar { background: radial-gradient(ellipse at 50% 30%, #3a3f46, #0d0f12 70%); color: #e8f0f8; box-shadow: 0 3px 0 #000; }
+[data-ds-theme="rink"] .ds-button[data-variant="solid"] { font-family: var(--ds-font-display); font-size: 1.15em; letter-spacing: 0.06em; }
+[data-ds-theme="rink"] .ds-divider { border: 0; height: 8px; background: linear-gradient(90deg, #1c3f94 0 45%, #d01f2e 45% 55%, #1c3f94 55%) 0 50% / 100% 4px no-repeat; }
+[data-ds-theme="rink"] .ds-badge { border-radius: 4px; border: 1px solid currentColor; }

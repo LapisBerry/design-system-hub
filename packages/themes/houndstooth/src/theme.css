@@ -1,0 +1,9 @@
+/* Houndstooth personality: houndstooth tailoring: broken checks, black and white wool, piped edges. */
+
+[data-ds-theme="houndstooth"] .ds-card[data-variant="elevated"] { border: 2px solid var(--ds-color-text); border-top: 14px solid transparent; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, conic-gradient(from 90deg at 50% 50%, var(--ds-color-text) 25%, transparent 0 50%, var(--ds-color-text) 0 75%, transparent 0) 0 0 / 14px 14px border-box, linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) border-box; }
+[data-ds-theme="houndstooth"] .ds-card[data-variant="filled"] { background: linear-gradient(45deg, transparent 37.5%, var(--ds-color-text) 37.5% 50%, transparent 50% 87.5%, var(--ds-color-text) 87.5%) 0 0 / 16px 16px, conic-gradient(var(--ds-color-text) 25%, transparent 0 75%, var(--ds-color-text) 0) 0 0 / 16px 16px, var(--ds-color-surface); }
+[data-ds-theme="houndstooth"] .ds-card[data-variant="filled"] > * { background: var(--ds-color-surface); padding: 4px 10px; border: 1px solid var(--ds-color-text); }
+[data-ds-theme="houndstooth"] .ds-avatar { background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.35), transparent 45%), conic-gradient(var(--ds-color-text) 25%, var(--ds-color-surface) 0 50%, var(--ds-color-text) 0 75%, var(--ds-color-surface) 0) 0 0 / 8px 8px; color: var(--ds-color-accent); font-weight: 700; text-shadow: 0 0 3px var(--ds-color-surface), 0 0 3px var(--ds-color-surface); }
+[data-ds-theme="houndstooth"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.14), transparent 50%), var(--_bg); }
+[data-ds-theme="houndstooth"] .ds-badge { border-radius: 0; border-left: 3px solid var(--ds-color-accent); }
+[data-ds-theme="houndstooth"] .ds-divider { border: 0; height: 6px; background: conic-gradient(var(--ds-color-text) 25%, transparent 0 50%, var(--ds-color-text) 0 75%, transparent 0) 0 0 / 6px 6px; }

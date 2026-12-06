@@ -387,6 +387,38 @@ import { hanafuda } from "@dsh/theme-hanafuda";
 import { nacre } from "@dsh/theme-nacre";
 import { tortoise } from "@dsh/theme-tortoise";
 import { hourglass } from "@dsh/theme-hourglass";
+import { raku } from "@dsh/theme-raku";
+import { willow } from "@dsh/theme-willow";
+import { popup } from "@dsh/theme-popup";
+import { perler } from "@dsh/theme-perler";
+import { shibori } from "@dsh/theme-shibori";
+import { suzani } from "@dsh/theme-suzani";
+import { mola } from "@dsh/theme-mola";
+import { tapa } from "@dsh/theme-tapa";
+import { pysanky } from "@dsh/theme-pysanky";
+import { rosemaling } from "@dsh/theme-rosemaling";
+import { houndstooth } from "@dsh/theme-houndstooth";
+import { tweed } from "@dsh/theme-tweed";
+import { drivein } from "@dsh/theme-drivein";
+import { bodega } from "@dsh/theme-bodega";
+import { lighthouse } from "@dsh/theme-lighthouse";
+import { pump } from "@dsh/theme-pump";
+import { rink } from "@dsh/theme-rink";
+import { putt } from "@dsh/theme-putt";
+import { carousel } from "@dsh/theme-carousel";
+import { florist } from "@dsh/theme-florist";
+import { celadon } from "@dsh/theme-celadon";
+import { diesel } from "@dsh/theme-diesel";
+import { shaker } from "@dsh/theme-shaker";
+import { craftsman } from "@dsh/theme-craftsman";
+import { keycap } from "@dsh/theme-keycap";
+import { phono } from "@dsh/theme-phono";
+import { wireless } from "@dsh/theme-wireless";
+import { pullman } from "@dsh/theme-pullman";
+import { velo } from "@dsh/theme-velo";
+import { mod } from "@dsh/theme-mod";
+import { matcha } from "@dsh/theme-matcha";
+import { absinthe } from "@dsh/theme-absinthe";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -426,6 +458,9 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   directory, cheque, coupon, trunk, hotrod, aida, forge, lavender, fromage, butcher, fossil, rococo,
   longshadow, narrowboat, scrimshaw, specials, sliderule, till, manhole, waffle, jelly, sequin, seersucker, polka,
   regatta, zoetrope, shadowplay, tatami, hanafuda, nacre, tortoise, hourglass,
+  raku, willow, popup, perler, shibori, suzani, mola, tapa, pysanky, rosemaling, houndstooth, tweed,
+  drivein, bodega, lighthouse, pump, rink, putt, carousel, florist, celadon, diesel, shaker, craftsman,
+  keycap, phono, wireless, pullman, velo, mod, matcha, absinthe,
 ];
 let failures = 0;
 

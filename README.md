@@ -392,6 +392,38 @@ packages/
     nacre/              Mother-of-pearl: iridescent shell sheen, abalone swirls, inlay
     tortoise/           Tortoiseshell: mottled amber-brown, glossy lacquer, horn-rim frames
     hourglass/          Sand timer: glass bulbs, turned wooden ends, falling sand
+    raku/               Raku pottery: smoke-blackened crackle, copper flash, ash glaze
+    willow/             Willow-pattern china: blue transferware rims, pagodas, flying birds
+    popup/              Pop-up books: folding tabs, pull tabs, paper engineering that stands up (light only)
+    perler/             Fuse beads: pegboard pixel art, melted bead rings, ironed tiles (light only)
+    shibori/            Shibori dyeing: indigo folds, clamped resist squares, arashi pole wraps
+    suzani/             Suzani embroidery: big sun rosettes, chain-stitch vines, pomegranates
+    mola/               Mola panels: layered reverse appliqué, cut channels, bright outlines (light only)
+    tapa/               Tapa barkcloth: beaten bark, stamped black-brown geometry, grid panels
+    pysanky/            Wax-resist eggs: dyed bands, wheat sprigs, eternity lines, tiny dots
+    rosemaling/         Rosemaling: Norwegian painted C-scrolls, tulips, acanthus on blue-green
+    houndstooth/        Houndstooth tailoring: broken checks, black and white wool, piped edges
+    tweed/              Country tweed: herringbone wool, leather elbow patches, horn buttons
+    drivein/            Drive-in movies: big screens under stars, window speakers, intermission ads (dark only)
+    bodega/             Corner store: striped awnings, hand-lettered price signs, deli tickets (light only)
+    lighthouse/         Lighthouses: red-white towers, sweeping beams, lantern rooms, foghorn calm
+    pump/               Vintage filling station: glass pump globes, oil cans, round porcelain signs (light only)
+    rink/               Ice hockey rink: blue lines, faceoff circles, boards and glass
+    putt/               Mini golf: astroturf greens, windmill obstacles, pencil scorecards (light only)
+    carousel/           Fairground carousel: gilded rounding boards, mirror panels, barley-twist poles
+    florist/            Flower shop: kraft wraps, satin ribbon, stem tags, bucket stands
+    celadon/            Celadon glaze: jade-green crackle, inlaid cranes, pale porcelain
+    diesel/             Dieselpunk: gunmetal plates, rivet-free welds, searchlights, machine-age posters (dark only)
+    shaker/             Shaker furniture: plain maple, peg rails, oval boxes, milk paint
+    craftsman/          Arts and Crafts: quarter-sawn oak, hand-hammered copper, stylised ginkgo
+    keycap/             Custom keyboards: sculpted keycaps, colourway modifiers, switch stems
+    phono/              Gramophones: brass horns, mahogany cabinets, shellac records, needle tins
+    wireless/           1930s radio sets: cathedral cabinets, speaker cloth, glowing tuning dials
+    pullman/            Luxury rail cars: mahogany marquetry, brass luggage racks, punched tickets
+    velo/               Road cycling: jersey stripes, chainring gears, spoke wheels, climb profiles
+    mod/                1960s mod: target roundels, scooter mirrors, sharp Op-colour blocks
+    matcha/             Matcha tea: whisked green foam, chasen tines, chawan bowls, bamboo scoops
+    absinthe/           Belle Époque absinthe: green fairy posters, slotted spoons, louche swirl (dark only)
 apps/
   showcase/             Vite + React gallery, compare view, token docs
 scripts/
@@ -798,6 +830,38 @@ pnpm check:contrast
 | **Hourglass** | Cards capped by turned wooden ends with brass side pillars, settled-sand fills, tiny hourglass avatars, bead-edged wood buttons, pinched-neck dividers | Productivity and focus timers, history and education, onboarding, editorial | Light, dark |
 
 Every theme passes the contrast checks in `packages/core/src/tokens/contrast.ts` (4.5:1 for body text and primary button labels, 3:1 for large text and UI parts) in every mode it supports.
+| **Raku** | Crackle-glazed bowl cards with smoky feet, copper-flash fills, tea-bowl avatars, burnished clay buttons, ash-drip dividers | Ceramic studios, craft marketplaces, slow living, mindful journaling | Light, dark |
+| **Willow** | Plate cards with printed blue rims and fret borders, bird-scattered fills, scalloped side-plate avatars, backstamp badges, lattice dividers | Tea rooms and bakeries, heritage brands, antiques, recipe sites | Light, dark |
+| **Pop-Up** | Cards that stand up on folded hinges, stepped scenery-flat fills, pull-tab buttons with arrows, volvelle avatars, paper-lever switches | Children's books and education, interactive stories, museums, playful onboarding | Light only |
+| **Perler** | Pegboard-stud cards, ironed bead-mosaic fills with tiny holes, giant-bead avatars, fused-bead buttons, bead-by-bead progress | Kids' crafts, pixel-art communities, hobby shops, game fan sites | Light only |
+| **Shibori** | Cloth cards with clamped resist grids, arashi diagonal streak fills, spider-web burst avatars, feathered vat-indigo buttons, bound-thread dot dividers | Textile and fashion labels, slow craft, wellness studios, portfolios | Light, dark |
+| **Suzani** | Cotton panels with chain-stitched vine borders, sun-rosette fills, pomegranate medallion avatars, floss-couched buttons, chain-stitch dividers | Artisan homeware, textile stores, cultural festivals, hospitality | Light, dark |
+| **Mola** | Cards with concentric cut channels in red, black and orange, offset-band fills, ringed avatars, channel-cut buttons, zigzag slit dividers | Craft markets, cultural centres, bold kids' brands, festivals | Light only |
+| **Tapa** | Bark-fibre page, stamped triangle-border cards, rust-and-black grid fills, star-in-circle avatars, serrated triangle dividers | Pacific arts and culture, eco brands, galleries, earthy products | Light, dark |
+| **Pysanky** | Dyed-shell cards split by white wax lines, oxblood motif fills, banded egg avatars, glossy black buttons with wax hairlines, eternity-wave dividers | Spring festivals, craft workshops, folk art shops, cultural education | Light, dark |
+| **Rosemaling** | Painted panels with corner C-scrolls, blue-green fills with single-stroke flowers, dashed-rim plate avatars, enamel buttons with highlight strokes, teardrop dividers | Nordic heritage, folk crafts, bakeries, seasonal home decor | Light, dark |
+| **Houndstooth** | Piped white cards with a houndstooth band, woven-check fills behind labels, covered-button avatars, satin-black buttons, check-selvedge dividers | Fashion and menswear, editorial, premium retail, agencies | Light, dark |
+| **Tweed** | Heathered herringbone page, tweed cards with suede corner patches, flecked twill fills, horn-button avatars, oiled leather buttons, stitched welt dividers | Heritage clothing, country hotels, whisky and bookshops | Light, dark |
+| **Drive-In** | Dusk-sky page with pin stars, glowing outdoor-screen cards, intermission-slide fills, speaker-grille avatars, snack-sign buttons, parking-stall dividers | Film events and cinemas, nostalgic food brands, summer festivals | Dark only |
+| **Bodega** | Cards under striped awning valances, poster-board fills with hand-lettered prices, now-serving avatars, lit sign buttons, shelf-edge dividers | Neighbourhood shops, food delivery, city guides, street brands | Light only |
+| **Lighthouse** | Lantern-room cards under iron gallery rails, red-and-white tower-band fills, Fresnel-lens avatars, signal-red buttons, sweeping-beam spinner | Coastal tourism, safety and monitoring, marine charities, status pages | Light, dark |
+| **Pump** | Pump-body cards topped with glass globes, oil-can tin fills, porcelain-sign avatars, chrome-rimmed enamel buttons, gallon-counter progress | Garages and automotive, roadside diners, retro merch, travel | Light only |
+| **Rink** | Ice page with skate scratches, cards in yellow dasher boards and glass, faceoff-circle fills, puck avatars, jersey-number buttons, red-and-blue-line dividers | Sports leagues and clubs, fantasy apps, live scores, winter events | Light, dark |
+| **Putt** | Astroturf page, putting-hole cards with rounded red bumpers, fairway fills with cup and flag, dimpled-ball avatars, plywood buttons, dotted putt-path dividers | Family entertainment, casual games, party booking, summer camps | Light only |
+| **Carousel** | Cards hung from gold-scalloped rounding boards with lamps, gilt-framed mirror fills, jewelled shield avatars, barley-twist buttons, valance dividers | Funfairs and parks, kids' entertainment, vintage events, confectionery | Light, dark |
+| **Florist** | Tissue-wrapped bouquet cards tied with satin ribbon, kraft fills with petal confetti, petal-rosette avatars, swing-tag badges, trailing-stem dividers | Florists and gifting, weddings and events, beauty brands, greetings | Light, dark |
+| **Celadon** | Glazed vessel cards with pooled-glaze edges, crackle under jade-wash fills, inlaid-ring avatars, glossy jade buttons, incised-line dividers | Tea and wellness, museums and galleries, skincare, quiet editorial | Light, dark |
+| **Diesel** | Bevelled gunmetal plates with warning-stripe edges, searchlight-beam poster fills, pressure-gauge avatars, oxblood throttle buttons, weld-seam dividers | Games and fiction, industrial products, motorsport, bold events | Dark only |
+| **Shaker** | Maple page, peg-rail cards with turned pegs, flat milk-paint fills, oval bentwood-box avatars, unornamented buttons, peg-rail dividers | Furniture makers, minimalist homeware, productivity, calm education | Light, dark |
+| **Craftsman** | Quarter-sawn oak cards with corbels and tenon pegs, hammered-copper fills, glowing mica-shade avatars, fumed-oak buttons, ginkgo badges | Architecture and interiors, woodworking, bookbinders, product pages | Light, dark |
+| **Keycap** | Aluminium-case cards with gasket lines, keycap colourway fills, dished sculpted keycap buttons that sink on press, switch-stem avatars, key-row dividers | Developer tools, hardware shops, productivity, keyboard communities | Light, dark |
+| **Phono** | Mahogany-cabinet cards with brass escutcheons and stringing, radial brass-horn fills, shellac-disc avatars, engraved brass buttons, record spinner | Music and audio, antiques, bars and hospitality, podcasts | Light, dark |
+| **Wireless** | Cathedral-arch walnut cabinet cards, speaker-cloth fills behind fretwork, glowing tuning-dial avatars, Bakelite knob buttons, frequency-scale dividers | Podcasts and audio, broadcast nostalgia, history education, cosy apps | Light, dark |
+| **Pullman** | Mahogany compartment cards under brass luggage racks, fan-marquetry fills, frosted lamp-shade avatars, punched-ticket badges, rail-and-sleeper dividers | Travel and hospitality, fine dining, luxury tourism, invitations | Light, dark |
+| **Velo** | Cards with rainbow jersey chest bands, sawtooth stage-profile fills, spoked-wheel avatars, slanted race-number buttons, polka-dot climber badges | Fitness and training, cycling clubs, race events, outdoor gear | Light, dark |
+| **Mod** | Two-tone cards with a target roundel in the corner, slanted tangerine-and-teal fills, target avatars, chrome-edged scooter pills, lapel-pin badges | Music venues and records, fashion boutiques, barbershops, posters | Light, dark |
+| **Matcha** | Chawan-bowl cards rimmed with jade foam, whisked-matcha fills with fine bubbles, chasen-tine avatars, powdery tea-green buttons, whisk-trail dividers | Cafes and tea shops, wellness apps, Japanese cuisine, clean beauty | Light, dark |
+| **Absinthe** | Café-wall page with green louche haze, whiplash-bordered poster cards with gilt rules, clouding swirl fills, reservoir-glass avatars, gold-edged emerald buttons | Cocktail bars, nightlife and events, art galleries, theatrical brands | Dark only |
 
 ## How it works
 

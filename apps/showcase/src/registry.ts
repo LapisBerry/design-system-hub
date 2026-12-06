@@ -383,6 +383,38 @@ import { hanafuda } from "@dsh/theme-hanafuda";
 import { nacre } from "@dsh/theme-nacre";
 import { tortoise } from "@dsh/theme-tortoise";
 import { hourglass } from "@dsh/theme-hourglass";
+import { raku } from "@dsh/theme-raku";
+import { willow } from "@dsh/theme-willow";
+import { popup } from "@dsh/theme-popup";
+import { perler } from "@dsh/theme-perler";
+import { shibori } from "@dsh/theme-shibori";
+import { suzani } from "@dsh/theme-suzani";
+import { mola } from "@dsh/theme-mola";
+import { tapa } from "@dsh/theme-tapa";
+import { pysanky } from "@dsh/theme-pysanky";
+import { rosemaling } from "@dsh/theme-rosemaling";
+import { houndstooth } from "@dsh/theme-houndstooth";
+import { tweed } from "@dsh/theme-tweed";
+import { drivein } from "@dsh/theme-drivein";
+import { bodega } from "@dsh/theme-bodega";
+import { lighthouse } from "@dsh/theme-lighthouse";
+import { pump } from "@dsh/theme-pump";
+import { rink } from "@dsh/theme-rink";
+import { putt } from "@dsh/theme-putt";
+import { carousel } from "@dsh/theme-carousel";
+import { florist } from "@dsh/theme-florist";
+import { celadon } from "@dsh/theme-celadon";
+import { diesel } from "@dsh/theme-diesel";
+import { shaker } from "@dsh/theme-shaker";
+import { craftsman } from "@dsh/theme-craftsman";
+import { keycap } from "@dsh/theme-keycap";
+import { phono } from "@dsh/theme-phono";
+import { wireless } from "@dsh/theme-wireless";
+import { pullman } from "@dsh/theme-pullman";
+import { velo } from "@dsh/theme-velo";
+import { mod } from "@dsh/theme-mod";
+import { matcha } from "@dsh/theme-matcha";
+import { absinthe } from "@dsh/theme-absinthe";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -769,6 +801,38 @@ import "@dsh/theme-hanafuda/theme.css";
 import "@dsh/theme-nacre/theme.css";
 import "@dsh/theme-tortoise/theme.css";
 import "@dsh/theme-hourglass/theme.css";
+import "@dsh/theme-raku/theme.css";
+import "@dsh/theme-willow/theme.css";
+import "@dsh/theme-popup/theme.css";
+import "@dsh/theme-perler/theme.css";
+import "@dsh/theme-shibori/theme.css";
+import "@dsh/theme-suzani/theme.css";
+import "@dsh/theme-mola/theme.css";
+import "@dsh/theme-tapa/theme.css";
+import "@dsh/theme-pysanky/theme.css";
+import "@dsh/theme-rosemaling/theme.css";
+import "@dsh/theme-houndstooth/theme.css";
+import "@dsh/theme-tweed/theme.css";
+import "@dsh/theme-drivein/theme.css";
+import "@dsh/theme-bodega/theme.css";
+import "@dsh/theme-lighthouse/theme.css";
+import "@dsh/theme-pump/theme.css";
+import "@dsh/theme-rink/theme.css";
+import "@dsh/theme-putt/theme.css";
+import "@dsh/theme-carousel/theme.css";
+import "@dsh/theme-florist/theme.css";
+import "@dsh/theme-celadon/theme.css";
+import "@dsh/theme-diesel/theme.css";
+import "@dsh/theme-shaker/theme.css";
+import "@dsh/theme-craftsman/theme.css";
+import "@dsh/theme-keycap/theme.css";
+import "@dsh/theme-phono/theme.css";
+import "@dsh/theme-wireless/theme.css";
+import "@dsh/theme-pullman/theme.css";
+import "@dsh/theme-velo/theme.css";
+import "@dsh/theme-mod/theme.css";
+import "@dsh/theme-matcha/theme.css";
+import "@dsh/theme-absinthe/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -1156,6 +1220,38 @@ export const THEMES: ThemeDefinition[] = [
   nacre,
   tortoise,
   hourglass,
+  raku,
+  willow,
+  popup,
+  perler,
+  shibori,
+  suzani,
+  mola,
+  tapa,
+  pysanky,
+  rosemaling,
+  houndstooth,
+  tweed,
+  drivein,
+  bodega,
+  lighthouse,
+  pump,
+  rink,
+  putt,
+  carousel,
+  florist,
+  celadon,
+  diesel,
+  shaker,
+  craftsman,
+  keycap,
+  phono,
+  wireless,
+  pullman,
+  velo,
+  mod,
+  matcha,
+  absinthe,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

@@ -1,0 +1,9 @@
+/* Pysanky personality: wax-resist eggs: dyed bands, wheat sprigs, eternity lines, tiny dots. */
+
+[data-ds-theme="pysanky"] .ds-card[data-variant="elevated"] { border-radius: 28px; border: 3px solid #21130e; box-shadow: inset 0 0 0 2px #fffaf1, inset 0 0 0 5px #c88a10, 0 12px 24px -14px rgba(33, 19, 14, 0.4); }
+[data-ds-theme="pysanky"] .ds-card[data-variant="filled"] { background: linear-gradient(0deg, transparent 0 16px, #fffaf1 16px 18px, transparent 18px) 0 100% / 100% 34px no-repeat, linear-gradient(135deg, transparent 40%, rgba(200, 138, 16, 0.6) 40% 60%, transparent 60%) 0 100% / 16px 16px repeat-x, #7e1a1a; color: #fff6e6; }
+[data-ds-theme="pysanky"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="pysanky"] .ds-avatar { border-radius: 50% 50% 50% 50% / 58% 58% 42% 42%; background: linear-gradient(transparent 44%, #fffaf1 44% 47%, #c88a10 47% 53%, #fffaf1 53% 56%, transparent 56%), radial-gradient(circle, #fffaf1 1.2px, transparent 1.6px) 0 0 / 6px 6px, #21130e; color: #fff; text-shadow: 0 0 2px #000, 0 0 4px #000; font-weight: 700; }
+[data-ds-theme="pysanky"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 2px var(--_bg), inset 0 0 0 3px rgba(255, 250, 241, 0.75), inset 0 8px 10px -6px rgba(255, 255, 255, 0.3); }
+[data-ds-theme="pysanky"] .ds-divider { border: 0; height: 12px; background: radial-gradient(circle at 50% 100%, transparent 5px, var(--ds-color-primary) 5px 6.5px, transparent 7px) 0 0 / 16px 12px repeat-x, radial-gradient(circle at 50% 0, transparent 5px, var(--ds-color-accent) 5px 6.5px, transparent 7px) 8px 0 / 16px 12px repeat-x; }
+[data-ds-theme="pysanky"] .ds-badge { clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 50%, calc(100% - 8px) 100%, 8px 100%, 0 50%); padding-inline: 12px; border-radius: 0; }

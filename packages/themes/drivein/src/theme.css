@@ -1,0 +1,9 @@
+/* Drive-In personality: drive-in movies: big screens under stars, window speakers, intermission ads. */
+
+[data-ds-theme="drivein"] { background: radial-gradient(circle, rgba(255, 255, 255, 0.5) 0.8px, transparent 1.2px) 0 0 / 70px 50px, radial-gradient(circle, rgba(255, 255, 255, 0.35) 0.6px, transparent 1px) 30px 20px / 90px 70px, linear-gradient(180deg, #0a0e24, #1c1a40 70%, #3a2440); background-attachment: fixed; }
+[data-ds-theme="drivein"] .ds-card[data-variant="elevated"] { border: 8px solid #05070f; box-shadow: 0 0 0 1px #2a2f55, 0 0 40px rgba(255, 233, 176, 0.18), 0 20px 0 -8px #05070f; }
+[data-ds-theme="drivein"] .ds-card[data-variant="filled"] { background: linear-gradient(160deg, rgba(255, 179, 71, 0.3), rgba(255, 106, 138, 0.25) 60%, transparent), var(--ds-color-surface-alt); border: 2px solid rgba(255, 179, 71, 0.5); }
+[data-ds-theme="drivein"] .ds-avatar { border-radius: 8px; background: repeating-linear-gradient(0deg, #2a2f55 0 2px, #8a8fae 2px 3px), #2a2f55; color: #f6f2e6; box-shadow: 0 0 0 3px #50567e, 0 4px 0 #05070f; text-shadow: 0 1px 2px #000; }
+[data-ds-theme="drivein"] .ds-button[data-variant="solid"] { box-shadow: 0 0 0 2px color-mix(in srgb, var(--_bg) 50%, #fff), 0 0 16px color-mix(in srgb, var(--_bg) 60%, transparent); }
+[data-ds-theme="drivein"] .ds-badge { border-radius: 3px; border: 1px dashed currentColor; }
+[data-ds-theme="drivein"] .ds-divider { border: 0; height: 12px; background: linear-gradient(90deg, rgba(246, 242, 230, 0.6) 2px, transparent 2px) 0 0 / 44px 12px, linear-gradient(rgba(246, 242, 230, 0.3), rgba(246, 242, 230, 0.3)) 0 100% / 100% 1px no-repeat; }
