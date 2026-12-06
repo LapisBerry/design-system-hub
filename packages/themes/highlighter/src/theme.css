@@ -1,0 +1,9 @@
+/* Highlighter personality: study notes: fluorescent highlighter swipes, ruled margins, sticky tabs. */
+
+[data-ds-theme="highlighter"] { background: linear-gradient(90deg, transparent 0 46px, rgba(220, 70, 70, 0.35) 46px 47px, transparent 47px), var(--ds-color-bg); }
+[data-ds-theme="highlighter"] .ds-card[data-variant="elevated"] { border-top: 10px solid #ff7ab8; }
+[data-ds-theme="highlighter"] .ds-card[data-variant="filled"] { background: linear-gradient(176deg, transparent 0 18%, rgba(245, 230, 36, 0.55) 18% 46%, transparent 46%), var(--ds-color-surface); }
+[data-ds-theme="highlighter"] .ds-avatar { border-radius: 40% 40% 50% 50%; background: linear-gradient(180deg, #2234a8 0 30%, #f5e624 30%); color: #141a3a; font-weight: 700; }
+[data-ds-theme="highlighter"] .ds-button[data-variant="solid"] { border-radius: 3px 8px 4px 9px; transform: skewX(-4deg); }
+[data-ds-theme="highlighter"] .ds-badge { border-radius: 0 6px 6px 0; border-left: 4px solid #39d353; }
+[data-ds-theme="highlighter"] .ds-divider { border: 0; height: 8px; border-radius: 4px; background: linear-gradient(90deg, rgba(245, 230, 36, 0.8), rgba(255, 122, 184, 0.7)); width: 40%; }

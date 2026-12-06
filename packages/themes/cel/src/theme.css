@@ -1,0 +1,13 @@
+/* Cel personality: hand-inked animation cels: peg holes, registration bars, painted fills. */
+
+[data-ds-theme="cel"] { background: linear-gradient(rgba(42, 138, 224, 0.07) 1px, transparent 1px) 0 0 / 40px 40px, linear-gradient(90deg, rgba(42, 138, 224, 0.07) 1px, transparent 1px) 0 0 / 40px 40px, var(--ds-color-bg); }
+[data-ds-theme="cel"] .ds-card[data-variant="elevated"] { border: 2px solid #101014; padding-top: calc(var(--ds-space-5) + 12px); background: radial-gradient(ellipse 9px 5px at 50% 50%, var(--ds-color-bg) 0 90%, transparent 100%) 50% 8px / 40px 10px no-repeat, radial-gradient(circle, var(--ds-color-bg) 0 4px, transparent 4.5px) calc(50% - 50px) 8px / 10px 10px no-repeat, radial-gradient(circle, var(--ds-color-bg) 0 4px, transparent 4.5px) calc(50% + 50px) 8px / 10px 10px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="cel"] .ds-card[data-variant="filled"] { border: 3px solid #101014; background: #ffd23a; color: #101014; }
+[data-ds-theme="cel"] .ds-card[data-variant="filled"] * { color: #101014; }
+[data-ds-theme="cel"] .ds-avatar { border: 2px solid #101014; background: radial-gradient(circle at 35% 40%, #101014 0 2px, transparent 2.5px), radial-gradient(circle at 65% 40%, #101014 0 2px, transparent 2.5px), #ffd8b8; color: #101014; font-weight: 700; }
+[data-ds-theme="cel"] .ds-divider { border: 0; height: 10px; background: linear-gradient(90deg, #101014 0 30px, transparent 30px calc(100% - 30px), #101014 calc(100% - 30px)) 0 50% / 100% 4px no-repeat, radial-gradient(circle, transparent 0 3px, #101014 3px 4.5px, transparent 5px) 50% 50% / 12px 10px no-repeat; }
+[data-ds-theme="cel"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { border-color: #8a90a0; }
+[data-ds-theme="cel"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { border-color: #8a90a0; background: #3a2e10; color: #fff2c8; }
+[data-ds-theme="cel"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #fff2c8; }
+[data-ds-theme="cel"][data-ds-mode="dark"] .ds-divider { background: linear-gradient(90deg, #8a90a0 0 30px, transparent 30px calc(100% - 30px), #8a90a0 calc(100% - 30px)) 0 50% / 100% 4px no-repeat; }
+[data-ds-theme="cel"][data-ds-mode="dark"] { background: linear-gradient(rgba(122, 196, 255, 0.05) 1px, transparent 1px) 0 0 / 40px 40px, linear-gradient(90deg, rgba(122, 196, 255, 0.05) 1px, transparent 1px) 0 0 / 40px 40px, var(--ds-color-bg); }

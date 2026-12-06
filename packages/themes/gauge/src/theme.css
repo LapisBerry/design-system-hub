@@ -1,0 +1,8 @@
+/* Gauge personality: analogue instrument panels: dial faces, needles, bezels, redlines. */
+
+[data-ds-theme="gauge"] .ds-card[data-variant="elevated"] { background: repeating-conic-gradient(from 270deg at calc(100% - 4px) calc(100% - 4px), rgba(238, 240, 240, 0.5) 0 1deg, transparent 1deg 9deg) calc(100% - 0px) calc(100% - 0px) / 70px 70px no-repeat, var(--ds-color-surface); box-shadow: inset 0 0 0 1px #3a3e42, 0 0 0 3px #22262a, 0 0 0 4px #4a5056; }
+[data-ds-theme="gauge"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, #2a2e32 0 70%, #ff4a3a 70%) 0 100% / 100% 6px no-repeat, linear-gradient(90deg, transparent 0 calc(62% - 1px), #ffb02a calc(62% - 1px) calc(62% + 1px), transparent calc(62% + 1px)) 0 100% / 100% 22px no-repeat, #1c1f22; }
+[data-ds-theme="gauge"] .ds-avatar { background: radial-gradient(circle, #ffb02a 0 3px, transparent 3.5px), repeating-conic-gradient(rgba(20, 20, 20, 0.5) 0 2deg, transparent 2deg 30deg), radial-gradient(circle, #f4f4ee 0 62%, #4a5056 64%); color: #fff; text-shadow: 0 0 2px #0c0d0e, 0 0 4px #0c0d0e; font-weight: 700; }
+[data-ds-theme="gauge"] .ds-button[data-variant="solid"] { box-shadow: 0 0 14px -2px color-mix(in srgb, var(--_bg) 70%, transparent), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
+[data-ds-theme="gauge"] .ds-badge { font-family: var(--ds-font-mono); letter-spacing: 0.1em; }
+[data-ds-theme="gauge"] .ds-divider { border: 0; height: 10px; background: linear-gradient(90deg, rgba(238, 240, 240, 0.4) 0 1px, transparent 1px) 0 4px / 8px 6px repeat-x, linear-gradient(90deg, rgba(238, 240, 240, 0.7) 0 2px, transparent 2px) 0 0 / 40px 10px repeat-x; }

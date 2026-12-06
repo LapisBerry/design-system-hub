@@ -1,0 +1,11 @@
+/* Slime personality: toy slime: glossy neon goo, drips, glitter and squish. */
+
+[data-ds-theme="slime"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 12px); background: radial-gradient(ellipse 8px 12px at 50% 0, #8ae01a 0 90%, transparent 100%) 6px 0 / 46px 14px repeat-x, linear-gradient(#8ae01a, #8ae01a) 0 0 / 100% 4px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="slime"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(255, 255, 255, 0.8) 0 1px, transparent 1.5px) 0 0 / 17px 13px, radial-gradient(ellipse at 25% 20%, rgba(255, 255, 255, 0.55), transparent 35%), linear-gradient(135deg, #b8f040, #4ad0a0); color: #1c1a2a; }
+[data-ds-theme="slime"] .ds-card[data-variant="filled"] * { color: #1c1a2a; }
+[data-ds-theme="slime"] .ds-avatar { border-radius: 46% 54% 42% 58% / 55% 45% 55% 45%; background: radial-gradient(circle at 30% 25%, rgba(255, 255, 255, 0.6), transparent 35%), #a050e0; color: #fff; text-shadow: 0 0 2px #2a0a4a, 0 0 4px #2a0a4a; font-weight: 700; }
+[data-ds-theme="slime"] .ds-button[data-variant="solid"] { background: radial-gradient(ellipse at 30% 0, rgba(255, 255, 255, 0.45), transparent 55%), var(--_bg); box-shadow: 0 6px 12px -6px color-mix(in srgb, var(--_bg) 70%, transparent); }
+[data-ds-theme="slime"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 6px 9px at 50% 0, var(--ds-color-accent) 0 90%, transparent 100%) 0 0 / 34px 10px repeat-x, linear-gradient(var(--ds-color-accent), var(--ds-color-accent)) 0 0 / 100% 3px no-repeat; }
+[data-ds-theme="slime"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { background: radial-gradient(ellipse 8px 12px at 50% 0, #b8f040 0 90%, transparent 100%) 6px 0 / 46px 14px repeat-x, linear-gradient(#b8f040, #b8f040) 0 0 / 100% 4px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="slime"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(255, 255, 255, 0.5) 0 1px, transparent 1.5px) 0 0 / 17px 13px, radial-gradient(ellipse at 25% 20%, rgba(255, 255, 255, 0.15), transparent 35%), linear-gradient(135deg, #3a1a5a, #1a3a3a); color: #f2f8e4; }
+[data-ds-theme="slime"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #f2f8e4; }

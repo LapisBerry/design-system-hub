@@ -1,0 +1,9 @@
+/* Aerobics personality: eighties aerobics: leotard gradients, leg-warmer stripes, sweatbands. */
+
+[data-ds-theme="aerobics"] { background: linear-gradient(160deg, rgba(255, 90, 200, 0.12), transparent 40%, rgba(90, 160, 255, 0.12)), var(--ds-color-bg); }
+[data-ds-theme="aerobics"] .ds-card[data-variant="elevated"] { border-top: 0; background: linear-gradient(180deg, #ff4ab8 0 4px, #ffe23a 4px 8px, #2a5af0 8px 12px, transparent 12px), var(--ds-color-surface); padding-top: calc(var(--ds-space-5) + 8px); }
+[data-ds-theme="aerobics"] .ds-card[data-variant="filled"] { background: linear-gradient(120deg, #ff4ab8, #8a3af0 55%, #2a5af0); color: #fffbff; }
+[data-ds-theme="aerobics"] .ds-card[data-variant="filled"] * { color: #fffbff; }
+[data-ds-theme="aerobics"] .ds-avatar { background: repeating-linear-gradient(180deg, #ff4ab8 0 5px, #ffe23a 5px 10px, #2a5af0 10px 15px, #a8f03a 15px 20px); color: #fff; text-shadow: 0 0 2px #1c0e2a, 0 0 4px #1c0e2a; font-weight: 700; }
+[data-ds-theme="aerobics"] .ds-button[data-variant="solid"] { transform: skewX(-8deg); font-style: italic; }
+[data-ds-theme="aerobics"] .ds-divider { border: 0; height: 9px; background: repeating-linear-gradient(90deg, #ff4ab8 0 10px, #ffe23a 10px 20px, #2a5af0 20px 30px, #a8f03a 30px 40px); }

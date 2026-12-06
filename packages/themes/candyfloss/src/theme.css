@@ -1,0 +1,9 @@
+/* Candyfloss personality: fairground candyfloss: spun sugar clouds, paper cones, pastel puffs. */
+
+[data-ds-theme="candyfloss"] { background: radial-gradient(circle at 15% 20%, rgba(255, 180, 230, 0.35), transparent 22%), radial-gradient(circle at 85% 60%, rgba(150, 200, 255, 0.3), transparent 25%), var(--ds-color-bg); }
+[data-ds-theme="candyfloss"] .ds-card[data-variant="elevated"] { box-shadow: 0 0 0 6px rgba(255, 200, 236, 0.5), 0 0 24px 8px rgba(255, 200, 236, 0.45); }
+[data-ds-theme="candyfloss"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 30% 40%, #ffd0ec, transparent 60%), radial-gradient(circle at 75% 60%, #cde4ff, transparent 60%), #f4e4fb; }
+[data-ds-theme="candyfloss"] .ds-avatar { background: radial-gradient(circle at 35% 35%, #f4a0d8, #c0469a 70%); box-shadow: 0 0 0 3px #fff, 0 0 10px #f4a8dc; color: #fff; text-shadow: 0 0 2px #4a1040, 0 0 4px #4a1040; font-weight: 700; }
+[data-ds-theme="candyfloss"] .ds-button[data-variant="solid"] { box-shadow: 0 6px 14px -6px color-mix(in srgb, var(--_bg) 70%, transparent), inset 0 2px 0 rgba(255, 255, 255, 0.4); }
+[data-ds-theme="candyfloss"] .ds-badge { border: 1px dashed currentColor; }
+[data-ds-theme="candyfloss"] .ds-divider { border: 0; height: 6px; border-radius: 6px; background: linear-gradient(90deg, transparent, #f4a8dc, #a8d0f8, transparent); filter: blur(1px); }

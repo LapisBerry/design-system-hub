@@ -1,0 +1,12 @@
+/* Charcoal personality: charcoal life drawing: smudged tone, kneaded highlights, toothy paper. */
+
+[data-ds-theme="charcoal"] { background: repeating-linear-gradient(0deg, transparent 0 3px, rgba(26, 24, 22, 0.04) 3px 4px), var(--ds-color-bg); }
+[data-ds-theme="charcoal"] .ds-card[data-variant="elevated"] { box-shadow: 6px 8px 18px -4px rgba(26, 24, 22, 0.35), -2px -2px 10px -6px rgba(26, 24, 22, 0.25); }
+[data-ds-theme="charcoal"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse at 30% 30%, rgba(255, 255, 255, 0.5), transparent 40%), radial-gradient(ellipse at 70% 70%, rgba(26, 24, 22, 0.32), transparent 60%), #c8c2b8; }
+[data-ds-theme="charcoal"] .ds-avatar { background: linear-gradient(135deg, #3a3634, #141210); box-shadow: 0 0 6px rgba(20, 18, 16, 0.6); color: #faf8f2; font-weight: 700; }
+[data-ds-theme="charcoal"] .ds-button[data-variant="solid"] { box-shadow: 0 0 0 1px rgba(26, 24, 22, 0.3), 0 0 6px rgba(26, 24, 22, 0.35); }
+[data-ds-theme="charcoal"] .ds-divider { border: 0; height: 4px; border-radius: 4px; background: linear-gradient(90deg, rgba(26, 24, 22, 0.1), rgba(26, 24, 22, 0.7) 30%, rgba(26, 24, 22, 0.5) 70%, transparent); transform: rotate(-0.6deg); }
+[data-ds-theme="charcoal"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse at 30% 30%, rgba(255, 255, 255, 0.1), transparent 40%), radial-gradient(ellipse at 70% 70%, rgba(0, 0, 0, 0.4), transparent 60%), #2e2c2a; }
+[data-ds-theme="charcoal"][data-ds-mode="dark"] .ds-divider { background: linear-gradient(90deg, rgba(236, 232, 224, 0.05), rgba(236, 232, 224, 0.5) 30%, rgba(236, 232, 224, 0.3) 70%, transparent); }
+[data-ds-theme="charcoal"][data-ds-mode="dark"] { background: repeating-linear-gradient(0deg, transparent 0 3px, rgba(255, 255, 255, 0.02) 3px 4px), var(--ds-color-bg); }
+[data-ds-theme="charcoal"][data-ds-mode="dark"] .ds-avatar { background: linear-gradient(135deg, #5a5654, #2a2826); color: #f4f0e8; }

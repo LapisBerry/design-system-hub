@@ -1,0 +1,12 @@
+/* Anodize personality: anodised aluminium: carabiner colours, brushed metal, machined edges. */
+
+[data-ds-theme="anodize"] { background: repeating-linear-gradient(0deg, transparent 0 1px, rgba(255, 255, 255, 0.35) 1px 2px, transparent 2px 3px), var(--ds-color-bg); }
+[data-ds-theme="anodize"] .ds-card[data-variant="elevated"] { box-shadow: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(0, 0, 0, 0.12), 0 0 0 1px #b8bcc4, 0 6px 14px -8px rgba(20, 22, 28, 0.35); }
+[data-ds-theme="anodize"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(0deg, transparent 0 1px, rgba(255, 255, 255, 0.1) 1px 2px), linear-gradient(135deg, #6a3ac0, #2a9aa8); color: #f6f7f9; }
+[data-ds-theme="anodize"] .ds-card[data-variant="filled"] * { color: #f6f7f9; }
+[data-ds-theme="anodize"] .ds-avatar { background: linear-gradient(135deg, rgba(255, 255, 255, 0.4), transparent 50%), conic-gradient(#5a2aa8 0 120deg, #1a9aa0 120deg 240deg, #ff7a1a 240deg); color: #fff; text-shadow: 0 0 2px #14161c, 0 0 4px #14161c; font-weight: 700; }
+[data-ds-theme="anodize"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.3), transparent 50%, rgba(0, 0, 0, 0.1)), var(--_bg); }
+[data-ds-theme="anodize"] .ds-divider { border: 0; height: 4px; background: linear-gradient(180deg, rgba(0, 0, 0, 0.25), rgba(255, 255, 255, 0.8)); }
+[data-ds-theme="anodize"][data-ds-mode="dark"] { background: repeating-linear-gradient(0deg, transparent 0 1px, rgba(255, 255, 255, 0.03) 1px 2px, transparent 2px 3px), var(--ds-color-bg); }
+[data-ds-theme="anodize"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12), 0 0 0 1px #2c3038; }
+[data-ds-theme="anodize"][data-ds-mode="dark"] .ds-divider { background: linear-gradient(180deg, rgba(0, 0, 0, 0.6), rgba(255, 255, 255, 0.12)); }

@@ -447,6 +447,38 @@ import { alpine } from "@dsh/theme-alpine";
 import { cuneiform } from "@dsh/theme-cuneiform";
 import { mesa } from "@dsh/theme-mesa";
 import { promenade } from "@dsh/theme-promenade";
+import { highlighter } from "@dsh/theme-highlighter";
+import { birthday } from "@dsh/theme-birthday";
+import { lichen } from "@dsh/theme-lichen";
+import { sunflower } from "@dsh/theme-sunflower";
+import { flamingo } from "@dsh/theme-flamingo";
+import { timber } from "@dsh/theme-timber";
+import { candyfloss } from "@dsh/theme-candyfloss";
+import { allsorts } from "@dsh/theme-allsorts";
+import { hotsauce } from "@dsh/theme-hotsauce";
+import { biscuit } from "@dsh/theme-biscuit";
+import { court } from "@dsh/theme-court";
+import { gridiron } from "@dsh/theme-gridiron";
+import { pingpong } from "@dsh/theme-pingpong";
+import { musicbox } from "@dsh/theme-musicbox";
+import { pinata } from "@dsh/theme-pinata";
+import { tapestry } from "@dsh/theme-tapestry";
+import { aerobics } from "@dsh/theme-aerobics";
+import { barnstorm } from "@dsh/theme-barnstorm";
+import { cel } from "@dsh/theme-cel";
+import { charcoal } from "@dsh/theme-charcoal";
+import { savon } from "@dsh/theme-savon";
+import { gauge } from "@dsh/theme-gauge";
+import { regalia } from "@dsh/theme-regalia";
+import { dollhouse } from "@dsh/theme-dollhouse";
+import { lifeguard } from "@dsh/theme-lifeguard";
+import { anodize } from "@dsh/theme-anodize";
+import { resin } from "@dsh/theme-resin";
+import { orrery } from "@dsh/theme-orrery";
+import { marigold } from "@dsh/theme-marigold";
+import { prairie } from "@dsh/theme-prairie";
+import { slime } from "@dsh/theme-slime";
+import { boombox } from "@dsh/theme-boombox";
 
 import "@dsh/core/styles.css";
 import "@dsh/theme-folio/theme.css";
@@ -897,6 +929,38 @@ import "@dsh/theme-alpine/theme.css";
 import "@dsh/theme-cuneiform/theme.css";
 import "@dsh/theme-mesa/theme.css";
 import "@dsh/theme-promenade/theme.css";
+import "@dsh/theme-highlighter/theme.css";
+import "@dsh/theme-birthday/theme.css";
+import "@dsh/theme-lichen/theme.css";
+import "@dsh/theme-sunflower/theme.css";
+import "@dsh/theme-flamingo/theme.css";
+import "@dsh/theme-timber/theme.css";
+import "@dsh/theme-candyfloss/theme.css";
+import "@dsh/theme-allsorts/theme.css";
+import "@dsh/theme-hotsauce/theme.css";
+import "@dsh/theme-biscuit/theme.css";
+import "@dsh/theme-court/theme.css";
+import "@dsh/theme-gridiron/theme.css";
+import "@dsh/theme-pingpong/theme.css";
+import "@dsh/theme-musicbox/theme.css";
+import "@dsh/theme-pinata/theme.css";
+import "@dsh/theme-tapestry/theme.css";
+import "@dsh/theme-aerobics/theme.css";
+import "@dsh/theme-barnstorm/theme.css";
+import "@dsh/theme-cel/theme.css";
+import "@dsh/theme-charcoal/theme.css";
+import "@dsh/theme-savon/theme.css";
+import "@dsh/theme-gauge/theme.css";
+import "@dsh/theme-regalia/theme.css";
+import "@dsh/theme-dollhouse/theme.css";
+import "@dsh/theme-lifeguard/theme.css";
+import "@dsh/theme-anodize/theme.css";
+import "@dsh/theme-resin/theme.css";
+import "@dsh/theme-orrery/theme.css";
+import "@dsh/theme-marigold/theme.css";
+import "@dsh/theme-prairie/theme.css";
+import "@dsh/theme-slime/theme.css";
+import "@dsh/theme-boombox/theme.css";
 
 /** Every design system in the hub. Add a new theme package here to show it in the showcase. */
 export const THEMES: ThemeDefinition[] = [
@@ -1348,6 +1412,38 @@ export const THEMES: ThemeDefinition[] = [
   cuneiform,
   mesa,
   promenade,
+  highlighter,
+  birthday,
+  lichen,
+  sunflower,
+  flamingo,
+  timber,
+  candyfloss,
+  allsorts,
+  hotsauce,
+  biscuit,
+  court,
+  gridiron,
+  pingpong,
+  musicbox,
+  pinata,
+  tapestry,
+  aerobics,
+  barnstorm,
+  cel,
+  charcoal,
+  savon,
+  gauge,
+  regalia,
+  dollhouse,
+  lifeguard,
+  anodize,
+  resin,
+  orrery,
+  marigold,
+  prairie,
+  slime,
+  boombox,
 ];
 
 export const themeById = (id: string) => THEMES.find((t) => t.meta.id === id);

@@ -1,0 +1,10 @@
+/* Hot Sauce personality: hot sauce bottles: chilli labels, heat-scale peppers, wax-dipped caps. */
+
+[data-ds-theme="hotsauce"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 10px); background: radial-gradient(circle at 50% 0, #b81e0e 0 8px, transparent 9px) 0 0 / 16px 12px repeat-x, linear-gradient(#b81e0e, #b81e0e) 0 0 / 100% 5px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="hotsauce"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(255, 220, 120, 0.7) 0 1.5px, transparent 2px) 0 0 / 23px 19px, linear-gradient(135deg, #e8461a, #b81e0e); color: #fffaf4; }
+[data-ds-theme="hotsauce"] .ds-card[data-variant="filled"] * { color: #fffaf4; }
+[data-ds-theme="hotsauce"] .ds-avatar { border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: radial-gradient(circle at 35% 30%, #ff8a5a, #c41e0e 70%); box-shadow: 0 -4px 0 -1px #2f8a2a; color: #fff; text-shadow: 0 0 2px #4a0a04, 0 0 4px #4a0a04; font-weight: 700; }
+[data-ds-theme="hotsauce"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.3), transparent 50%), var(--_bg); }
+[data-ds-theme="hotsauce"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 7px 3px at 50% 50%, #c41e0e 0 90%, transparent 100%) 0 0 / 22px 10px repeat-x, radial-gradient(circle, #2f8a2a 0 2px, transparent 2.5px) 3px 1px / 22px 10px repeat-x; }
+[data-ds-theme="hotsauce"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at 50% 0, #ff7a4a 0 8px, transparent 9px) 0 0 / 16px 12px repeat-x, linear-gradient(#ff7a4a, #ff7a4a) 0 0 / 100% 5px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="hotsauce"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(255, 220, 120, 0.4) 0 1.5px, transparent 2px) 0 0 / 23px 19px, linear-gradient(135deg, #6a1a0a, #3a0e08); }

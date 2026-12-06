@@ -1,0 +1,8 @@
+/* Lifeguard personality: lifeguard towers: red and yellow flags, rescue buoys, sun-bleached planks. */
+
+[data-ds-theme="lifeguard"] .ds-card[data-variant="elevated"] { border-left: 0; background: linear-gradient(180deg, #c8160e 0 50%, #f0c400 50%) 0 0 / 8px 100% no-repeat, repeating-linear-gradient(180deg, transparent 0 30px, rgba(28, 22, 14, 0.06) 30px 31px), var(--ds-color-surface); padding-left: calc(var(--ds-space-5) + 8px); }
+[data-ds-theme="lifeguard"] .ds-card[data-variant="filled"] { background: linear-gradient(#fff, #fff) calc(100% - 22px) calc(100% - 14px) / 8px 26px no-repeat, linear-gradient(#fff, #fff) calc(100% - 13px) calc(100% - 23px) / 26px 8px no-repeat, #c8160e; color: #fffaf0; }
+[data-ds-theme="lifeguard"] .ds-card[data-variant="filled"] * { color: #fffaf0; }
+[data-ds-theme="lifeguard"] .ds-avatar { background: radial-gradient(circle, var(--ds-color-surface) 0 32%, transparent 34%), conic-gradient(#c8160e 0 45deg, #fff 45deg 90deg, #c8160e 90deg 135deg, #fff 135deg 180deg, #c8160e 180deg 225deg, #fff 225deg 270deg, #c8160e 270deg 315deg, #fff 315deg); color: #fff; text-shadow: 0 0 2px #1c160e, 0 0 4px #1c160e; font-weight: 700; }
+[data-ds-theme="lifeguard"] .ds-divider { border: 0; height: 12px; background: linear-gradient(180deg, #c8160e 0 50%, #f0c400 50%) 0 0 / 20px 12px no-repeat, linear-gradient(180deg, #c8160e 0 50%, #f0c400 50%) 100% 0 / 20px 12px no-repeat, linear-gradient(transparent 5px, var(--ds-color-border) 5px 7px, transparent 7px); }
+[data-ds-theme="lifeguard"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: linear-gradient(#fff, #fff) calc(100% - 22px) calc(100% - 14px) / 8px 26px no-repeat, linear-gradient(#fff, #fff) calc(100% - 13px) calc(100% - 23px) / 26px 8px no-repeat, #8a140c; }

@@ -451,6 +451,38 @@ import { alpine } from "@dsh/theme-alpine";
 import { cuneiform } from "@dsh/theme-cuneiform";
 import { mesa } from "@dsh/theme-mesa";
 import { promenade } from "@dsh/theme-promenade";
+import { highlighter } from "@dsh/theme-highlighter";
+import { birthday } from "@dsh/theme-birthday";
+import { lichen } from "@dsh/theme-lichen";
+import { sunflower } from "@dsh/theme-sunflower";
+import { flamingo } from "@dsh/theme-flamingo";
+import { timber } from "@dsh/theme-timber";
+import { candyfloss } from "@dsh/theme-candyfloss";
+import { allsorts } from "@dsh/theme-allsorts";
+import { hotsauce } from "@dsh/theme-hotsauce";
+import { biscuit } from "@dsh/theme-biscuit";
+import { court } from "@dsh/theme-court";
+import { gridiron } from "@dsh/theme-gridiron";
+import { pingpong } from "@dsh/theme-pingpong";
+import { musicbox } from "@dsh/theme-musicbox";
+import { pinata } from "@dsh/theme-pinata";
+import { tapestry } from "@dsh/theme-tapestry";
+import { aerobics } from "@dsh/theme-aerobics";
+import { barnstorm } from "@dsh/theme-barnstorm";
+import { cel } from "@dsh/theme-cel";
+import { charcoal } from "@dsh/theme-charcoal";
+import { savon } from "@dsh/theme-savon";
+import { gauge } from "@dsh/theme-gauge";
+import { regalia } from "@dsh/theme-regalia";
+import { dollhouse } from "@dsh/theme-dollhouse";
+import { lifeguard } from "@dsh/theme-lifeguard";
+import { anodize } from "@dsh/theme-anodize";
+import { resin } from "@dsh/theme-resin";
+import { orrery } from "@dsh/theme-orrery";
+import { marigold } from "@dsh/theme-marigold";
+import { prairie } from "@dsh/theme-prairie";
+import { slime } from "@dsh/theme-slime";
+import { boombox } from "@dsh/theme-boombox";
 
 const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, konstrukt, sorbet, noir, blueprint, riso, dial,
   kumo, arcade, clarity, pow, origami, aurora, sketch, deco, graphite, harbor, puff, cyber,
@@ -496,6 +528,9 @@ const themes: ThemeDefinition[] = [folio, grit, mist, phosphor, terra, grid, kon
   cereal, sardine, parfum, nib, backgammon, marbles, foliage, boardwalk, jungle, bayou, eclipse, nebula,
   helix, snare, accordion, steelpan, gamelan, storybook, legalpad, globe, vfd, led, microfiche, anaglyph,
   blockprint, alebrije, ankara, ndebele, alpine, cuneiform, mesa, promenade,
+  highlighter, birthday, lichen, sunflower, flamingo, timber, candyfloss, allsorts, hotsauce, biscuit, court, gridiron,
+  pingpong, musicbox, pinata, tapestry, aerobics, barnstorm, cel, charcoal, savon, gauge, regalia, dollhouse,
+  lifeguard, anodize, resin, orrery, marigold, prairie, slime, boombox,
 ];
 let failures = 0;
 

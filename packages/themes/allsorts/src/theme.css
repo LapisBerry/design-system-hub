@@ -1,0 +1,7 @@
+/* Allsorts personality: liquorice allsorts: layered sweet stacks, coconut wheels, aniseed black. */
+
+[data-ds-theme="allsorts"] .ds-card[data-variant="elevated"] { border: 2px solid #141010; border-left: 0; background: linear-gradient(90deg, #ff8fb8 0 8px, #141010 8px 14px, #ffd84a 14px 22px, #141010 22px 28px, transparent 28px), var(--ds-color-surface); padding-left: calc(var(--ds-space-5) + 24px); }
+[data-ds-theme="allsorts"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, transparent 0 78%, #141010 78% 85%, #ffd84a 85% 92%, #141010 92%), #ffe3ee; }
+[data-ds-theme="allsorts"] .ds-avatar { background: radial-gradient(circle, #141010 0 32%, #ff9a3a 34% 42%, #fffaf0 44%); border: 2px solid #ff9a3a; color: #fff; text-shadow: 0 0 2px #141010, 0 0 4px #141010; font-weight: 700; }
+[data-ds-theme="allsorts"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.25), transparent 50%), var(--_bg); }
+[data-ds-theme="allsorts"] .ds-divider { border: 0; height: 12px; background: linear-gradient(180deg, #ff8fb8 0 33%, #141010 33% 66%, #ffd84a 66%); }

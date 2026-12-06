@@ -1,0 +1,9 @@
+/* Sunflower personality: sunflower fields: spiral seed heads, golden petals, tall green stems. */
+
+[data-ds-theme="sunflower"] { background: linear-gradient(180deg, #fff0bc, var(--ds-color-bg) 40%); }
+[data-ds-theme="sunflower"] .ds-card[data-variant="elevated"]::after { content: ''; position: absolute; top: -18px; right: -18px; width: 46px; height: 46px; border-radius: 50%; background: radial-gradient(circle, #5a3a10 0 40%, transparent 41%), repeating-conic-gradient(#f2b818 0 15deg, #ffd458 15deg 30deg); pointer-events: none; }
+[data-ds-theme="sunflower"] .ds-card[data-variant="elevated"] { position: relative; overflow: hidden; background: var(--ds-color-surface); }
+[data-ds-theme="sunflower"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(60, 36, 8, 0.28) 0 3px, transparent 3.5px) 0 0 / 12px 12px, radial-gradient(circle, rgba(60, 36, 8, 0.2) 0 3px, transparent 3.5px) 6px 6px / 12px 12px, #7a4e1a; color: #fffdf2; }
+[data-ds-theme="sunflower"] .ds-card[data-variant="filled"] * { color: #fffdf2; }
+[data-ds-theme="sunflower"] .ds-avatar { background: radial-gradient(circle, #5a3a10 0 34%, transparent 36%), repeating-conic-gradient(#f2b818 0 15deg, #ffd458 15deg 30deg); color: #fff; text-shadow: 0 0 2px #2a1e0a, 0 0 4px #2a1e0a; font-weight: 700; }
+[data-ds-theme="sunflower"] .ds-divider { border: 0; height: 12px; background: radial-gradient(circle, #5a3a10 0 2px, #f2b818 2.5px 5px, transparent 5.5px) 0 0 / 34px 12px repeat-x, linear-gradient(transparent 5px, #6a9a3a 5px 7px, transparent 7px); }

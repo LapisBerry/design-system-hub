@@ -1,0 +1,9 @@
+/* Barnstorm personality: barnstorming airshows: biplane wings, painted roundels, sky banners. */
+
+[data-ds-theme="barnstorm"] { background: radial-gradient(ellipse 80px 24px at 20% 18%, rgba(255, 255, 255, 0.9), transparent 70%), radial-gradient(ellipse 110px 30px at 78% 40%, rgba(255, 255, 255, 0.8), transparent 70%), linear-gradient(180deg, #cfe4f4, var(--ds-color-bg) 60%); }
+[data-ds-theme="barnstorm"] .ds-card[data-variant="elevated"] { background: repeating-linear-gradient(90deg, transparent 0 38px, rgba(20, 32, 46, 0.08) 38px 40px), var(--ds-color-surface); border-radius: 30px 30px var(--ds-radius-md) var(--ds-radius-md); }
+[data-ds-theme="barnstorm"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, transparent 0 calc(100% - 26px), #b0201a calc(100% - 26px)), #fff6dc; clip-path: polygon(0 0, 100% 0, calc(100% - 12px) 50%, 100% 100%, 0 100%); color: #14202e; }
+[data-ds-theme="barnstorm"] .ds-card[data-variant="filled"] * { color: #14202e; }
+[data-ds-theme="barnstorm"] .ds-avatar { background: radial-gradient(circle, #b0201a 0 28%, #fff 30% 55%, #2a4a8a 57%); color: #fff; text-shadow: 0 0 2px #14202e, 0 0 4px #14202e; font-weight: 700; }
+[data-ds-theme="barnstorm"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.3), transparent 50%), var(--_bg); }
+[data-ds-theme="barnstorm"] .ds-divider { border: 0; height: 8px; background: radial-gradient(circle, rgba(160, 170, 180, 0.8) 0 3px, transparent 3.5px) 0 0 / 14px 8px repeat-x; }

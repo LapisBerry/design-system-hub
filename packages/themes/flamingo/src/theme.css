@@ -1,0 +1,12 @@
+/* Flamingo personality: florida flamingo kitsch: pink plastic birds, palm fronds, motel pools. */
+
+[data-ds-theme="flamingo"] { background: radial-gradient(ellipse 40px 6px at 50% 50%, transparent 70%, rgba(26, 166, 160, 0.18) 72% 88%, transparent 90%) 0 0 / 90px 40px, var(--ds-color-bg); }
+[data-ds-theme="flamingo"] .ds-card[data-variant="elevated"] { border: 3px solid #ff92c0; box-shadow: inset 0 0 0 4px var(--ds-color-surface), inset 0 0 0 6px #ff92c0; }
+[data-ds-theme="flamingo"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(115deg, transparent 0 14px, rgba(40, 120, 70, 0.22) 14px 17px) 100% 0 / 45% 55% no-repeat, #ffd9e6; color: #2a1420; }
+[data-ds-theme="flamingo"] .ds-card[data-variant="filled"] * { color: #2a1420; }
+[data-ds-theme="flamingo"] .ds-avatar { background: radial-gradient(circle at 35% 30%, #ffd0e2, #e8508e 70%); color: #fff; text-shadow: 0 0 2px #6a1838, 0 0 4px #6a1838; font-weight: 700; }
+[data-ds-theme="flamingo"] .ds-button[data-variant="solid"] { box-shadow: 0 0 0 2px #fff, 0 3px 0 2px color-mix(in srgb, var(--_bg) 60%, #000); }
+[data-ds-theme="flamingo"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 8px 4px at 50% 50%, #ff92c0 0 90%, transparent 100%) 0 0 / 22px 10px repeat-x; }
+[data-ds-theme="flamingo"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(115deg, transparent 0 14px, rgba(92, 224, 212, 0.14) 14px 17px) 100% 0 / 45% 55% no-repeat, #3a1828; color: #fcecf2; }
+[data-ds-theme="flamingo"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #fcecf2; }
+[data-ds-theme="flamingo"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { box-shadow: inset 0 0 0 4px var(--ds-color-surface), inset 0 0 0 6px #ff92c0; }
