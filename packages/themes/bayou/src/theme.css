@@ -1,0 +1,8 @@
+/* Bayou personality: bayou at dusk: cypress knees, Spanish moss, fireflies, still black water. */
+
+[data-ds-theme="bayou"] { background: radial-gradient(circle, rgba(242, 200, 74, 0.7) 0 1.5px, transparent 2.5px) 0 0 / 130px 110px, radial-gradient(circle, rgba(242, 200, 74, 0.5) 0 1px, transparent 2px) 60px 40px / 170px 140px, linear-gradient(180deg, #102020, var(--ds-color-bg) 50%); }
+[data-ds-theme="bayou"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 14px); background: repeating-linear-gradient(90deg, rgba(160, 170, 150, 0.5) 0 2px, transparent 2px 7px, rgba(160, 170, 150, 0.35) 7px 8px, transparent 8px 13px) 0 0 / 100% 14px no-repeat, var(--ds-color-surface); -webkit-mask: linear-gradient(#000, #000); }
+[data-ds-theme="bayou"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(180deg, transparent 0 9px, rgba(242, 200, 74, 0.1) 9px 10px, transparent 10px 15px, rgba(94, 200, 176, 0.1) 15px 16px), linear-gradient(180deg, #1a2826, #0f1918); }
+[data-ds-theme="bayou"] .ds-avatar { border-radius: 30% 30% 45% 45%; background: radial-gradient(circle, #fff6c0 0 10%, #f2c84a 25%, rgba(242, 200, 74, 0.2) 70%), #1a2826; color: #0b1312; box-shadow: 0 0 14px rgba(242, 200, 74, 0.55), inset 0 0 0 2px rgba(236, 239, 226, 0.4); }
+[data-ds-theme="bayou"] .ds-button[data-variant="solid"] { box-shadow: 0 0 18px -2px color-mix(in srgb, var(--_bg) 70%, transparent); }
+[data-ds-theme="bayou"] .ds-divider { border: 0; height: 12px; background: conic-gradient(from -30deg at 50% 100%, #3a4a42 0 60deg, transparent 0) 0 0 / 26px 12px repeat-x; }

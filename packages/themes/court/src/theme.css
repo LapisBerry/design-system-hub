@@ -1,0 +1,12 @@
+/* Court personality: basketball courts: maple boards, painted key lines, orange leather. */
+
+[data-ds-theme="court"] { background: repeating-linear-gradient(90deg, transparent 0 46px, rgba(120, 70, 20, 0.12) 46px 47px), var(--ds-color-bg); }
+[data-ds-theme="court"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at 100% 100%, transparent 0 58px, rgba(28, 44, 106, 0.5) 58px 61px, transparent 61px), var(--ds-color-surface); }
+[data-ds-theme="court"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 50% 100%, transparent 0 34px, #fff 34px 37px, transparent 37px) 50% 100% / 140px 50px no-repeat, linear-gradient(#fff, #fff) 50% 100% / 140px 3px no-repeat, #e8661a; color: #141a2c; }
+[data-ds-theme="court"] .ds-card[data-variant="filled"] * { color: #141a2c; }
+[data-ds-theme="court"] .ds-avatar { background: linear-gradient(90deg, transparent 48%, #1a1010 48% 52%, transparent 52%), linear-gradient(0deg, transparent 48%, #1a1010 48% 52%, transparent 52%), radial-gradient(circle, rgba(0, 0, 0, 0.18) 0 1px, transparent 1.5px) 0 0 / 4px 4px, #e8661a; color: #fff; text-shadow: 0 0 2px #1a1010, 0 0 4px #1a1010; font-weight: 700; }
+[data-ds-theme="court"] .ds-divider { border: 0; height: 14px; background: radial-gradient(circle, transparent 0 5px, var(--ds-color-accent) 5px 7px, transparent 7px) 50% 0 / 14px 14px no-repeat, linear-gradient(transparent 6px, var(--ds-color-accent) 6px 8px, transparent 8px); }
+[data-ds-theme="court"][data-ds-mode="dark"] { background: repeating-linear-gradient(90deg, transparent 0 46px, rgba(255, 255, 255, 0.03) 46px 47px), var(--ds-color-bg); }
+[data-ds-theme="court"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at 100% 100%, transparent 0 58px, rgba(255, 154, 82, 0.4) 58px 61px, transparent 61px), var(--ds-color-surface); }
+[data-ds-theme="court"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 50% 100%, transparent 0 34px, rgba(255,255,255,0.7) 34px 37px, transparent 37px) 50% 100% / 140px 50px no-repeat, #8a3a10; color: #fff4ea; }
+[data-ds-theme="court"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #fff4ea; }

@@ -1,0 +1,9 @@
+/* Olive personality: olive groves: silvery leaves, stone presses, green-gold oil. */
+
+[data-ds-theme="olive"] .ds-card[data-variant="elevated"] { background: radial-gradient(ellipse 14px 5px at calc(100% - 30px) calc(100% - 16px), #9aa880 0 90%, transparent 100%), radial-gradient(ellipse 14px 5px at calc(100% - 18px) calc(100% - 30px), #8a9a70 0 90%, transparent 100%), radial-gradient(ellipse 14px 5px at calc(100% - 44px) calc(100% - 26px), #a8b490 0 90%, transparent 100%), var(--ds-color-surface); }
+[data-ds-theme="olive"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, transparent 0 66%, rgba(255, 255, 255, 0.4) 66% 68%, transparent 68%), linear-gradient(180deg, #f0f0e0 0 66%, #c8b84a 66%, #8a8a2a); color: #1e1e10; }
+[data-ds-theme="olive"] .ds-card[data-variant="filled"] * { color: #1e1e10; }
+[data-ds-theme="olive"] .ds-avatar { border-radius: 50% / 42%; background: radial-gradient(circle at 35% 30%, #8a9a4a, #3a4a1a 70%); color: #fff; text-shadow: 0 0 2px #1a2008, 0 0 4px #1a2008; font-weight: 700; }
+[data-ds-theme="olive"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 8px 3px at 50% 30%, #8a9a70 0 90%, transparent 100%) 0 0 / 24px 10px repeat-x, radial-gradient(ellipse 8px 3px at 50% 70%, #a8b490 0 90%, transparent 100%) 12px 0 / 24px 10px repeat-x; }
+[data-ds-theme="olive"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, #1e2014 0 66%, #6a6420 66%, #3a3a12); color: #f0eedd; }
+[data-ds-theme="olive"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #f0eedd; }

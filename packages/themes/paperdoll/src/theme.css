@@ -1,0 +1,7 @@
+/* Paper Doll personality: paper dolls: dotted cut lines, fold-over tabs, printed outfit sheets. */
+
+[data-ds-theme="paperdoll"] .ds-card[data-variant="elevated"] { outline: 2px dashed rgba(42, 28, 36, 0.35); outline-offset: 5px; }
+[data-ds-theme="paperdoll"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, rgba(176, 48, 90, 0.1) 50%, transparent 50%) 0 0 / 16px 16px, linear-gradient(rgba(176, 48, 90, 0.1) 50%, transparent 50%) 0 0 / 16px 16px, #fff6f8; }
+[data-ds-theme="paperdoll"] .ds-avatar { border: 3px solid #fff; box-shadow: 0 0 0 1px rgba(42, 28, 36, 0.3), 2px 3px 0 rgba(42, 28, 36, 0.12); background: #f8d8c4; color: #2a1c24; font-weight: 700; }
+[data-ds-theme="paperdoll"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.3), transparent 50%), var(--_bg); }
+[data-ds-theme="paperdoll"] .ds-divider { border: 0; height: 2px; background: linear-gradient(90deg, var(--ds-color-text) 0 4px, transparent 4px 9px) 0 0 / 9px 2px repeat-x; opacity: 0.5; }

@@ -1,0 +1,12 @@
+/* Birthday personality: birthday parties: frosted layer cake, candles, rainbow sprinkles. */
+
+[data-ds-theme="birthday"] { background: radial-gradient(ellipse 4px 1.5px, rgba(58, 142, 232, 0.55) 0 90%, transparent 100%) 0 0 / 48px 52px, radial-gradient(ellipse 1.5px 4px, rgba(255, 150, 40, 0.55) 0 90%, transparent 100%) 24px 20px / 56px 44px, radial-gradient(ellipse 4px 1.5px, rgba(230, 70, 140, 0.45) 0 90%, transparent 100%) 12px 34px / 62px 58px, var(--ds-color-bg); }
+[data-ds-theme="birthday"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 10px); background: radial-gradient(circle at 50% 0, #ffd0e0 0 9px, transparent 10px) 0 0 / 20px 12px repeat-x, var(--ds-color-surface); }
+[data-ds-theme="birthday"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, transparent 0 82%, #fff6e8 82% 88%, #e04a6a 88% 92%, #fff6e8 92%), #ffe9a8; color: #3a1a14; }
+[data-ds-theme="birthday"] .ds-card[data-variant="filled"] * { color: #3a1a14; }
+[data-ds-theme="birthday"] .ds-avatar { background: linear-gradient(180deg, #5aa4f0, #2a6ec8); color: #fff; text-shadow: 0 0 2px #14284a, 0 0 4px #14284a; font-weight: 700; box-shadow: 0 -5px 0 -2px #ffb020; }
+[data-ds-theme="birthday"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.35), transparent 55%), var(--_bg); }
+[data-ds-theme="birthday"] .ds-divider { border: 0; height: 12px; background: conic-gradient(from 150deg at 50% 0, #ff8ab8 0 60deg, transparent 0) 0 0 / 24px 12px repeat-x, conic-gradient(from 150deg at 50% 0, #3a8ee8 0 60deg, transparent 0) 12px 0 / 24px 12px repeat-x; }
+[data-ds-theme="birthday"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, transparent 0 82%, #4a2a20 82% 88%, #b0304a 88% 92%, #4a2a20 92%), #3a2a1a; color: #fbecef; }
+[data-ds-theme="birthday"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #fbecef; }
+[data-ds-theme="birthday"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at 50% 0, #6a2a40 0 9px, transparent 10px) 0 0 / 20px 12px repeat-x, var(--ds-color-surface); }

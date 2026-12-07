@@ -1,0 +1,9 @@
+/* Foliage personality: autumn leaves: maple reds, drifting leaf piles, wool scarves, crisp air. */
+
+[data-ds-theme="foliage"] .ds-card[data-variant="elevated"] { background: radial-gradient(ellipse 12px 8px at 22px 18px, #c84a1a 92%, transparent 100%), radial-gradient(ellipse 8px 12px at 30px 24px, #e09030 92%, transparent 100%), var(--ds-color-surface); padding-left: calc(var(--ds-space-5) + 12px); }
+[data-ds-theme="foliage"] .ds-card[data-variant="filled"] { background: linear-gradient(120deg, color-mix(in srgb, #6a8a3a 24%, var(--ds-color-surface)), color-mix(in srgb, #c84a1a 22%, var(--ds-color-surface)) 55%, color-mix(in srgb, #e0a030 28%, var(--ds-color-surface))); }
+[data-ds-theme="foliage"] .ds-avatar { border-radius: 50% 4px 50% 4px; background: linear-gradient(135deg, transparent 48%, rgba(42, 24, 14, 0.4) 48% 52%, transparent 52%), radial-gradient(circle at 30% 30%, #f0a040, #a8321a); color: #fff; text-shadow: 0 1px 2px #2a180e; }
+[data-ds-theme="foliage"] .ds-button[data-variant="solid"] { box-shadow: 0 4px 14px -4px color-mix(in srgb, var(--_bg) 70%, transparent); }
+[data-ds-theme="foliage"] .ds-badge { border-radius: 999px 999px 6px 6px; }
+[data-ds-theme="foliage"] .ds-progress__bar { background: linear-gradient(90deg, #5a8a3a, #e0a030 50%, #c0401a); }
+[data-ds-theme="foliage"] .ds-divider { border: 0; height: 12px; background: radial-gradient(ellipse 6px 4px, #c84a1a 90%, transparent) 0 30% / 40px 12px repeat-x, radial-gradient(ellipse 4px 6px, #e0a030 90%, transparent) 20px 70% / 40px 12px repeat-x; }

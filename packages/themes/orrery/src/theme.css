@@ -1,0 +1,8 @@
+/* Orrery personality: brass orreries: planetary arms, concentric orbits, engraved star dials. */
+
+[data-ds-theme="orrery"] { background: repeating-radial-gradient(circle at 85% 15%, transparent 0 79px, rgba(224, 184, 106, 0.07) 79px 80px), var(--ds-color-bg); }
+[data-ds-theme="orrery"] .ds-card[data-variant="elevated"] { background: repeating-radial-gradient(circle at 100% 0, transparent 0 17px, rgba(224, 184, 106, 0.35) 17px 18px) 100% 0 / 72px 72px no-repeat, var(--ds-color-surface); box-shadow: inset 0 0 0 1px rgba(224, 184, 106, 0.5); }
+[data-ds-theme="orrery"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 78% 70%, #5ac0a8 0 6px, transparent 6.5px), radial-gradient(circle at 92% 40%, #e06a4a 0 4px, transparent 4.5px), repeating-radial-gradient(circle at 70% 120%, transparent 0 28px, rgba(224, 184, 106, 0.35) 28px 29px), #172036; }
+[data-ds-theme="orrery"] .ds-avatar { background: radial-gradient(circle at 35% 30%, #a8e0d4, #2a8a78 70%); box-shadow: 0 0 0 2px #e0b86a, 0 0 10px rgba(224, 184, 106, 0.4); color: #fff; text-shadow: 0 0 2px #0b2a24, 0 0 4px #0b2a24; font-weight: 700; }
+[data-ds-theme="orrery"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, #fff0c0, var(--_bg) 50%, #a8843a); }
+[data-ds-theme="orrery"] .ds-divider { border: 0; height: 10px; background: linear-gradient(90deg, rgba(224, 184, 106, 0.5) 0 1px, transparent 1px) 0 5px / 6px 5px repeat-x, linear-gradient(90deg, rgba(224, 184, 106, 0.8) 0 1px, transparent 1px) 0 0 / 30px 10px repeat-x; }

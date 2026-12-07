@@ -1,0 +1,10 @@
+/* Biscuit personality: tea biscuits: stamped shortbread, docker holes, crinkled tin papers. */
+
+[data-ds-theme="biscuit"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle, rgba(140, 90, 40, 0.16) 0 2px, transparent 2.5px) 0 0 / 22px 22px, #f8e4bc; border: 2px dashed rgba(140, 90, 40, 0.4); }
+[data-ds-theme="biscuit"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, #c8843a 0 18%, #fff4dc 18% 30%, #c8843a 30%) 0 100% / 100% 18% no-repeat, #fff0d4; color: #2e1c0c; }
+[data-ds-theme="biscuit"] .ds-card[data-variant="filled"] * { color: #2e1c0c; }
+[data-ds-theme="biscuit"] .ds-avatar { background: radial-gradient(circle, rgba(110, 70, 30, 0.5) 0 1px, transparent 1.5px) 0 0 / 6px 7px, #d8a060; color: #fff; text-shadow: 0 0 2px #3a2410, 0 0 4px #3a2410; font-weight: 700; }
+[data-ds-theme="biscuit"] .ds-divider { border: 0; height: 6px; background: radial-gradient(circle, var(--ds-color-accent) 0 2.5px, transparent 3px) 0 0 / 16px 6px repeat-x; }
+[data-ds-theme="biscuit"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle, rgba(0, 0, 0, 0.25) 0 2px, transparent 2.5px) 0 0 / 22px 22px, #3a2a1a; border-color: rgba(240, 184, 96, 0.35); }
+[data-ds-theme="biscuit"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: linear-gradient(180deg, #7a4e22 0 18%, #e8d4b0 18% 30%, #7a4e22 30%) 0 100% / 100% 18% no-repeat, #2e2216; color: #f6e8d2; }
+[data-ds-theme="biscuit"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #f6e8d2; }

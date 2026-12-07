@@ -1,0 +1,9 @@
+/* Resin personality: river tables: live-edge walnut slabs split by poured blue resin. */
+
+[data-ds-theme="resin"] .ds-card[data-variant="elevated"] { border-left: 10px solid transparent; background: radial-gradient(circle at 0 50%, #5a3418 0 6px, transparent 6.5px) 0 0 / 10px 14px repeat-y border-box, linear-gradient(#7a4a24, #7a4a24) 0 0 / 10px 100% no-repeat border-box, var(--ds-color-surface) padding-box; }
+[data-ds-theme="resin"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, #8a5a30 0 8%, transparent 8% 92%, #8a5a30 92%), radial-gradient(ellipse at 50% 30%, rgba(255, 255, 255, 0.3), transparent 50%), linear-gradient(180deg, #1a7ab0, #0a3a5e); color: #f4fbff; }
+[data-ds-theme="resin"] .ds-card[data-variant="filled"] * { color: #f4fbff; }
+[data-ds-theme="resin"] .ds-avatar { background: radial-gradient(circle at 35% 30%, rgba(255, 255, 255, 0.5), transparent 40%), linear-gradient(90deg, #7a4a24 0 40%, #1a7ab0 40% 60%, #7a4a24 60%); color: #fff; text-shadow: 0 0 2px #20160e, 0 0 4px #20160e; font-weight: 700; }
+[data-ds-theme="resin"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.32), transparent 55%), var(--_bg); }
+[data-ds-theme="resin"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 22px 6px at 50% 100%, transparent 70%, var(--ds-color-primary) 72% 90%, transparent 92%) 0 0 / 44px 10px repeat-x; }
+[data-ds-theme="resin"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, #4a2e18 0 8%, transparent 8% 92%, #4a2e18 92%), radial-gradient(ellipse at 50% 30%, rgba(255, 255, 255, 0.12), transparent 50%), linear-gradient(180deg, #0e4a70, #06263c); }

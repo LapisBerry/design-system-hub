@@ -1,0 +1,8 @@
+/* Shaker personality: shaker furniture: plain maple, peg rails, oval boxes, milk paint. */
+
+[data-ds-theme="shaker"] { background: repeating-linear-gradient(88deg, transparent 0 40px, rgba(160, 120, 70, 0.05) 40px 42px, transparent 42px 90px), var(--ds-color-bg); }
+[data-ds-theme="shaker"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 14px); background: radial-gradient(circle at 50% 50%, #8a6a42 0 4px, transparent 4.5px) 20px 2px / 60px 12px repeat-x, linear-gradient(#c8a878, #b89868) 0 4px / 100% 6px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="shaker"] .ds-card[data-variant="filled"] { background: color-mix(in srgb, var(--ds-color-primary) 16%, var(--ds-color-surface)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ds-color-primary) 25%, transparent); }
+[data-ds-theme="shaker"] .ds-avatar { border-radius: 50% / 40%; width: auto; aspect-ratio: 1.3; background: linear-gradient(90deg, transparent 70%, rgba(0, 0, 0, 0.12) 70% 72%, transparent 72%), #d8b884; color: #22201a; box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.12); }
+[data-ds-theme="shaker"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle, var(--ds-color-border-strong) 3px, transparent 3.5px) 0 0 / 80px 10px repeat-x, linear-gradient(var(--ds-color-border-strong), var(--ds-color-border-strong)) 0 50% / 100% 2px no-repeat; }
+[data-ds-theme="shaker"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at 50% 50%, #c8a878 0 4px, transparent 4.5px) 20px 2px / 60px 12px repeat-x, linear-gradient(#6a5236, #5a4428) 0 4px / 100% 6px no-repeat, var(--ds-color-surface); }

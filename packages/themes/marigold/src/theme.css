@@ -1,0 +1,9 @@
+/* Marigold personality: marigold garlands: strung orange blooms, temple brass, festival rangoli. */
+
+[data-ds-theme="marigold"] { background: radial-gradient(circle, rgba(168, 54, 10, 0.12) 0 1.5px, transparent 2px) 0 0 / 22px 22px, var(--ds-color-bg); }
+[data-ds-theme="marigold"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 12px); background: radial-gradient(circle, #f0a020 0 5px, #e0700a 5px 6px, transparent 6.5px) 0 0 / 14px 13px repeat-x, var(--ds-color-surface); }
+[data-ds-theme="marigold"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 100% 100%, #f0a020 0 22px, #e0700a 22px 34px, #ffd060 34px 44px, #2a7a3a 44px 48px, transparent 48px), color-mix(in srgb, var(--ds-color-primary) 12%, var(--ds-color-surface)); }
+[data-ds-theme="marigold"] .ds-avatar { background: radial-gradient(circle, #a8360a 0 18%, transparent 20%), repeating-conic-gradient(#f0a020 0 12deg, #e0700a 12deg 24deg); color: #fff; text-shadow: 0 0 2px #2c160a, 0 0 4px #2c160a; font-weight: 700; }
+[data-ds-theme="marigold"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 240, 180, 0.4), transparent 55%), var(--_bg); }
+[data-ds-theme="marigold"] .ds-divider { border: 0; height: 12px; background: radial-gradient(circle, #f0a020 0 4px, transparent 4.5px) 0 0 / 30px 12px repeat-x, radial-gradient(ellipse 6px 3px at 50% 50%, #2a7a3a 0 90%, transparent 100%) 15px 0 / 30px 12px repeat-x; }
+[data-ds-theme="marigold"][data-ds-mode="dark"] { background: radial-gradient(circle, rgba(255, 160, 74, 0.1) 0 1.5px, transparent 2px) 0 0 / 22px 22px, var(--ds-color-bg); }

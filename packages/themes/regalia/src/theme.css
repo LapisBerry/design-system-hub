@@ -1,0 +1,9 @@
+/* Regalia personality: crown jewels: ermine trim, faceted gems, velvet cushions, gold filigree. */
+
+[data-ds-theme="regalia"] { background: radial-gradient(ellipse at 50% 0, rgba(120, 60, 160, 0.3), transparent 60%), var(--ds-color-bg); }
+[data-ds-theme="regalia"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 14px); background: radial-gradient(ellipse 2px 4px at 50% 50%, #111 0 90%, transparent 100%) 0 0 / 22px 14px repeat-x, linear-gradient(#f6f2ea, #f6f2ea) 0 0 / 100% 14px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="regalia"] .ds-card[data-variant="filled"] { background: conic-gradient(from 30deg at 80% 30%, rgba(255, 255, 255, 0.18) 0 30deg, transparent 30deg 120deg, rgba(0, 0, 0, 0.2) 120deg 200deg, transparent 200deg 280deg, rgba(255, 255, 255, 0.1) 280deg), linear-gradient(135deg, #8a1030, #2a2a8a); color: #f6eefc; }
+[data-ds-theme="regalia"] .ds-card[data-variant="filled"] * { color: #f6eefc; }
+[data-ds-theme="regalia"] .ds-avatar { background: conic-gradient(from 45deg, #e8506a, #a01030, #e8506a, #ff90a0, #e8506a); box-shadow: 0 0 0 2px #f0c85a, 0 0 0 4px #1e112c, 0 0 0 5px #f0c85a; color: #fff; text-shadow: 0 0 2px #3a0810, 0 0 4px #3a0810; font-weight: 700; }
+[data-ds-theme="regalia"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, #fff0b0, var(--_bg) 45%, #b08a2a); }
+[data-ds-theme="regalia"] .ds-divider { border: 0; height: 10px; background: radial-gradient(circle, transparent 0 3px, #f0c85a 3px 4px, transparent 4.5px) 0 0 / 14px 10px repeat-x, linear-gradient(transparent 4px, rgba(240, 200, 90, 0.5) 4px 6px, transparent 6px); }

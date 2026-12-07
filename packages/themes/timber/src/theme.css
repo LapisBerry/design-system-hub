@@ -1,0 +1,9 @@
+/* Timber personality: lumberyards: stacked end grain, growth rings, stencilled grade marks. */
+
+[data-ds-theme="timber"] .ds-card[data-variant="elevated"] { border-left: 18px solid transparent; background: repeating-radial-gradient(circle at -10px 50%, #d8a050 0 3px, #c08840 3px 5px) 0 0 / 18px 100% no-repeat border-box, var(--ds-color-surface) padding-box; }
+[data-ds-theme="timber"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(178deg, transparent 0 7px, rgba(138, 90, 40, 0.14) 7px 8px, transparent 8px 19px, rgba(138, 90, 40, 0.1) 19px 20px), #f4dcae; color: #2a1a0c; }
+[data-ds-theme="timber"] .ds-card[data-variant="filled"] * { color: #2a1a0c; }
+[data-ds-theme="timber"] .ds-avatar { background: repeating-radial-gradient(circle, #e0b070 0 3px, #c08840 3px 4px); border: 3px solid #6a3a1a; color: #fff; text-shadow: 0 0 2px #2a1a0c, 0 0 4px #2a1a0c; font-weight: 700; }
+[data-ds-theme="timber"] .ds-divider { border: 0; height: 8px; background: conic-gradient(from 135deg at 50% 0, var(--ds-color-border-strong) 0 90deg, transparent 0) 0 0 / 12px 8px repeat-x; }
+[data-ds-theme="timber"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(178deg, transparent 0 7px, rgba(232, 192, 136, 0.08) 7px 8px, transparent 8px 19px), #3a2818; color: #f4e8d6; }
+[data-ds-theme="timber"][data-ds-mode="dark"] .ds-card[data-variant="filled"] * { color: #f4e8d6; }

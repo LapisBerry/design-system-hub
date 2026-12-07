@@ -1,0 +1,8 @@
+/* Helix personality: molecular biology: double helices, gel bands, base-pair colour codes. */
+
+[data-ds-theme="helix"] .ds-card[data-variant="elevated"] { border-left: 14px solid transparent; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, linear-gradient(0deg, #2aa04a 0 25%, #e0403a 0 50%, #3a6ae0 0 75%, #e0a020 0) 0 0 / 14px 32px border-box, var(--ds-color-surface) border-box; }
+[data-ds-theme="helix"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, transparent 0 20%, rgba(255, 255, 255, 0.04) 20% 21%, transparent 21%) 0 0 / 25% 100%, linear-gradient(transparent 70%, rgba(94, 220, 236, 0.5) 70% 74%, transparent 74% 86%, rgba(94, 220, 236, 0.35) 86% 89%, transparent 89%) 60% 0 / 12% 100% no-repeat, linear-gradient(transparent 76%, rgba(94, 220, 236, 0.5) 76% 80%, transparent 80% 90%, rgba(94, 220, 236, 0.4) 90% 93%, transparent 93%) 80% 0 / 12% 100% no-repeat, #12262e; color: #e4f2f6; }
+[data-ds-theme="helix"] .ds-card[data-variant="filled"] * { color: #e4f2f6; }
+[data-ds-theme="helix"] .ds-avatar { background: radial-gradient(circle at 55% 45%, #4a2a6a 0 22%, transparent 24%), radial-gradient(circle, #e8d8f8 0 60%, #b8a0d8 70%); color: #0f1c24; text-shadow: 0 0 3px #fff, 0 0 3px #fff; font-weight: 700; }
+[data-ds-theme="helix"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 12px 4px at 50% 100%, transparent 70%, var(--ds-color-primary) 75% 95%, transparent) 0 -1px / 24px 10px repeat-x, radial-gradient(ellipse 12px 4px at 50% 0, transparent 70%, var(--ds-color-accent) 75% 95%, transparent) 12px 1px / 24px 10px repeat-x; }
+[data-ds-theme="helix"] .ds-badge { border-radius: 2px; font-family: var(--ds-font-mono); }

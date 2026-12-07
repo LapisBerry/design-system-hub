@@ -1,0 +1,8 @@
+/* Galley personality: printer's galley proofs: long slips, proof marks, margin corrections. */
+
+[data-ds-theme="galley"] { background: linear-gradient(90deg, transparent calc(50% - 0.5px), rgba(26, 24, 20, 0.08) calc(50% - 0.5px) calc(50% + 0.5px), transparent calc(50% + 0.5px)), var(--ds-color-bg); }
+[data-ds-theme="galley"] .ds-card[data-variant="elevated"] { border-right: 34px solid #f4f1e8; box-shadow: inset -1px 0 0 rgba(176, 32, 26, 0.35), 0 0 0 1px var(--ds-color-border); }
+[data-ds-theme="galley"] .ds-card[data-variant="filled"] { background: linear-gradient(transparent 0 calc(100% - 14px), rgba(176, 32, 26, 0.8) calc(100% - 14px) calc(100% - 12.5px), transparent calc(100% - 12.5px)) 0 0 / 60% 100% no-repeat, repeating-linear-gradient(180deg, transparent 0 6px, rgba(26, 24, 20, 0.12) 6px 8px) 0 100% / 100% 22px no-repeat, #f0ece0; }
+[data-ds-theme="galley"] .ds-avatar { border-radius: 4px; border: 2px solid #b0201a; background: #fcfbf6; color: #b0201a; font-family: var(--ds-font-display); }
+[data-ds-theme="galley"] .ds-badge { font-family: var(--ds-font-mono); text-transform: lowercase; letter-spacing: 0.02em; }
+[data-ds-theme="galley"] .ds-divider { border: 0; height: 8px; background: linear-gradient(135deg, transparent 45%, var(--ds-color-primary) 45% 55%, transparent 55%) 0 0 / 10px 8px repeat-x, linear-gradient(-135deg, transparent 45%, var(--ds-color-primary) 45% 55%, transparent 55%) 5px 0 / 10px 8px repeat-x; opacity: 0.6; }

@@ -1,0 +1,9 @@
+/* Rosemaling personality: rosemaling: Norwegian painted C-scrolls, tulips, acanthus on blue-green. */
+
+[data-ds-theme="rosemaling"] .ds-card[data-variant="elevated"] { background: radial-gradient(circle at 0 0, transparent 14px, #b4372a 14px 17px, transparent 17px) 0 0 / 34px 34px no-repeat, radial-gradient(circle at 100% 100%, transparent 14px, #b4372a 14px 17px, transparent 17px) 100% 100% / 34px 34px no-repeat, radial-gradient(circle at 100% 0, transparent 14px, #c88a2a 14px 17px, transparent 17px) 100% 0 / 34px 34px no-repeat, radial-gradient(circle at 0 100%, transparent 14px, #c88a2a 14px 17px, transparent 17px) 0 100% / 34px 34px no-repeat, var(--ds-color-surface); border: 2px solid var(--ds-color-primary); }
+[data-ds-theme="rosemaling"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 22px 9px at calc(100% - 40px) 30px, #b4372a 90%, transparent 100%), radial-gradient(ellipse 9px 22px at calc(100% - 40px) 44px, #e0b050 90%, transparent 100%), #1f5a5a; color: #f6f2e6; }
+[data-ds-theme="rosemaling"] .ds-card[data-variant="filled"] * { color: inherit; }
+[data-ds-theme="rosemaling"] .ds-avatar { box-shadow: 0 0 0 3px var(--ds-color-surface), 0 0 0 6px var(--ds-color-primary); background: radial-gradient(circle, transparent 60%, rgba(255, 255, 255, 0.5) 61% 64%, transparent 65%), var(--ds-color-accent); color: #fff; }
+[data-ds-theme="rosemaling"] .ds-button[data-variant="solid"] { background: radial-gradient(ellipse 30% 20% at 25% 25%, rgba(255, 255, 255, 0.35), transparent), var(--_bg); }
+[data-ds-theme="rosemaling"] .ds-badge { border-radius: 50%; padding-inline: 12px; }
+[data-ds-theme="rosemaling"] .ds-divider { border: 0; height: 10px; background: radial-gradient(ellipse 9px 4px at 30% 50%, var(--ds-color-accent) 90%, transparent 100%) 0 0 / 28px 10px repeat-x, radial-gradient(circle, var(--ds-color-primary) 2px, transparent 2.5px) 18px 0 / 28px 10px repeat-x; }

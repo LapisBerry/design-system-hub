@@ -1,0 +1,8 @@
+/* Prairie personality: tallgrass prairie: calico prints, split-rail fences, wide gold horizons. */
+
+[data-ds-theme="prairie"] { background: linear-gradient(180deg, #e4ecf2 0, var(--ds-color-bg) 35%, #f2e2b8 100%); }
+[data-ds-theme="prairie"] .ds-card[data-variant="elevated"] { padding-top: calc(var(--ds-space-5) + 10px); background: radial-gradient(circle, #c84a5a 0 1.5px, transparent 2px) 0 0 / 8px 8px, var(--ds-color-surface); background-size: 8px 8px, auto; background-repeat: repeat-x, no-repeat; }
+[data-ds-theme="prairie"] .ds-card[data-variant="filled"] { background: repeating-linear-gradient(80deg, transparent 0 5px, rgba(192, 112, 42, 0.35) 5px 6px, transparent 6px 11px, rgba(200, 160, 60, 0.4) 11px 12px) 0 100% / 100% 30% no-repeat, #fbf0d0; }
+[data-ds-theme="prairie"] .ds-avatar { background: radial-gradient(circle, #6a3a10 0 20%, transparent 22%), repeating-conic-gradient(#e8a8c0 0 20deg, #c84a7a 20deg 40deg); color: #fff; text-shadow: 0 0 2px #28200e, 0 0 4px #28200e; font-weight: 700; }
+[data-ds-theme="prairie"] .ds-button[data-variant="solid"] { background: repeating-linear-gradient(45deg, transparent 0 2px, rgba(255, 255, 255, 0.08) 2px 3px), var(--_bg); }
+[data-ds-theme="prairie"] .ds-divider { border: 0; height: 14px; background: linear-gradient(transparent 3px, #8a6a40 3px 5px, transparent 5px 9px, #8a6a40 9px 11px, transparent 11px), linear-gradient(90deg, #6a4a2a 0 4px, transparent 4px) 0 0 / 60px 14px repeat-x; }

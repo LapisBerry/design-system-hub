@@ -1,0 +1,11 @@
+/* Secession personality: vienna Secession: gold squares, whiplash borders, geometric ornament. */
+
+[data-ds-theme="secession"] { background: linear-gradient(90deg, rgba(184, 144, 42, 0.2) 0 3px, transparent 3px) 0 0 / 36px 36px, var(--ds-color-bg); }
+[data-ds-theme="secession"] .ds-card[data-variant="elevated"] { border: 1px solid #16140e; background: linear-gradient(#b8902a, #b8902a) 0 0 / 8px 8px no-repeat, linear-gradient(#b8902a, #b8902a) 100% 0 / 8px 8px no-repeat, linear-gradient(#b8902a, #b8902a) 0 100% / 8px 8px no-repeat, linear-gradient(#b8902a, #b8902a) 100% 100% / 8px 8px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="secession"] .ds-card[data-variant="filled"] { background: linear-gradient(90deg, rgba(22, 20, 14, 0.1) 0 1px, transparent 1px) 0 0 / 12px 12px, linear-gradient(rgba(22, 20, 14, 0.1) 0 1px, transparent 1px) 0 0 / 12px 12px, linear-gradient(135deg, #f4dc90, #d8b458 60%, #ecc870); color: #16140e; }
+[data-ds-theme="secession"] .ds-card[data-variant="filled"] * { color: #16140e; }
+[data-ds-theme="secession"] .ds-avatar { background: radial-gradient(circle, #f6e8b8 0 58%, #b8902a 60% 70%, #16140e 72%); color: #16140e; font-weight: 700; }
+[data-ds-theme="secession"] .ds-divider { border: 0; height: 8px; background: linear-gradient(90deg, #16140e 0 8px, #b8902a 8px 16px) 0 0 / 16px 8px repeat-x; }
+[data-ds-theme="secession"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { border-color: #4a4436; }
+[data-ds-theme="secession"][data-ds-mode="dark"] { background: linear-gradient(90deg, rgba(232, 200, 96, 0.06) 0 3px, transparent 3px) 0 0 / 36px 36px, var(--ds-color-bg); }
+[data-ds-theme="secession"][data-ds-mode="dark"] .ds-divider { background: linear-gradient(90deg, #3a3628 0 8px, #b8902a 8px 16px) 0 0 / 16px 8px repeat-x; }

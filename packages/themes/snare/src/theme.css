@@ -1,0 +1,10 @@
+/* Snare personality: drum kits: tensioned drumheads, chrome lugs, cymbal shimmer, sticks. */
+
+[data-ds-theme="snare"] .ds-card { border-radius: 26px; }
+[data-ds-theme="snare"] .ds-card[data-variant="elevated"] { border: 6px solid transparent; background: linear-gradient(#f6f4ee, #f6f4ee) padding-box, linear-gradient(180deg, #ffffff, #9a9aa2 40%, #f0f0f4 60%, #7a7a82) border-box; box-shadow: 0 0 0 2px #3a3a42, 0 10px 22px -12px rgba(0, 0, 0, 0.5); color: #141414; }
+[data-ds-theme="snare"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { background: linear-gradient(#1c1c20, #1c1c20) padding-box, linear-gradient(180deg, #ffffff, #6a6a72 40%, #d0d0d8 60%, #4a4a52) border-box; color: #f2f2f2; }
+[data-ds-theme="snare"] .ds-card[data-variant="filled"] { background: radial-gradient(circle, rgba(255, 255, 255, 0.5) 0 0.8px, transparent 1.2px) 0 0 / 5px 5px, radial-gradient(circle, rgba(255, 200, 200, 0.4) 0 0.8px, transparent 1.2px) 2px 3px / 7px 6px, linear-gradient(135deg, #8a0e16, #c81e28 50%, #6a0a10); color: #fff; }
+[data-ds-theme="snare"] .ds-card[data-variant="filled"] * { color: #fff; }
+[data-ds-theme="snare"] .ds-avatar { background: repeating-radial-gradient(circle, #d8b060 0 1px, #c09a48 1px 2px), #c09a48; color: #141414; box-shadow: 0 0 0 1px #8a6a2a; font-weight: 800; }
+[data-ds-theme="snare"] .ds-button[data-variant="solid"] { box-shadow: inset 0 0 0 2px #d8d8de, inset 0 0 0 3px rgba(0, 0, 0, 0.3); }
+[data-ds-theme="snare"] .ds-divider { border: 0; height: 10px; background: linear-gradient(180deg, #e8e8ee, #8a8a92) 0 0 / 10px 10px repeat-x, linear-gradient(var(--ds-color-border), var(--ds-color-border)); -webkit-mask: linear-gradient(90deg, #000 0 10px, transparent 10px 44px) 0 0 / 44px 10px; }

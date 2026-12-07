@@ -1,0 +1,10 @@
+/* Topiary personality: formal topiary gardens: clipped box hedges, parterres, gravel walks. */
+
+[data-ds-theme="topiary"] { background: repeating-linear-gradient(0deg, transparent 0 6px, rgba(24, 32, 15, 0.04) 6px 7px), var(--ds-color-bg); }
+[data-ds-theme="topiary"] .ds-card[data-variant="elevated"] { border: 6px solid #3a6a2e; box-shadow: inset 0 0 0 1px #2c5a24, 0 0 0 1px #24481c; }
+[data-ds-theme="topiary"] .ds-card[data-variant="filled"] { background: linear-gradient(45deg, transparent 44%, rgba(44, 90, 36, 0.22) 44% 56%, transparent 56%) 0 0 / 36px 36px, linear-gradient(-45deg, transparent 44%, rgba(44, 90, 36, 0.22) 44% 56%, transparent 56%) 0 0 / 36px 36px, #e4e8d6; }
+[data-ds-theme="topiary"] .ds-avatar { background: radial-gradient(circle at 50% 38%, #4a8a3a 0 34%, transparent 36%), linear-gradient(180deg, transparent 0 64%, #b8643a 64%), #e4e8d6; color: #fff; text-shadow: 0 0 2px #18200f, 0 0 4px #18200f; font-weight: 700; }
+[data-ds-theme="topiary"] .ds-divider { border: 0; height: 12px; background: conic-gradient(from 160deg at 50% 0, #3a6a2e 0 40deg, transparent 0) 0 0 / 28px 12px repeat-x; }
+[data-ds-theme="topiary"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { border-color: #2a4a22; }
+[data-ds-theme="topiary"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: linear-gradient(45deg, transparent 44%, rgba(138, 208, 122, 0.1) 44% 56%, transparent 56%) 0 0 / 36px 36px, linear-gradient(-45deg, transparent 44%, rgba(138, 208, 122, 0.1) 44% 56%, transparent 56%) 0 0 / 36px 36px, #1a2418; }
+[data-ds-theme="topiary"][data-ds-mode="dark"] { background: repeating-linear-gradient(0deg, transparent 0 6px, rgba(255, 255, 255, 0.015) 6px 7px), var(--ds-color-bg); }

@@ -1,0 +1,10 @@
+/* Tapestry personality: medieval tapestries: millefleur grounds, woven borders, heraldic beasts. */
+
+[data-ds-theme="tapestry"] { background: radial-gradient(circle, rgba(138, 30, 30, 0.22) 0 2px, transparent 2.5px) 0 0 / 28px 28px, radial-gradient(circle, rgba(42, 90, 50, 0.22) 0 2px, transparent 2.5px) 14px 14px / 28px 28px, var(--ds-color-bg); }
+[data-ds-theme="tapestry"] .ds-card[data-variant="elevated"] { border: 6px solid transparent; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, repeating-linear-gradient(45deg, #8a1e1e 0 4px, #d8a838 4px 8px) border-box; }
+[data-ds-theme="tapestry"] .ds-card[data-variant="filled"] { background: linear-gradient(45deg, rgba(232, 196, 90, 0.18) 25%, transparent 25% 75%, rgba(232, 196, 90, 0.18) 75%) 0 0 / 22px 22px, linear-gradient(-45deg, rgba(232, 196, 90, 0.18) 25%, transparent 25% 75%, rgba(232, 196, 90, 0.18) 75%) 0 0 / 22px 22px, #2a3a7a; color: #faf4e4; }
+[data-ds-theme="tapestry"] .ds-card[data-variant="filled"] * { color: #faf4e4; }
+[data-ds-theme="tapestry"] .ds-avatar { background: conic-gradient(#8a1e1e 0 90deg, #d8a838 90deg 180deg, #8a1e1e 180deg 270deg, #d8a838 270deg); border: 2px solid #22180e; color: #fff; text-shadow: 0 0 2px #22180e, 0 0 4px #22180e; font-weight: 700; }
+[data-ds-theme="tapestry"] .ds-divider { border: 0; height: 10px; background: conic-gradient(from 135deg at 50% 0, var(--ds-color-primary) 0 90deg, transparent 0) 0 0 / 14px 7px repeat-x, conic-gradient(from 135deg at 50% 0, var(--ds-color-accent) 0 90deg, transparent 0) 0 4px / 14px 7px repeat-x; }
+[data-ds-theme="tapestry"][data-ds-mode="dark"] { background: radial-gradient(circle, rgba(240, 154, 122, 0.12) 0 2px, transparent 2.5px) 0 0 / 28px 28px, radial-gradient(circle, rgba(140, 200, 120, 0.1) 0 2px, transparent 2.5px) 14px 14px / 28px 28px, var(--ds-color-bg); }
+[data-ds-theme="tapestry"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background-color: #1e2a5a; }

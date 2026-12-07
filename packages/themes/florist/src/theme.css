@@ -1,0 +1,8 @@
+/* Florist personality: flower shop: kraft wraps, satin ribbon, stem tags, bucket stands. */
+
+[data-ds-theme="florist"] .ds-card[data-variant="elevated"] { border-left: 8px solid color-mix(in srgb, var(--ds-color-primary) 60%, transparent); box-shadow: 0 0 0 1px color-mix(in srgb, var(--ds-color-primary) 18%, transparent), 0 14px 28px -16px rgba(42, 28, 34, 0.4); }
+[data-ds-theme="florist"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 6px 3px at 20% 30%, rgba(168, 50, 94, 0.45) 90%, transparent) 0 0 / 70px 50px, radial-gradient(ellipse 3px 6px at 70% 60%, rgba(79, 122, 100, 0.45) 90%, transparent) 0 0 / 60px 70px, linear-gradient(#d8b88e, #cfac80); }
+[data-ds-theme="florist"] .ds-card[data-variant="filled"] * { color: #2a1c22; }
+[data-ds-theme="florist"] .ds-avatar { background: radial-gradient(circle, #f7d7e2 0 18%, transparent 20%), conic-gradient(from 0deg, #e88aaa, #a8325e, #e88aaa, #a8325e, #e88aaa); color: #fff; text-shadow: 0 0 2px #000, 0 0 4px #000; font-weight: 700; border-radius: 46%; }
+[data-ds-theme="florist"] .ds-badge { border-radius: 2px 10px 10px 2px; position: relative; padding-left: 14px; background-image: radial-gradient(circle at 6px 50%, var(--ds-color-surface) 2.5px, transparent 3px) !important; }
+[data-ds-theme="florist"] .ds-divider { border: 0; height: 12px; background: radial-gradient(ellipse 7px 3px at 50% 25%, var(--ds-color-accent) 90%, transparent) 0 0 / 30px 12px repeat-x, radial-gradient(ellipse 7px 3px at 50% 75%, var(--ds-color-accent) 90%, transparent) 15px 0 / 30px 12px repeat-x, linear-gradient(var(--ds-color-accent), var(--ds-color-accent)) 0 50% / 100% 1.5px no-repeat; }

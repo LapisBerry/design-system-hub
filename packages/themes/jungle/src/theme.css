@@ -1,0 +1,8 @@
+/* Jungle personality: rainforest canopy: layered monstera leaves, hanging vines, misty light. */
+
+[data-ds-theme="jungle"] { background: radial-gradient(ellipse at 20% 0%, rgba(220, 255, 180, 0.25), transparent 40%), radial-gradient(ellipse at 80% 10%, rgba(220, 255, 180, 0.18), transparent 40%), var(--ds-color-bg); }
+[data-ds-theme="jungle"] .ds-card[data-variant="elevated"] { background: radial-gradient(ellipse 40px 18px at 0 0, #2a7a3a 92%, transparent 100%), radial-gradient(ellipse 18px 40px at 100% 100%, #3a8a3a 92%, transparent 100%), var(--ds-color-surface); }
+[data-ds-theme="jungle"] .ds-card[data-variant="filled"] { background: radial-gradient(ellipse 60% 40% at 100% 100%, color-mix(in srgb, var(--ds-color-primary) 30%, transparent) 98%, transparent 100%), radial-gradient(ellipse 50% 50% at 0 100%, color-mix(in srgb, var(--ds-color-primary) 20%, transparent) 98%, transparent 100%), color-mix(in srgb, var(--ds-color-primary) 10%, var(--ds-color-surface)); }
+[data-ds-theme="jungle"] .ds-avatar { border-radius: 50% 50% 50% 10%; background: linear-gradient(60deg, transparent 46%, var(--ds-color-surface) 46% 50%, transparent 50%) 0 0 / 100% 100%, linear-gradient(-20deg, transparent 56%, var(--ds-color-surface) 56% 60%, transparent 60%), #2a7a3a; color: #fff; text-shadow: 0 1px 3px #0e1e12; }
+[data-ds-theme="jungle"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), transparent 50%), var(--_bg); }
+[data-ds-theme="jungle"] .ds-divider { border: 0; height: 12px; background: radial-gradient(ellipse 6px 3px at 50% 70%, var(--ds-color-primary) 90%, transparent) 0 0 / 22px 12px repeat-x, linear-gradient(var(--ds-color-primary), var(--ds-color-primary)) 0 3px / 100% 1.5px no-repeat; }

@@ -1,0 +1,9 @@
+/* Bodega personality: corner store: striped awnings, hand-lettered price signs, deli tickets. */
+
+[data-ds-theme="bodega"] .ds-card[data-variant="elevated"] { border: 2px solid #141714; border-top: 0; padding-top: calc(var(--ds-space-5) + 18px); background: radial-gradient(circle at 50% 0, #0f6a3a 9px, transparent 9.5px) 0 14px / 24px 12px repeat-x, repeating-linear-gradient(90deg, #0f6a3a 0 12px, #ffffff 12px 24px) 0 0 / 100% 18px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="bodega"] .ds-card[data-variant="filled"] { background: #fff23a; border: 2px solid #141714; transform: rotate(-0.6deg); }
+[data-ds-theme="bodega"] .ds-card[data-variant="filled"] .ds-heading { color: #e8241f; }
+[data-ds-theme="bodega"] .ds-avatar { background: #e8241f; color: #fff; font-family: var(--ds-font-display); font-size: 1.2em; border: 2px solid #141714; }
+[data-ds-theme="bodega"] .ds-button[data-variant="solid"] { border: 2px solid #141714; }
+[data-ds-theme="bodega"] .ds-badge { background: #ff9ad0 !important; color: #141714 !important; border-radius: 2px; transform: rotate(-3deg); border: 1px solid #141714; }
+[data-ds-theme="bodega"] .ds-divider { border: 0; height: 10px; background: linear-gradient(90deg, #141714 0 14px, transparent 14px) 20px 2px / 120px 8px repeat-x, linear-gradient(#c8ccc8, #c8ccc8) 0 0 / 100% 3px no-repeat; }

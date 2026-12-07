@@ -1,0 +1,9 @@
+/* Mod personality: 1960s mod: target roundels, scooter mirrors, sharp Op-colour blocks. */
+
+[data-ds-theme="mod"] .ds-card[data-variant="elevated"] { border: 3px solid #121628; background: radial-gradient(circle at calc(100% - 26px) calc(100% - 26px), #e8442a 0 6px, #fff 6px 11px, #1c3a8a 11px 17px, transparent 17px), var(--ds-color-surface); }
+[data-ds-theme="mod"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { border-color: #8eb0ff; box-shadow: 4px 4px 0 #ff8a6a; }
+[data-ds-theme="mod"] .ds-card[data-variant="filled"] { background: linear-gradient(105deg, color-mix(in srgb, #f08a1c 30%, var(--ds-color-surface)) 0 55%, color-mix(in srgb, #1a8a8a 26%, var(--ds-color-surface)) 55%); }
+[data-ds-theme="mod"] .ds-avatar { background: radial-gradient(circle, #e8442a 0 22%, #fff 22% 46%, #1c3a8a 46%); color: #fff; text-shadow: 0 0 2px #000, 0 0 4px #000; font-weight: 700; box-shadow: 0 0 0 2px #121628; }
+[data-ds-theme="mod"] .ds-button[data-variant="solid"] { background: linear-gradient(180deg, rgba(255, 255, 255, 0.3), transparent 50%), var(--_bg); box-shadow: 0 0 0 2px #c8ccd4, 0 0 0 3px #121628; }
+[data-ds-theme="mod"] .ds-badge { border-radius: 999px; box-shadow: 0 0 0 2px var(--ds-color-surface), 0 0 0 3px currentColor; }
+[data-ds-theme="mod"] .ds-divider { border: 0; height: 10px; background: conic-gradient(from 45deg at 30% 50%, var(--ds-color-accent) 0 90deg, transparent 0) 0 0 / 18px 10px repeat-x; }

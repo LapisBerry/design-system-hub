@@ -14,15 +14,24 @@ importers:
       '@dsh/theme-abacus':
         specifier: workspace:*
         version: link:packages/themes/abacus
+      '@dsh/theme-absinthe':
+        specifier: workspace:*
+        version: link:packages/themes/absinthe
       '@dsh/theme-abyss':
         specifier: workspace:*
         version: link:packages/themes/abyss
+      '@dsh/theme-accordion':
+        specifier: workspace:*
+        version: link:packages/themes/accordion
       '@dsh/theme-acid':
         specifier: workspace:*
         version: link:packages/themes/acid
       '@dsh/theme-aero':
         specifier: workspace:*
         version: link:packages/themes/aero
+      '@dsh/theme-aerobics':
+        specifier: workspace:*
+        version: link:packages/themes/aerobics
       '@dsh/theme-agit':
         specifier: workspace:*
         version: link:packages/themes/agit
@@ -35,18 +44,36 @@ importers:
       '@dsh/theme-alchemy':
         specifier: workspace:*
         version: link:packages/themes/alchemy
+      '@dsh/theme-alebrije':
+        specifier: workspace:*
+        version: link:packages/themes/alebrije
       '@dsh/theme-alley':
         specifier: workspace:*
         version: link:packages/themes/alley
+      '@dsh/theme-allsorts':
+        specifier: workspace:*
+        version: link:packages/themes/allsorts
       '@dsh/theme-almanac':
         specifier: workspace:*
         version: link:packages/themes/almanac
+      '@dsh/theme-alpine':
+        specifier: workspace:*
+        version: link:packages/themes/alpine
       '@dsh/theme-amphora':
         specifier: workspace:*
         version: link:packages/themes/amphora
+      '@dsh/theme-anaglyph':
+        specifier: workspace:*
+        version: link:packages/themes/anaglyph
       '@dsh/theme-anatomy':
         specifier: workspace:*
         version: link:packages/themes/anatomy
+      '@dsh/theme-ankara':
+        specifier: workspace:*
+        version: link:packages/themes/ankara
+      '@dsh/theme-anodize':
+        specifier: workspace:*
+        version: link:packages/themes/anodize
       '@dsh/theme-apothecary':
         specifier: workspace:*
         version: link:packages/themes/apothecary
@@ -62,6 +89,9 @@ importers:
       '@dsh/theme-aviary':
         specifier: workspace:*
         version: link:packages/themes/aviary
+      '@dsh/theme-backgammon':
+        specifier: workspace:*
+        version: link:packages/themes/backgammon
       '@dsh/theme-bakery':
         specifier: workspace:*
         version: link:packages/themes/bakery
@@ -77,9 +107,15 @@ importers:
       '@dsh/theme-barn':
         specifier: workspace:*
         version: link:packages/themes/barn
+      '@dsh/theme-barnstorm':
+        specifier: workspace:*
+        version: link:packages/themes/barnstorm
       '@dsh/theme-batik':
         specifier: workspace:*
         version: link:packages/themes/batik
+      '@dsh/theme-bayou':
+        specifier: workspace:*
+        version: link:packages/themes/bayou
       '@dsh/theme-bebop':
         specifier: workspace:*
         version: link:packages/themes/bebop
@@ -95,30 +131,51 @@ importers:
       '@dsh/theme-bezel':
         specifier: workspace:*
         version: link:packages/themes/bezel
+      '@dsh/theme-bib':
+        specifier: workspace:*
+        version: link:packages/themes/bib
       '@dsh/theme-bigtop':
         specifier: workspace:*
         version: link:packages/themes/bigtop
       '@dsh/theme-bingo':
         specifier: workspace:*
         version: link:packages/themes/bingo
+      '@dsh/theme-birthday':
+        specifier: workspace:*
+        version: link:packages/themes/birthday
+      '@dsh/theme-biscuit':
+        specifier: workspace:*
+        version: link:packages/themes/biscuit
       '@dsh/theme-blinds':
         specifier: workspace:*
         version: link:packages/themes/blinds
+      '@dsh/theme-blockprint':
+        specifier: workspace:*
+        version: link:packages/themes/blockprint
       '@dsh/theme-blocks':
         specifier: workspace:*
         version: link:packages/themes/blocks
       '@dsh/theme-blueprint':
         specifier: workspace:*
         version: link:packages/themes/blueprint
+      '@dsh/theme-boardwalk':
+        specifier: workspace:*
+        version: link:packages/themes/boardwalk
       '@dsh/theme-boba':
         specifier: workspace:*
         version: link:packages/themes/boba
+      '@dsh/theme-bodega':
+        specifier: workspace:*
+        version: link:packages/themes/bodega
       '@dsh/theme-bojagi':
         specifier: workspace:*
         version: link:packages/themes/bojagi
       '@dsh/theme-bonsai':
         specifier: workspace:*
         version: link:packages/themes/bonsai
+      '@dsh/theme-boombox':
+        specifier: workspace:*
+        version: link:packages/themes/boombox
       '@dsh/theme-botanica':
         specifier: workspace:*
         version: link:packages/themes/botanica
@@ -152,12 +209,21 @@ importers:
       '@dsh/theme-candle':
         specifier: workspace:*
         version: link:packages/themes/candle
+      '@dsh/theme-candyfloss':
+        specifier: workspace:*
+        version: link:packages/themes/candyfloss
       '@dsh/theme-capsule':
         specifier: workspace:*
         version: link:packages/themes/capsule
+      '@dsh/theme-carbon':
+        specifier: workspace:*
+        version: link:packages/themes/carbon
       '@dsh/theme-cargo':
         specifier: workspace:*
         version: link:packages/themes/cargo
+      '@dsh/theme-carousel':
+        specifier: workspace:*
+        version: link:packages/themes/carousel
       '@dsh/theme-carpet':
         specifier: workspace:*
         version: link:packages/themes/carpet
@@ -170,12 +236,24 @@ importers:
       '@dsh/theme-cave':
         specifier: workspace:*
         version: link:packages/themes/cave
+      '@dsh/theme-cel':
+        specifier: workspace:*
+        version: link:packages/themes/cel
+      '@dsh/theme-celadon':
+        specifier: workspace:*
+        version: link:packages/themes/celadon
       '@dsh/theme-cell':
         specifier: workspace:*
         version: link:packages/themes/cell
       '@dsh/theme-cellar':
         specifier: workspace:*
         version: link:packages/themes/cellar
+      '@dsh/theme-cereal':
+        specifier: workspace:*
+        version: link:packages/themes/cereal
+      '@dsh/theme-charcoal':
+        specifier: workspace:*
+        version: link:packages/themes/charcoal
       '@dsh/theme-cheque':
         specifier: workspace:*
         version: link:packages/themes/cheque
@@ -185,6 +263,9 @@ importers:
       '@dsh/theme-clarity':
         specifier: workspace:*
         version: link:packages/themes/clarity
+      '@dsh/theme-claw':
+        specifier: workspace:*
+        version: link:packages/themes/claw
       '@dsh/theme-cloisonne':
         specifier: workspace:*
         version: link:packages/themes/cloisonne
@@ -218,6 +299,12 @@ importers:
       '@dsh/theme-coupon':
         specifier: workspace:*
         version: link:packages/themes/coupon
+      '@dsh/theme-court':
+        specifier: workspace:*
+        version: link:packages/themes/court
+      '@dsh/theme-craftsman':
+        specifier: workspace:*
+        version: link:packages/themes/craftsman
       '@dsh/theme-crate':
         specifier: workspace:*
         version: link:packages/themes/crate
@@ -236,6 +323,9 @@ importers:
       '@dsh/theme-cue':
         specifier: workspace:*
         version: link:packages/themes/cue
+      '@dsh/theme-cuneiform':
+        specifier: workspace:*
+        version: link:packages/themes/cuneiform
       '@dsh/theme-cutout':
         specifier: workspace:*
         version: link:packages/themes/cutout
@@ -251,6 +341,9 @@ importers:
       '@dsh/theme-dancheong':
         specifier: workspace:*
         version: link:packages/themes/dancheong
+      '@dsh/theme-dandelion':
+        specifier: workspace:*
+        version: link:packages/themes/dandelion
       '@dsh/theme-darkroom':
         specifier: workspace:*
         version: link:packages/themes/darkroom
@@ -272,9 +365,18 @@ importers:
       '@dsh/theme-detour':
         specifier: workspace:*
         version: link:packages/themes/detour
+      '@dsh/theme-dew':
+        specifier: workspace:*
+        version: link:packages/themes/dew
       '@dsh/theme-dial':
         specifier: workspace:*
         version: link:packages/themes/dial
+      '@dsh/theme-diesel':
+        specifier: workspace:*
+        version: link:packages/themes/diesel
+      '@dsh/theme-dig':
+        specifier: workspace:*
+        version: link:packages/themes/dig
       '@dsh/theme-directory':
         specifier: workspace:*
         version: link:packages/themes/directory
@@ -284,6 +386,9 @@ importers:
       '@dsh/theme-ditto':
         specifier: workspace:*
         version: link:packages/themes/ditto
+      '@dsh/theme-dollhouse':
+        specifier: workspace:*
+        version: link:packages/themes/dollhouse
       '@dsh/theme-domino':
         specifier: workspace:*
         version: link:packages/themes/domino
@@ -293,6 +398,9 @@ importers:
       '@dsh/theme-dossier':
         specifier: workspace:*
         version: link:packages/themes/dossier
+      '@dsh/theme-drivein':
+        specifier: workspace:*
+        version: link:packages/themes/drivein
       '@dsh/theme-dugout':
         specifier: workspace:*
         version: link:packages/themes/dugout
@@ -302,6 +410,9 @@ importers:
       '@dsh/theme-ebru':
         specifier: workspace:*
         version: link:packages/themes/ebru
+      '@dsh/theme-eclipse':
+        specifier: workspace:*
+        version: link:packages/themes/eclipse
       '@dsh/theme-element':
         specifier: workspace:*
         version: link:packages/themes/element
@@ -320,6 +431,12 @@ importers:
       '@dsh/theme-eyechart':
         specifier: workspace:*
         version: link:packages/themes/eyechart
+      '@dsh/theme-fauve':
+        specifier: workspace:*
+        version: link:packages/themes/fauve
+      '@dsh/theme-felt':
+        specifier: workspace:*
+        version: link:packages/themes/felt
       '@dsh/theme-filament':
         specifier: workspace:*
         version: link:packages/themes/filament
@@ -332,6 +449,9 @@ importers:
       '@dsh/theme-fjord':
         specifier: workspace:*
         version: link:packages/themes/fjord
+      '@dsh/theme-flamingo':
+        specifier: workspace:*
+        version: link:packages/themes/flamingo
       '@dsh/theme-flap':
         specifier: workspace:*
         version: link:packages/themes/flap
@@ -344,6 +464,12 @@ importers:
       '@dsh/theme-floppy':
         specifier: workspace:*
         version: link:packages/themes/floppy
+      '@dsh/theme-florist':
+        specifier: workspace:*
+        version: link:packages/themes/florist
+      '@dsh/theme-foliage':
+        specifier: workspace:*
+        version: link:packages/themes/foliage
       '@dsh/theme-folio':
         specifier: workspace:*
         version: link:packages/themes/folio
@@ -365,9 +491,18 @@ importers:
       '@dsh/theme-fuse':
         specifier: workspace:*
         version: link:packages/themes/fuse
+      '@dsh/theme-galley':
+        specifier: workspace:*
+        version: link:packages/themes/galley
       '@dsh/theme-gambit':
         specifier: workspace:*
         version: link:packages/themes/gambit
+      '@dsh/theme-gamelan':
+        specifier: workspace:*
+        version: link:packages/themes/gamelan
+      '@dsh/theme-gauge':
+        specifier: workspace:*
+        version: link:packages/themes/gauge
       '@dsh/theme-gazette':
         specifier: workspace:*
         version: link:packages/themes/gazette
@@ -383,9 +518,15 @@ importers:
       '@dsh/theme-girih':
         specifier: workspace:*
         version: link:packages/themes/girih
+      '@dsh/theme-glam':
+        specifier: workspace:*
+        version: link:packages/themes/glam
       '@dsh/theme-glasshouse':
         specifier: workspace:*
         version: link:packages/themes/glasshouse
+      '@dsh/theme-globe':
+        specifier: workspace:*
+        version: link:packages/themes/globe
       '@dsh/theme-goban':
         specifier: workspace:*
         version: link:packages/themes/goban
@@ -395,9 +536,15 @@ importers:
       '@dsh/theme-graphite':
         specifier: workspace:*
         version: link:packages/themes/graphite
+      '@dsh/theme-greetings':
+        specifier: workspace:*
+        version: link:packages/themes/greetings
       '@dsh/theme-grid':
         specifier: workspace:*
         version: link:packages/themes/grid
+      '@dsh/theme-gridiron':
+        specifier: workspace:*
+        version: link:packages/themes/gridiron
       '@dsh/theme-grit':
         specifier: workspace:*
         version: link:packages/themes/grit
@@ -416,6 +563,12 @@ importers:
       '@dsh/theme-harbor':
         specifier: workspace:*
         version: link:packages/themes/harbor
+      '@dsh/theme-havana':
+        specifier: workspace:*
+        version: link:packages/themes/havana
+      '@dsh/theme-helix':
+        specifier: workspace:*
+        version: link:packages/themes/helix
       '@dsh/theme-hello':
         specifier: workspace:*
         version: link:packages/themes/hello
@@ -425,9 +578,15 @@ importers:
       '@dsh/theme-herald':
         specifier: workspace:*
         version: link:packages/themes/herald
+      '@dsh/theme-hexsign':
+        specifier: workspace:*
+        version: link:packages/themes/hexsign
       '@dsh/theme-hifi':
         specifier: workspace:*
         version: link:packages/themes/hifi
+      '@dsh/theme-highlighter':
+        specifier: workspace:*
+        version: link:packages/themes/highlighter
       '@dsh/theme-highway':
         specifier: workspace:*
         version: link:packages/themes/highway
@@ -446,6 +605,12 @@ importers:
       '@dsh/theme-hotrod':
         specifier: workspace:*
         version: link:packages/themes/hotrod
+      '@dsh/theme-hotsauce':
+        specifier: workspace:*
+        version: link:packages/themes/hotsauce
+      '@dsh/theme-houndstooth':
+        specifier: workspace:*
+        version: link:packages/themes/houndstooth
       '@dsh/theme-hourglass':
         specifier: workspace:*
         version: link:packages/themes/hourglass
@@ -470,6 +635,9 @@ importers:
       '@dsh/theme-isobar':
         specifier: workspace:*
         version: link:packages/themes/isobar
+      '@dsh/theme-jadeite':
+        specifier: workspace:*
+        version: link:packages/themes/jadeite
       '@dsh/theme-jali':
         specifier: workspace:*
         version: link:packages/themes/jali
@@ -488,6 +656,9 @@ importers:
       '@dsh/theme-jukebox':
         specifier: workspace:*
         version: link:packages/themes/jukebox
+      '@dsh/theme-jungle':
+        specifier: workspace:*
+        version: link:packages/themes/jungle
       '@dsh/theme-kaleido':
         specifier: workspace:*
         version: link:packages/themes/kaleido
@@ -500,6 +671,9 @@ importers:
       '@dsh/theme-kente':
         specifier: workspace:*
         version: link:packages/themes/kente
+      '@dsh/theme-keycap':
+        specifier: workspace:*
+        version: link:packages/themes/keycap
       '@dsh/theme-kilim':
         specifier: workspace:*
         version: link:packages/themes/kilim
@@ -548,9 +722,15 @@ importers:
       '@dsh/theme-leadlight':
         specifier: workspace:*
         version: link:packages/themes/leadlight
+      '@dsh/theme-led':
+        specifier: workspace:*
+        version: link:packages/themes/led
       '@dsh/theme-ledger':
         specifier: workspace:*
         version: link:packages/themes/ledger
+      '@dsh/theme-legalpad':
+        specifier: workspace:*
+        version: link:packages/themes/legalpad
       '@dsh/theme-leopard':
         specifier: workspace:*
         version: link:packages/themes/leopard
@@ -560,9 +740,18 @@ importers:
       '@dsh/theme-license':
         specifier: workspace:*
         version: link:packages/themes/license
+      '@dsh/theme-lichen':
+        specifier: workspace:*
+        version: link:packages/themes/lichen
+      '@dsh/theme-lifeguard':
+        specifier: workspace:*
+        version: link:packages/themes/lifeguard
       '@dsh/theme-lift':
         specifier: workspace:*
         version: link:packages/themes/lift
+      '@dsh/theme-lighthouse':
+        specifier: workspace:*
+        version: link:packages/themes/lighthouse
       '@dsh/theme-links':
         specifier: workspace:*
         version: link:packages/themes/links
@@ -587,6 +776,9 @@ importers:
       '@dsh/theme-lucha':
         specifier: workspace:*
         version: link:packages/themes/lucha
+      '@dsh/theme-lunar':
+        specifier: workspace:*
+        version: link:packages/themes/lunar
       '@dsh/theme-macrame':
         specifier: workspace:*
         version: link:packages/themes/macrame
@@ -602,15 +794,24 @@ importers:
       '@dsh/theme-marble':
         specifier: workspace:*
         version: link:packages/themes/marble
+      '@dsh/theme-marbles':
+        specifier: workspace:*
+        version: link:packages/themes/marbles
       '@dsh/theme-mardi':
         specifier: workspace:*
         version: link:packages/themes/mardi
+      '@dsh/theme-marigold':
+        specifier: workspace:*
+        version: link:packages/themes/marigold
       '@dsh/theme-marquee':
         specifier: workspace:*
         version: link:packages/themes/marquee
       '@dsh/theme-match':
         specifier: workspace:*
         version: link:packages/themes/match
+      '@dsh/theme-matcha':
+        specifier: workspace:*
+        version: link:packages/themes/matcha
       '@dsh/theme-matryoshka':
         specifier: workspace:*
         version: link:packages/themes/matryoshka
@@ -620,9 +821,15 @@ importers:
       '@dsh/theme-merit':
         specifier: workspace:*
         version: link:packages/themes/merit
+      '@dsh/theme-mesa':
+        specifier: workspace:*
+        version: link:packages/themes/mesa
       '@dsh/theme-metro':
         specifier: workspace:*
         version: link:packages/themes/metro
+      '@dsh/theme-microfiche':
+        specifier: workspace:*
+        version: link:packages/themes/microfiche
       '@dsh/theme-mint':
         specifier: workspace:*
         version: link:packages/themes/mint
@@ -632,6 +839,12 @@ importers:
       '@dsh/theme-mixtape':
         specifier: workspace:*
         version: link:packages/themes/mixtape
+      '@dsh/theme-mod':
+        specifier: workspace:*
+        version: link:packages/themes/mod
+      '@dsh/theme-mola':
+        specifier: workspace:*
+        version: link:packages/themes/mola
       '@dsh/theme-morpho':
         specifier: workspace:*
         version: link:packages/themes/morpho
@@ -650,12 +863,27 @@ importers:
       '@dsh/theme-murano':
         specifier: workspace:*
         version: link:packages/themes/murano
+      '@dsh/theme-musicbox':
+        specifier: workspace:*
+        version: link:packages/themes/musicbox
       '@dsh/theme-nacre':
         specifier: workspace:*
         version: link:packages/themes/nacre
       '@dsh/theme-narrowboat':
         specifier: workspace:*
         version: link:packages/themes/narrowboat
+      '@dsh/theme-ndebele':
+        specifier: workspace:*
+        version: link:packages/themes/ndebele
+      '@dsh/theme-nebula':
+        specifier: workspace:*
+        version: link:packages/themes/nebula
+      '@dsh/theme-neoprene':
+        specifier: workspace:*
+        version: link:packages/themes/neoprene
+      '@dsh/theme-nib':
+        specifier: workspace:*
+        version: link:packages/themes/nib
       '@dsh/theme-nile':
         specifier: workspace:*
         version: link:packages/themes/nile
@@ -677,6 +905,9 @@ importers:
       '@dsh/theme-obsidian':
         specifier: workspace:*
         version: link:packages/themes/obsidian
+      '@dsh/theme-olive':
+        specifier: workspace:*
+        version: link:packages/themes/olive
       '@dsh/theme-optic':
         specifier: workspace:*
         version: link:packages/themes/optic
@@ -686,6 +917,9 @@ importers:
       '@dsh/theme-origami':
         specifier: workspace:*
         version: link:packages/themes/origami
+      '@dsh/theme-orrery':
+        specifier: workspace:*
+        version: link:packages/themes/orrery
       '@dsh/theme-otomi':
         specifier: workspace:*
         version: link:packages/themes/otomi
@@ -695,12 +929,24 @@ importers:
       '@dsh/theme-paisley':
         specifier: workspace:*
         version: link:packages/themes/paisley
+      '@dsh/theme-paperdoll':
+        specifier: workspace:*
+        version: link:packages/themes/paperdoll
+      '@dsh/theme-parasol':
+        specifier: workspace:*
+        version: link:packages/themes/parasol
+      '@dsh/theme-parfum':
+        specifier: workspace:*
+        version: link:packages/themes/parfum
       '@dsh/theme-parquet':
         specifier: workspace:*
         version: link:packages/themes/parquet
       '@dsh/theme-passport':
         specifier: workspace:*
         version: link:packages/themes/passport
+      '@dsh/theme-pastels':
+        specifier: workspace:*
+        version: link:packages/themes/pastels
       '@dsh/theme-patch':
         specifier: workspace:*
         version: link:packages/themes/patch
@@ -713,9 +959,15 @@ importers:
       '@dsh/theme-pennant':
         specifier: workspace:*
         version: link:packages/themes/pennant
+      '@dsh/theme-perler':
+        specifier: workspace:*
+        version: link:packages/themes/perler
       '@dsh/theme-petri':
         specifier: workspace:*
         version: link:packages/themes/petri
+      '@dsh/theme-phono':
+        specifier: workspace:*
+        version: link:packages/themes/phono
       '@dsh/theme-phosphor':
         specifier: workspace:*
         version: link:packages/themes/phosphor
@@ -728,9 +980,15 @@ importers:
       '@dsh/theme-picado':
         specifier: workspace:*
         version: link:packages/themes/picado
+      '@dsh/theme-pinata':
+        specifier: workspace:*
+        version: link:packages/themes/pinata
       '@dsh/theme-pinball':
         specifier: workspace:*
         version: link:packages/themes/pinball
+      '@dsh/theme-pingpong':
+        specifier: workspace:*
+        version: link:packages/themes/pingpong
       '@dsh/theme-pinstripe':
         specifier: workspace:*
         version: link:packages/themes/pinstripe
@@ -749,6 +1007,9 @@ importers:
       '@dsh/theme-plasma':
         specifier: workspace:*
         version: link:packages/themes/plasma
+      '@dsh/theme-plush':
+        specifier: workspace:*
+        version: link:packages/themes/plush
       '@dsh/theme-ply':
         specifier: workspace:*
         version: link:packages/themes/ply
@@ -764,6 +1025,9 @@ importers:
       '@dsh/theme-pool':
         specifier: workspace:*
         version: link:packages/themes/pool
+      '@dsh/theme-popup':
+        specifier: workspace:*
+        version: link:packages/themes/popup
       '@dsh/theme-portolan':
         specifier: workspace:*
         version: link:packages/themes/portolan
@@ -773,24 +1037,45 @@ importers:
       '@dsh/theme-pow':
         specifier: workspace:*
         version: link:packages/themes/pow
+      '@dsh/theme-prairie':
+        specifier: workspace:*
+        version: link:packages/themes/prairie
       '@dsh/theme-press':
         specifier: workspace:*
         version: link:packages/themes/press
+      '@dsh/theme-prism':
+        specifier: workspace:*
+        version: link:packages/themes/prism
+      '@dsh/theme-promenade':
+        specifier: workspace:*
+        version: link:packages/themes/promenade
       '@dsh/theme-psych':
         specifier: workspace:*
         version: link:packages/themes/psych
       '@dsh/theme-puff':
         specifier: workspace:*
         version: link:packages/themes/puff
+      '@dsh/theme-pullman':
+        specifier: workspace:*
+        version: link:packages/themes/pullman
       '@dsh/theme-pulp':
         specifier: workspace:*
         version: link:packages/themes/pulp
       '@dsh/theme-pulse':
         specifier: workspace:*
         version: link:packages/themes/pulse
+      '@dsh/theme-pump':
+        specifier: workspace:*
+        version: link:packages/themes/pump
       '@dsh/theme-punch':
         specifier: workspace:*
         version: link:packages/themes/punch
+      '@dsh/theme-putt':
+        specifier: workspace:*
+        version: link:packages/themes/putt
+      '@dsh/theme-pysanky':
+        specifier: workspace:*
+        version: link:packages/themes/pysanky
       '@dsh/theme-qr':
         specifier: workspace:*
         version: link:packages/themes/qr
@@ -809,6 +1094,9 @@ importers:
       '@dsh/theme-rain':
         specifier: workspace:*
         version: link:packages/themes/rain
+      '@dsh/theme-raku':
+        specifier: workspace:*
+        version: link:packages/themes/raku
       '@dsh/theme-ransom':
         specifier: workspace:*
         version: link:packages/themes/ransom
@@ -827,12 +1115,21 @@ importers:
       '@dsh/theme-reef':
         specifier: workspace:*
         version: link:packages/themes/reef
+      '@dsh/theme-regalia':
+        specifier: workspace:*
+        version: link:packages/themes/regalia
       '@dsh/theme-regatta':
         specifier: workspace:*
         version: link:packages/themes/regatta
       '@dsh/theme-relief':
         specifier: workspace:*
         version: link:packages/themes/relief
+      '@dsh/theme-resin':
+        specifier: workspace:*
+        version: link:packages/themes/resin
+      '@dsh/theme-rink':
+        specifier: workspace:*
+        version: link:packages/themes/rink
       '@dsh/theme-riso':
         specifier: workspace:*
         version: link:packages/themes/riso
@@ -842,6 +1139,9 @@ importers:
       '@dsh/theme-rococo':
         specifier: workspace:*
         version: link:packages/themes/rococo
+      '@dsh/theme-rosemaling':
+        specifier: workspace:*
+        version: link:packages/themes/rosemaling
       '@dsh/theme-rosette':
         specifier: workspace:*
         version: link:packages/themes/rosette
@@ -854,6 +1154,9 @@ importers:
       '@dsh/theme-rubberhose':
         specifier: workspace:*
         version: link:packages/themes/rubberhose
+      '@dsh/theme-rumpus':
+        specifier: workspace:*
+        version: link:packages/themes/rumpus
       '@dsh/theme-rune':
         specifier: workspace:*
         version: link:packages/themes/rune
@@ -866,6 +1169,9 @@ importers:
       '@dsh/theme-sakura':
         specifier: workspace:*
         version: link:packages/themes/sakura
+      '@dsh/theme-sardine':
+        specifier: workspace:*
+        version: link:packages/themes/sardine
       '@dsh/theme-sashiko':
         specifier: workspace:*
         version: link:packages/themes/sashiko
@@ -875,6 +1181,9 @@ importers:
       '@dsh/theme-sauna':
         specifier: workspace:*
         version: link:packages/themes/sauna
+      '@dsh/theme-savon':
+        specifier: workspace:*
+        version: link:packages/themes/savon
       '@dsh/theme-scoop':
         specifier: workspace:*
         version: link:packages/themes/scoop
@@ -896,6 +1205,9 @@ importers:
       '@dsh/theme-seal':
         specifier: workspace:*
         version: link:packages/themes/seal
+      '@dsh/theme-secession':
+        specifier: workspace:*
+        version: link:packages/themes/secession
       '@dsh/theme-seeds':
         specifier: workspace:*
         version: link:packages/themes/seeds
@@ -908,6 +1220,12 @@ importers:
       '@dsh/theme-shadowplay':
         specifier: workspace:*
         version: link:packages/themes/shadowplay
+      '@dsh/theme-shaker':
+        specifier: workspace:*
+        version: link:packages/themes/shaker
+      '@dsh/theme-shibori':
+        specifier: workspace:*
+        version: link:packages/themes/shibori
       '@dsh/theme-silent':
         specifier: workspace:*
         version: link:packages/themes/silent
@@ -923,6 +1241,12 @@ importers:
       '@dsh/theme-sliderule':
         specifier: workspace:*
         version: link:packages/themes/sliderule
+      '@dsh/theme-slime':
+        specifier: workspace:*
+        version: link:packages/themes/slime
+      '@dsh/theme-snare':
+        specifier: workspace:*
+        version: link:packages/themes/snare
       '@dsh/theme-sneaker':
         specifier: workspace:*
         version: link:packages/themes/sneaker
@@ -971,6 +1295,9 @@ importers:
       '@dsh/theme-steamer':
         specifier: workspace:*
         version: link:packages/themes/steamer
+      '@dsh/theme-steelpan':
+        specifier: workspace:*
+        version: link:packages/themes/steelpan
       '@dsh/theme-stela':
         specifier: workspace:*
         version: link:packages/themes/stela
@@ -980,21 +1307,39 @@ importers:
       '@dsh/theme-stomp':
         specifier: workspace:*
         version: link:packages/themes/stomp
+      '@dsh/theme-storyboard':
+        specifier: workspace:*
+        version: link:packages/themes/storyboard
+      '@dsh/theme-storybook':
+        specifier: workspace:*
+        version: link:packages/themes/storybook
       '@dsh/theme-strata':
         specifier: workspace:*
         version: link:packages/themes/strata
       '@dsh/theme-streamline':
         specifier: workspace:*
         version: link:packages/themes/streamline
+      '@dsh/theme-stringart':
+        specifier: workspace:*
+        version: link:packages/themes/stringart
       '@dsh/theme-stud':
         specifier: workspace:*
         version: link:packages/themes/stud
       '@dsh/theme-suds':
         specifier: workspace:*
         version: link:packages/themes/suds
+      '@dsh/theme-sundial':
+        specifier: workspace:*
+        version: link:packages/themes/sundial
+      '@dsh/theme-sunflower':
+        specifier: workspace:*
+        version: link:packages/themes/sunflower
       '@dsh/theme-surf':
         specifier: workspace:*
         version: link:packages/themes/surf
+      '@dsh/theme-suzani':
+        specifier: workspace:*
+        version: link:packages/themes/suzani
       '@dsh/theme-swatch':
         specifier: workspace:*
         version: link:packages/themes/swatch
@@ -1007,6 +1352,12 @@ importers:
       '@dsh/theme-tailor':
         specifier: workspace:*
         version: link:packages/themes/tailor
+      '@dsh/theme-tapa':
+        specifier: workspace:*
+        version: link:packages/themes/tapa
+      '@dsh/theme-tapestry':
+        specifier: workspace:*
+        version: link:packages/themes/tapestry
       '@dsh/theme-taproom':
         specifier: workspace:*
         version: link:packages/themes/taproom
@@ -1058,6 +1409,9 @@ importers:
       '@dsh/theme-till':
         specifier: workspace:*
         version: link:packages/themes/till
+      '@dsh/theme-timber':
+        specifier: workspace:*
+        version: link:packages/themes/timber
       '@dsh/theme-tin':
         specifier: workspace:*
         version: link:packages/themes/tin
@@ -1070,6 +1424,9 @@ importers:
       '@dsh/theme-tone':
         specifier: workspace:*
         version: link:packages/themes/tone
+      '@dsh/theme-topiary':
+        specifier: workspace:*
+        version: link:packages/themes/topiary
       '@dsh/theme-tortoise':
         specifier: workspace:*
         version: link:packages/themes/tortoise
@@ -1079,6 +1436,9 @@ importers:
       '@dsh/theme-transit':
         specifier: workspace:*
         version: link:packages/themes/transit
+      '@dsh/theme-treehouse':
+        specifier: workspace:*
+        version: link:packages/themes/treehouse
       '@dsh/theme-triplicate':
         specifier: workspace:*
         version: link:packages/themes/triplicate
@@ -1094,12 +1454,18 @@ importers:
       '@dsh/theme-tube':
         specifier: workspace:*
         version: link:packages/themes/tube
+      '@dsh/theme-tweed':
+        specifier: workspace:*
+        version: link:packages/themes/tweed
       '@dsh/theme-typebar':
         specifier: workspace:*
         version: link:packages/themes/typebar
       '@dsh/theme-ukiyo':
         specifier: workspace:*
         version: link:packages/themes/ukiyo
+      '@dsh/theme-valentine':
+        specifier: workspace:*
+        version: link:packages/themes/valentine
       '@dsh/theme-vapor':
         specifier: workspace:*
         version: link:packages/themes/vapor
@@ -1109,6 +1475,9 @@ importers:
       '@dsh/theme-vault':
         specifier: workspace:*
         version: link:packages/themes/vault
+      '@dsh/theme-velo':
+        specifier: workspace:*
+        version: link:packages/themes/velo
       '@dsh/theme-vend':
         specifier: workspace:*
         version: link:packages/themes/vend
@@ -1118,6 +1487,9 @@ importers:
       '@dsh/theme-vesper':
         specifier: workspace:*
         version: link:packages/themes/vesper
+      '@dsh/theme-vfd':
+        specifier: workspace:*
+        version: link:packages/themes/vfd
       '@dsh/theme-vhs':
         specifier: workspace:*
         version: link:packages/themes/vhs
@@ -1145,15 +1517,27 @@ importers:
       '@dsh/theme-whiteboard':
         specifier: workspace:*
         version: link:packages/themes/whiteboard
+      '@dsh/theme-willow':
+        specifier: workspace:*
+        version: link:packages/themes/willow
+      '@dsh/theme-windbreaker':
+        specifier: workspace:*
+        version: link:packages/themes/windbreaker
       '@dsh/theme-wire':
         specifier: workspace:*
         version: link:packages/themes/wire
+      '@dsh/theme-wireless':
+        specifier: workspace:*
+        version: link:packages/themes/wireless
       '@dsh/theme-wrap':
         specifier: workspace:*
         version: link:packages/themes/wrap
       '@dsh/theme-xray':
         specifier: workspace:*
         version: link:packages/themes/xray
+      '@dsh/theme-yurt':
+        specifier: workspace:*
+        version: link:packages/themes/yurt
       '@dsh/theme-zest':
         specifier: workspace:*
         version: link:packages/themes/zest
@@ -1178,15 +1562,24 @@ importers:
       '@dsh/theme-abacus':
         specifier: workspace:*
         version: link:../../packages/themes/abacus
+      '@dsh/theme-absinthe':
+        specifier: workspace:*
+        version: link:../../packages/themes/absinthe
       '@dsh/theme-abyss':
         specifier: workspace:*
         version: link:../../packages/themes/abyss
+      '@dsh/theme-accordion':
+        specifier: workspace:*
+        version: link:../../packages/themes/accordion
       '@dsh/theme-acid':
         specifier: workspace:*
         version: link:../../packages/themes/acid
       '@dsh/theme-aero':
         specifier: workspace:*
         version: link:../../packages/themes/aero
+      '@dsh/theme-aerobics':
+        specifier: workspace:*
+        version: link:../../packages/themes/aerobics
       '@dsh/theme-agit':
         specifier: workspace:*
         version: link:../../packages/themes/agit
@@ -1199,18 +1592,36 @@ importers:
       '@dsh/theme-alchemy':
         specifier: workspace:*
         version: link:../../packages/themes/alchemy
+      '@dsh/theme-alebrije':
+        specifier: workspace:*
+        version: link:../../packages/themes/alebrije
       '@dsh/theme-alley':
         specifier: workspace:*
         version: link:../../packages/themes/alley
+      '@dsh/theme-allsorts':
+        specifier: workspace:*
+        version: link:../../packages/themes/allsorts
       '@dsh/theme-almanac':
         specifier: workspace:*
         version: link:../../packages/themes/almanac
+      '@dsh/theme-alpine':
+        specifier: workspace:*
+        version: link:../../packages/themes/alpine
       '@dsh/theme-amphora':
         specifier: workspace:*
         version: link:../../packages/themes/amphora
+      '@dsh/theme-anaglyph':
+        specifier: workspace:*
+        version: link:../../packages/themes/anaglyph
       '@dsh/theme-anatomy':
         specifier: workspace:*
         version: link:../../packages/themes/anatomy
+      '@dsh/theme-ankara':
+        specifier: workspace:*
+        version: link:../../packages/themes/ankara
+      '@dsh/theme-anodize':
+        specifier: workspace:*
+        version: link:../../packages/themes/anodize
       '@dsh/theme-apothecary':
         specifier: workspace:*
         version: link:../../packages/themes/apothecary
@@ -1226,6 +1637,9 @@ importers:
       '@dsh/theme-aviary':
         specifier: workspace:*
         version: link:../../packages/themes/aviary
+      '@dsh/theme-backgammon':
+        specifier: workspace:*
+        version: link:../../packages/themes/backgammon
       '@dsh/theme-bakery':
         specifier: workspace:*
         version: link:../../packages/themes/bakery
@@ -1241,9 +1655,15 @@ importers:
       '@dsh/theme-barn':
         specifier: workspace:*
         version: link:../../packages/themes/barn
+      '@dsh/theme-barnstorm':
+        specifier: workspace:*
+        version: link:../../packages/themes/barnstorm
       '@dsh/theme-batik':
         specifier: workspace:*
         version: link:../../packages/themes/batik
+      '@dsh/theme-bayou':
+        specifier: workspace:*
+        version: link:../../packages/themes/bayou
       '@dsh/theme-bebop':
         specifier: workspace:*
         version: link:../../packages/themes/bebop
@@ -1259,30 +1679,51 @@ importers:
       '@dsh/theme-bezel':
         specifier: workspace:*
         version: link:../../packages/themes/bezel
+      '@dsh/theme-bib':
+        specifier: workspace:*
+        version: link:../../packages/themes/bib
       '@dsh/theme-bigtop':
         specifier: workspace:*
         version: link:../../packages/themes/bigtop
       '@dsh/theme-bingo':
         specifier: workspace:*
         version: link:../../packages/themes/bingo
+      '@dsh/theme-birthday':
+        specifier: workspace:*
+        version: link:../../packages/themes/birthday
+      '@dsh/theme-biscuit':
+        specifier: workspace:*
+        version: link:../../packages/themes/biscuit
       '@dsh/theme-blinds':
         specifier: workspace:*
         version: link:../../packages/themes/blinds
+      '@dsh/theme-blockprint':
+        specifier: workspace:*
+        version: link:../../packages/themes/blockprint
       '@dsh/theme-blocks':
         specifier: workspace:*
         version: link:../../packages/themes/blocks
       '@dsh/theme-blueprint':
         specifier: workspace:*
         version: link:../../packages/themes/blueprint
+      '@dsh/theme-boardwalk':
+        specifier: workspace:*
+        version: link:../../packages/themes/boardwalk
       '@dsh/theme-boba':
         specifier: workspace:*
         version: link:../../packages/themes/boba
+      '@dsh/theme-bodega':
+        specifier: workspace:*
+        version: link:../../packages/themes/bodega
       '@dsh/theme-bojagi':
         specifier: workspace:*
         version: link:../../packages/themes/bojagi
       '@dsh/theme-bonsai':
         specifier: workspace:*
         version: link:../../packages/themes/bonsai
+      '@dsh/theme-boombox':
+        specifier: workspace:*
+        version: link:../../packages/themes/boombox
       '@dsh/theme-botanica':
         specifier: workspace:*
         version: link:../../packages/themes/botanica
@@ -1316,12 +1757,21 @@ importers:
       '@dsh/theme-candle':
         specifier: workspace:*
         version: link:../../packages/themes/candle
+      '@dsh/theme-candyfloss':
+        specifier: workspace:*
+        version: link:../../packages/themes/candyfloss
       '@dsh/theme-capsule':
         specifier: workspace:*
         version: link:../../packages/themes/capsule
+      '@dsh/theme-carbon':
+        specifier: workspace:*
+        version: link:../../packages/themes/carbon
       '@dsh/theme-cargo':
         specifier: workspace:*
         version: link:../../packages/themes/cargo
+      '@dsh/theme-carousel':
+        specifier: workspace:*
+        version: link:../../packages/themes/carousel
       '@dsh/theme-carpet':
         specifier: workspace:*
         version: link:../../packages/themes/carpet
@@ -1334,12 +1784,24 @@ importers:
       '@dsh/theme-cave':
         specifier: workspace:*
         version: link:../../packages/themes/cave
+      '@dsh/theme-cel':
+        specifier: workspace:*
+        version: link:../../packages/themes/cel
+      '@dsh/theme-celadon':
+        specifier: workspace:*
+        version: link:../../packages/themes/celadon
       '@dsh/theme-cell':
         specifier: workspace:*
         version: link:../../packages/themes/cell
       '@dsh/theme-cellar':
         specifier: workspace:*
         version: link:../../packages/themes/cellar
+      '@dsh/theme-cereal':
+        specifier: workspace:*
+        version: link:../../packages/themes/cereal
+      '@dsh/theme-charcoal':
+        specifier: workspace:*
+        version: link:../../packages/themes/charcoal
       '@dsh/theme-cheque':
         specifier: workspace:*
         version: link:../../packages/themes/cheque
@@ -1349,6 +1811,9 @@ importers:
       '@dsh/theme-clarity':
         specifier: workspace:*
         version: link:../../packages/themes/clarity
+      '@dsh/theme-claw':
+        specifier: workspace:*
+        version: link:../../packages/themes/claw
       '@dsh/theme-cloisonne':
         specifier: workspace:*
         version: link:../../packages/themes/cloisonne
@@ -1382,6 +1847,12 @@ importers:
       '@dsh/theme-coupon':
         specifier: workspace:*
         version: link:../../packages/themes/coupon
+      '@dsh/theme-court':
+        specifier: workspace:*
+        version: link:../../packages/themes/court
+      '@dsh/theme-craftsman':
+        specifier: workspace:*
+        version: link:../../packages/themes/craftsman
       '@dsh/theme-crate':
         specifier: workspace:*
         version: link:../../packages/themes/crate
@@ -1400,6 +1871,9 @@ importers:
       '@dsh/theme-cue':
         specifier: workspace:*
         version: link:../../packages/themes/cue
+      '@dsh/theme-cuneiform':
+        specifier: workspace:*
+        version: link:../../packages/themes/cuneiform
       '@dsh/theme-cutout':
         specifier: workspace:*
         version: link:../../packages/themes/cutout
@@ -1415,6 +1889,9 @@ importers:
       '@dsh/theme-dancheong':
         specifier: workspace:*
         version: link:../../packages/themes/dancheong
+      '@dsh/theme-dandelion':
+        specifier: workspace:*
+        version: link:../../packages/themes/dandelion
       '@dsh/theme-darkroom':
         specifier: workspace:*
         version: link:../../packages/themes/darkroom
@@ -1436,9 +1913,18 @@ importers:
       '@dsh/theme-detour':
         specifier: workspace:*
         version: link:../../packages/themes/detour
+      '@dsh/theme-dew':
+        specifier: workspace:*
+        version: link:../../packages/themes/dew
       '@dsh/theme-dial':
         specifier: workspace:*
         version: link:../../packages/themes/dial
+      '@dsh/theme-diesel':
+        specifier: workspace:*
+        version: link:../../packages/themes/diesel
+      '@dsh/theme-dig':
+        specifier: workspace:*
+        version: link:../../packages/themes/dig
       '@dsh/theme-directory':
         specifier: workspace:*
         version: link:../../packages/themes/directory
@@ -1448,6 +1934,9 @@ importers:
       '@dsh/theme-ditto':
         specifier: workspace:*
         version: link:../../packages/themes/ditto
+      '@dsh/theme-dollhouse':
+        specifier: workspace:*
+        version: link:../../packages/themes/dollhouse
       '@dsh/theme-domino':
         specifier: workspace:*
         version: link:../../packages/themes/domino
@@ -1457,6 +1946,9 @@ importers:
       '@dsh/theme-dossier':
         specifier: workspace:*
         version: link:../../packages/themes/dossier
+      '@dsh/theme-drivein':
+        specifier: workspace:*
+        version: link:../../packages/themes/drivein
       '@dsh/theme-dugout':
         specifier: workspace:*
         version: link:../../packages/themes/dugout
@@ -1466,6 +1958,9 @@ importers:
       '@dsh/theme-ebru':
         specifier: workspace:*
         version: link:../../packages/themes/ebru
+      '@dsh/theme-eclipse':
+        specifier: workspace:*
+        version: link:../../packages/themes/eclipse
       '@dsh/theme-element':
         specifier: workspace:*
         version: link:../../packages/themes/element
@@ -1484,6 +1979,12 @@ importers:
       '@dsh/theme-eyechart':
         specifier: workspace:*
         version: link:../../packages/themes/eyechart
+      '@dsh/theme-fauve':
+        specifier: workspace:*
+        version: link:../../packages/themes/fauve
+      '@dsh/theme-felt':
+        specifier: workspace:*
+        version: link:../../packages/themes/felt
       '@dsh/theme-filament':
         specifier: workspace:*
         version: link:../../packages/themes/filament
@@ -1496,6 +1997,9 @@ importers:
       '@dsh/theme-fjord':
         specifier: workspace:*
         version: link:../../packages/themes/fjord
+      '@dsh/theme-flamingo':
+        specifier: workspace:*
+        version: link:../../packages/themes/flamingo
       '@dsh/theme-flap':
         specifier: workspace:*
         version: link:../../packages/themes/flap
@@ -1508,6 +2012,12 @@ importers:
       '@dsh/theme-floppy':
         specifier: workspace:*
         version: link:../../packages/themes/floppy
+      '@dsh/theme-florist':
+        specifier: workspace:*
+        version: link:../../packages/themes/florist
+      '@dsh/theme-foliage':
+        specifier: workspace:*
+        version: link:../../packages/themes/foliage
       '@dsh/theme-folio':
         specifier: workspace:*
         version: link:../../packages/themes/folio
@@ -1529,9 +2039,18 @@ importers:
       '@dsh/theme-fuse':
         specifier: workspace:*
         version: link:../../packages/themes/fuse
+      '@dsh/theme-galley':
+        specifier: workspace:*
+        version: link:../../packages/themes/galley
       '@dsh/theme-gambit':
         specifier: workspace:*
         version: link:../../packages/themes/gambit
+      '@dsh/theme-gamelan':
+        specifier: workspace:*
+        version: link:../../packages/themes/gamelan
+      '@dsh/theme-gauge':
+        specifier: workspace:*
+        version: link:../../packages/themes/gauge
       '@dsh/theme-gazette':
         specifier: workspace:*
         version: link:../../packages/themes/gazette
@@ -1547,9 +2066,15 @@ importers:
       '@dsh/theme-girih':
         specifier: workspace:*
         version: link:../../packages/themes/girih
+      '@dsh/theme-glam':
+        specifier: workspace:*
+        version: link:../../packages/themes/glam
       '@dsh/theme-glasshouse':
         specifier: workspace:*
         version: link:../../packages/themes/glasshouse
+      '@dsh/theme-globe':
+        specifier: workspace:*
+        version: link:../../packages/themes/globe
       '@dsh/theme-goban':
         specifier: workspace:*
         version: link:../../packages/themes/goban
@@ -1559,9 +2084,15 @@ importers:
       '@dsh/theme-graphite':
         specifier: workspace:*
         version: link:../../packages/themes/graphite
+      '@dsh/theme-greetings':
+        specifier: workspace:*
+        version: link:../../packages/themes/greetings
       '@dsh/theme-grid':
         specifier: workspace:*
         version: link:../../packages/themes/grid
+      '@dsh/theme-gridiron':
+        specifier: workspace:*
+        version: link:../../packages/themes/gridiron
       '@dsh/theme-grit':
         specifier: workspace:*
         version: link:../../packages/themes/grit
@@ -1580,6 +2111,12 @@ importers:
       '@dsh/theme-harbor':
         specifier: workspace:*
         version: link:../../packages/themes/harbor
+      '@dsh/theme-havana':
+        specifier: workspace:*
+        version: link:../../packages/themes/havana
+      '@dsh/theme-helix':
+        specifier: workspace:*
+        version: link:../../packages/themes/helix
       '@dsh/theme-hello':
         specifier: workspace:*
         version: link:../../packages/themes/hello
@@ -1589,9 +2126,15 @@ importers:
       '@dsh/theme-herald':
         specifier: workspace:*
         version: link:../../packages/themes/herald
+      '@dsh/theme-hexsign':
+        specifier: workspace:*
+        version: link:../../packages/themes/hexsign
       '@dsh/theme-hifi':
         specifier: workspace:*
         version: link:../../packages/themes/hifi
+      '@dsh/theme-highlighter':
+        specifier: workspace:*
+        version: link:../../packages/themes/highlighter
       '@dsh/theme-highway':
         specifier: workspace:*
         version: link:../../packages/themes/highway
@@ -1610,6 +2153,12 @@ importers:
       '@dsh/theme-hotrod':
         specifier: workspace:*
         version: link:../../packages/themes/hotrod
+      '@dsh/theme-hotsauce':
+        specifier: workspace:*
+        version: link:../../packages/themes/hotsauce
+      '@dsh/theme-houndstooth':
+        specifier: workspace:*
+        version: link:../../packages/themes/houndstooth
       '@dsh/theme-hourglass':
         specifier: workspace:*
         version: link:../../packages/themes/hourglass
@@ -1634,6 +2183,9 @@ importers:
       '@dsh/theme-isobar':
         specifier: workspace:*
         version: link:../../packages/themes/isobar
+      '@dsh/theme-jadeite':
+        specifier: workspace:*
+        version: link:../../packages/themes/jadeite
       '@dsh/theme-jali':
         specifier: workspace:*
         version: link:../../packages/themes/jali
@@ -1652,6 +2204,9 @@ importers:
       '@dsh/theme-jukebox':
         specifier: workspace:*
         version: link:../../packages/themes/jukebox
+      '@dsh/theme-jungle':
+        specifier: workspace:*
+        version: link:../../packages/themes/jungle
       '@dsh/theme-kaleido':
         specifier: workspace:*
         version: link:../../packages/themes/kaleido
@@ -1664,6 +2219,9 @@ importers:
       '@dsh/theme-kente':
         specifier: workspace:*
         version: link:../../packages/themes/kente
+      '@dsh/theme-keycap':
+        specifier: workspace:*
+        version: link:../../packages/themes/keycap
       '@dsh/theme-kilim':
         specifier: workspace:*
         version: link:../../packages/themes/kilim
@@ -1712,9 +2270,15 @@ importers:
       '@dsh/theme-leadlight':
         specifier: workspace:*
         version: link:../../packages/themes/leadlight
+      '@dsh/theme-led':
+        specifier: workspace:*
+        version: link:../../packages/themes/led
       '@dsh/theme-ledger':
         specifier: workspace:*
         version: link:../../packages/themes/ledger
+      '@dsh/theme-legalpad':
+        specifier: workspace:*
+        version: link:../../packages/themes/legalpad
       '@dsh/theme-leopard':
         specifier: workspace:*
         version: link:../../packages/themes/leopard
@@ -1724,9 +2288,18 @@ importers:
       '@dsh/theme-license':
         specifier: workspace:*
         version: link:../../packages/themes/license
+      '@dsh/theme-lichen':
+        specifier: workspace:*
+        version: link:../../packages/themes/lichen
+      '@dsh/theme-lifeguard':
+        specifier: workspace:*
+        version: link:../../packages/themes/lifeguard
       '@dsh/theme-lift':
         specifier: workspace:*
         version: link:../../packages/themes/lift
+      '@dsh/theme-lighthouse':
+        specifier: workspace:*
+        version: link:../../packages/themes/lighthouse
       '@dsh/theme-links':
         specifier: workspace:*
         version: link:../../packages/themes/links
@@ -1751,6 +2324,9 @@ importers:
       '@dsh/theme-lucha':
         specifier: workspace:*
         version: link:../../packages/themes/lucha
+      '@dsh/theme-lunar':
+        specifier: workspace:*
+        version: link:../../packages/themes/lunar
       '@dsh/theme-macrame':
         specifier: workspace:*
         version: link:../../packages/themes/macrame
@@ -1766,15 +2342,24 @@ importers:
       '@dsh/theme-marble':
         specifier: workspace:*
         version: link:../../packages/themes/marble
+      '@dsh/theme-marbles':
+        specifier: workspace:*
+        version: link:../../packages/themes/marbles
       '@dsh/theme-mardi':
         specifier: workspace:*
         version: link:../../packages/themes/mardi
+      '@dsh/theme-marigold':
+        specifier: workspace:*
+        version: link:../../packages/themes/marigold
       '@dsh/theme-marquee':
         specifier: workspace:*
         version: link:../../packages/themes/marquee
       '@dsh/theme-match':
         specifier: workspace:*
         version: link:../../packages/themes/match
+      '@dsh/theme-matcha':
+        specifier: workspace:*
+        version: link:../../packages/themes/matcha
       '@dsh/theme-matryoshka':
         specifier: workspace:*
         version: link:../../packages/themes/matryoshka
@@ -1784,9 +2369,15 @@ importers:
       '@dsh/theme-merit':
         specifier: workspace:*
         version: link:../../packages/themes/merit
+      '@dsh/theme-mesa':
+        specifier: workspace:*
+        version: link:../../packages/themes/mesa
       '@dsh/theme-metro':
         specifier: workspace:*
         version: link:../../packages/themes/metro
+      '@dsh/theme-microfiche':
+        specifier: workspace:*
+        version: link:../../packages/themes/microfiche
       '@dsh/theme-mint':
         specifier: workspace:*
         version: link:../../packages/themes/mint
@@ -1796,6 +2387,12 @@ importers:
       '@dsh/theme-mixtape':
         specifier: workspace:*
         version: link:../../packages/themes/mixtape
+      '@dsh/theme-mod':
+        specifier: workspace:*
+        version: link:../../packages/themes/mod
+      '@dsh/theme-mola':
+        specifier: workspace:*
+        version: link:../../packages/themes/mola
       '@dsh/theme-morpho':
         specifier: workspace:*
         version: link:../../packages/themes/morpho
@@ -1814,12 +2411,27 @@ importers:
       '@dsh/theme-murano':
         specifier: workspace:*
         version: link:../../packages/themes/murano
+      '@dsh/theme-musicbox':
+        specifier: workspace:*
+        version: link:../../packages/themes/musicbox
       '@dsh/theme-nacre':
         specifier: workspace:*
         version: link:../../packages/themes/nacre
       '@dsh/theme-narrowboat':
         specifier: workspace:*
         version: link:../../packages/themes/narrowboat
+      '@dsh/theme-ndebele':
+        specifier: workspace:*
+        version: link:../../packages/themes/ndebele
+      '@dsh/theme-nebula':
+        specifier: workspace:*
+        version: link:../../packages/themes/nebula
+      '@dsh/theme-neoprene':
+        specifier: workspace:*
+        version: link:../../packages/themes/neoprene
+      '@dsh/theme-nib':
+        specifier: workspace:*
+        version: link:../../packages/themes/nib
       '@dsh/theme-nile':
         specifier: workspace:*
         version: link:../../packages/themes/nile
@@ -1841,6 +2453,9 @@ importers:
       '@dsh/theme-obsidian':
         specifier: workspace:*
         version: link:../../packages/themes/obsidian
+      '@dsh/theme-olive':
+        specifier: workspace:*
+        version: link:../../packages/themes/olive
       '@dsh/theme-optic':
         specifier: workspace:*
         version: link:../../packages/themes/optic
@@ -1850,6 +2465,9 @@ importers:
       '@dsh/theme-origami':
         specifier: workspace:*
         version: link:../../packages/themes/origami
+      '@dsh/theme-orrery':
+        specifier: workspace:*
+        version: link:../../packages/themes/orrery
       '@dsh/theme-otomi':
         specifier: workspace:*
         version: link:../../packages/themes/otomi
@@ -1859,12 +2477,24 @@ importers:
       '@dsh/theme-paisley':
         specifier: workspace:*
         version: link:../../packages/themes/paisley
+      '@dsh/theme-paperdoll':
+        specifier: workspace:*
+        version: link:../../packages/themes/paperdoll
+      '@dsh/theme-parasol':
+        specifier: workspace:*
+        version: link:../../packages/themes/parasol
+      '@dsh/theme-parfum':
+        specifier: workspace:*
+        version: link:../../packages/themes/parfum
       '@dsh/theme-parquet':
         specifier: workspace:*
         version: link:../../packages/themes/parquet
       '@dsh/theme-passport':
         specifier: workspace:*
         version: link:../../packages/themes/passport
+      '@dsh/theme-pastels':
+        specifier: workspace:*
+        version: link:../../packages/themes/pastels
       '@dsh/theme-patch':
         specifier: workspace:*
         version: link:../../packages/themes/patch
@@ -1877,9 +2507,15 @@ importers:
       '@dsh/theme-pennant':
         specifier: workspace:*
         version: link:../../packages/themes/pennant
+      '@dsh/theme-perler':
+        specifier: workspace:*
+        version: link:../../packages/themes/perler
       '@dsh/theme-petri':
         specifier: workspace:*
         version: link:../../packages/themes/petri
+      '@dsh/theme-phono':
+        specifier: workspace:*
+        version: link:../../packages/themes/phono
       '@dsh/theme-phosphor':
         specifier: workspace:*
         version: link:../../packages/themes/phosphor
@@ -1892,9 +2528,15 @@ importers:
       '@dsh/theme-picado':
         specifier: workspace:*
         version: link:../../packages/themes/picado
+      '@dsh/theme-pinata':
+        specifier: workspace:*
+        version: link:../../packages/themes/pinata
       '@dsh/theme-pinball':
         specifier: workspace:*
         version: link:../../packages/themes/pinball
+      '@dsh/theme-pingpong':
+        specifier: workspace:*
+        version: link:../../packages/themes/pingpong
       '@dsh/theme-pinstripe':
         specifier: workspace:*
         version: link:../../packages/themes/pinstripe
@@ -1913,6 +2555,9 @@ importers:
       '@dsh/theme-plasma':
         specifier: workspace:*
         version: link:../../packages/themes/plasma
+      '@dsh/theme-plush':
+        specifier: workspace:*
+        version: link:../../packages/themes/plush
       '@dsh/theme-ply':
         specifier: workspace:*
         version: link:../../packages/themes/ply
@@ -1928,6 +2573,9 @@ importers:
       '@dsh/theme-pool':
         specifier: workspace:*
         version: link:../../packages/themes/pool
+      '@dsh/theme-popup':
+        specifier: workspace:*
+        version: link:../../packages/themes/popup
       '@dsh/theme-portolan':
         specifier: workspace:*
         version: link:../../packages/themes/portolan
@@ -1937,24 +2585,45 @@ importers:
       '@dsh/theme-pow':
         specifier: workspace:*
         version: link:../../packages/themes/pow
+      '@dsh/theme-prairie':
+        specifier: workspace:*
+        version: link:../../packages/themes/prairie
       '@dsh/theme-press':
         specifier: workspace:*
         version: link:../../packages/themes/press
+      '@dsh/theme-prism':
+        specifier: workspace:*
+        version: link:../../packages/themes/prism
+      '@dsh/theme-promenade':
+        specifier: workspace:*
+        version: link:../../packages/themes/promenade
       '@dsh/theme-psych':
         specifier: workspace:*
         version: link:../../packages/themes/psych
       '@dsh/theme-puff':
         specifier: workspace:*
         version: link:../../packages/themes/puff
+      '@dsh/theme-pullman':
+        specifier: workspace:*
+        version: link:../../packages/themes/pullman
       '@dsh/theme-pulp':
         specifier: workspace:*
         version: link:../../packages/themes/pulp
       '@dsh/theme-pulse':
         specifier: workspace:*
         version: link:../../packages/themes/pulse
+      '@dsh/theme-pump':
+        specifier: workspace:*
+        version: link:../../packages/themes/pump
       '@dsh/theme-punch':
         specifier: workspace:*
         version: link:../../packages/themes/punch
+      '@dsh/theme-putt':
+        specifier: workspace:*
+        version: link:../../packages/themes/putt
+      '@dsh/theme-pysanky':
+        specifier: workspace:*
+        version: link:../../packages/themes/pysanky
       '@dsh/theme-qr':
         specifier: workspace:*
         version: link:../../packages/themes/qr
@@ -1973,6 +2642,9 @@ importers:
       '@dsh/theme-rain':
         specifier: workspace:*
         version: link:../../packages/themes/rain
+      '@dsh/theme-raku':
+        specifier: workspace:*
+        version: link:../../packages/themes/raku
       '@dsh/theme-ransom':
         specifier: workspace:*
         version: link:../../packages/themes/ransom
@@ -1991,12 +2663,21 @@ importers:
       '@dsh/theme-reef':
         specifier: workspace:*
         version: link:../../packages/themes/reef
+      '@dsh/theme-regalia':
+        specifier: workspace:*
+        version: link:../../packages/themes/regalia
       '@dsh/theme-regatta':
         specifier: workspace:*
         version: link:../../packages/themes/regatta
       '@dsh/theme-relief':
         specifier: workspace:*
         version: link:../../packages/themes/relief
+      '@dsh/theme-resin':
+        specifier: workspace:*
+        version: link:../../packages/themes/resin
+      '@dsh/theme-rink':
+        specifier: workspace:*
+        version: link:../../packages/themes/rink
       '@dsh/theme-riso':
         specifier: workspace:*
         version: link:../../packages/themes/riso
@@ -2006,6 +2687,9 @@ importers:
       '@dsh/theme-rococo':
         specifier: workspace:*
         version: link:../../packages/themes/rococo
+      '@dsh/theme-rosemaling':
+        specifier: workspace:*
+        version: link:../../packages/themes/rosemaling
       '@dsh/theme-rosette':
         specifier: workspace:*
         version: link:../../packages/themes/rosette
@@ -2018,6 +2702,9 @@ importers:
       '@dsh/theme-rubberhose':
         specifier: workspace:*
         version: link:../../packages/themes/rubberhose
+      '@dsh/theme-rumpus':
+        specifier: workspace:*
+        version: link:../../packages/themes/rumpus
       '@dsh/theme-rune':
         specifier: workspace:*
         version: link:../../packages/themes/rune
@@ -2030,6 +2717,9 @@ importers:
       '@dsh/theme-sakura':
         specifier: workspace:*
         version: link:../../packages/themes/sakura
+      '@dsh/theme-sardine':
+        specifier: workspace:*
+        version: link:../../packages/themes/sardine
       '@dsh/theme-sashiko':
         specifier: workspace:*
         version: link:../../packages/themes/sashiko
@@ -2039,6 +2729,9 @@ importers:
       '@dsh/theme-sauna':
         specifier: workspace:*
         version: link:../../packages/themes/sauna
+      '@dsh/theme-savon':
+        specifier: workspace:*
+        version: link:../../packages/themes/savon
       '@dsh/theme-scoop':
         specifier: workspace:*
         version: link:../../packages/themes/scoop
@@ -2060,6 +2753,9 @@ importers:
       '@dsh/theme-seal':
         specifier: workspace:*
         version: link:../../packages/themes/seal
+      '@dsh/theme-secession':
+        specifier: workspace:*
+        version: link:../../packages/themes/secession
       '@dsh/theme-seeds':
         specifier: workspace:*
         version: link:../../packages/themes/seeds
@@ -2072,6 +2768,12 @@ importers:
       '@dsh/theme-shadowplay':
         specifier: workspace:*
         version: link:../../packages/themes/shadowplay
+      '@dsh/theme-shaker':
+        specifier: workspace:*
+        version: link:../../packages/themes/shaker
+      '@dsh/theme-shibori':
+        specifier: workspace:*
+        version: link:../../packages/themes/shibori
       '@dsh/theme-silent':
         specifier: workspace:*
         version: link:../../packages/themes/silent
@@ -2087,6 +2789,12 @@ importers:
       '@dsh/theme-sliderule':
         specifier: workspace:*
         version: link:../../packages/themes/sliderule
+      '@dsh/theme-slime':
+        specifier: workspace:*
+        version: link:../../packages/themes/slime
+      '@dsh/theme-snare':
+        specifier: workspace:*
+        version: link:../../packages/themes/snare
       '@dsh/theme-sneaker':
         specifier: workspace:*
         version: link:../../packages/themes/sneaker
@@ -2135,6 +2843,9 @@ importers:
       '@dsh/theme-steamer':
         specifier: workspace:*
         version: link:../../packages/themes/steamer
+      '@dsh/theme-steelpan':
+        specifier: workspace:*
+        version: link:../../packages/themes/steelpan
       '@dsh/theme-stela':
         specifier: workspace:*
         version: link:../../packages/themes/stela
@@ -2144,21 +2855,39 @@ importers:
       '@dsh/theme-stomp':
         specifier: workspace:*
         version: link:../../packages/themes/stomp
+      '@dsh/theme-storyboard':
+        specifier: workspace:*
+        version: link:../../packages/themes/storyboard
+      '@dsh/theme-storybook':
+        specifier: workspace:*
+        version: link:../../packages/themes/storybook
       '@dsh/theme-strata':
         specifier: workspace:*
         version: link:../../packages/themes/strata
       '@dsh/theme-streamline':
         specifier: workspace:*
         version: link:../../packages/themes/streamline
+      '@dsh/theme-stringart':
+        specifier: workspace:*
+        version: link:../../packages/themes/stringart
       '@dsh/theme-stud':
         specifier: workspace:*
         version: link:../../packages/themes/stud
       '@dsh/theme-suds':
         specifier: workspace:*
         version: link:../../packages/themes/suds
+      '@dsh/theme-sundial':
+        specifier: workspace:*
+        version: link:../../packages/themes/sundial
+      '@dsh/theme-sunflower':
+        specifier: workspace:*
+        version: link:../../packages/themes/sunflower
       '@dsh/theme-surf':
         specifier: workspace:*
         version: link:../../packages/themes/surf
+      '@dsh/theme-suzani':
+        specifier: workspace:*
+        version: link:../../packages/themes/suzani
       '@dsh/theme-swatch':
         specifier: workspace:*
         version: link:../../packages/themes/swatch
@@ -2171,6 +2900,12 @@ importers:
       '@dsh/theme-tailor':
         specifier: workspace:*
         version: link:../../packages/themes/tailor
+      '@dsh/theme-tapa':
+        specifier: workspace:*
+        version: link:../../packages/themes/tapa
+      '@dsh/theme-tapestry':
+        specifier: workspace:*
+        version: link:../../packages/themes/tapestry
       '@dsh/theme-taproom':
         specifier: workspace:*
         version: link:../../packages/themes/taproom
@@ -2222,6 +2957,9 @@ importers:
       '@dsh/theme-till':
         specifier: workspace:*
         version: link:../../packages/themes/till
+      '@dsh/theme-timber':
+        specifier: workspace:*
+        version: link:../../packages/themes/timber
       '@dsh/theme-tin':
         specifier: workspace:*
         version: link:../../packages/themes/tin
@@ -2234,6 +2972,9 @@ importers:
       '@dsh/theme-tone':
         specifier: workspace:*
         version: link:../../packages/themes/tone
+      '@dsh/theme-topiary':
+        specifier: workspace:*
+        version: link:../../packages/themes/topiary
       '@dsh/theme-tortoise':
         specifier: workspace:*
         version: link:../../packages/themes/tortoise
@@ -2243,6 +2984,9 @@ importers:
       '@dsh/theme-transit':
         specifier: workspace:*
         version: link:../../packages/themes/transit
+      '@dsh/theme-treehouse':
+        specifier: workspace:*
+        version: link:../../packages/themes/treehouse
       '@dsh/theme-triplicate':
         specifier: workspace:*
         version: link:../../packages/themes/triplicate
@@ -2258,12 +3002,18 @@ importers:
       '@dsh/theme-tube':
         specifier: workspace:*
         version: link:../../packages/themes/tube
+      '@dsh/theme-tweed':
+        specifier: workspace:*
+        version: link:../../packages/themes/tweed
       '@dsh/theme-typebar':
         specifier: workspace:*
         version: link:../../packages/themes/typebar
       '@dsh/theme-ukiyo':
         specifier: workspace:*
         version: link:../../packages/themes/ukiyo
+      '@dsh/theme-valentine':
+        specifier: workspace:*
+        version: link:../../packages/themes/valentine
       '@dsh/theme-vapor':
         specifier: workspace:*
         version: link:../../packages/themes/vapor
@@ -2273,6 +3023,9 @@ importers:
       '@dsh/theme-vault':
         specifier: workspace:*
         version: link:../../packages/themes/vault
+      '@dsh/theme-velo':
+        specifier: workspace:*
+        version: link:../../packages/themes/velo
       '@dsh/theme-vend':
         specifier: workspace:*
         version: link:../../packages/themes/vend
@@ -2282,6 +3035,9 @@ importers:
       '@dsh/theme-vesper':
         specifier: workspace:*
         version: link:../../packages/themes/vesper
+      '@dsh/theme-vfd':
+        specifier: workspace:*
+        version: link:../../packages/themes/vfd
       '@dsh/theme-vhs':
         specifier: workspace:*
         version: link:../../packages/themes/vhs
@@ -2309,15 +3065,27 @@ importers:
       '@dsh/theme-whiteboard':
         specifier: workspace:*
         version: link:../../packages/themes/whiteboard
+      '@dsh/theme-willow':
+        specifier: workspace:*
+        version: link:../../packages/themes/willow
+      '@dsh/theme-windbreaker':
+        specifier: workspace:*
+        version: link:../../packages/themes/windbreaker
       '@dsh/theme-wire':
         specifier: workspace:*
         version: link:../../packages/themes/wire
+      '@dsh/theme-wireless':
+        specifier: workspace:*
+        version: link:../../packages/themes/wireless
       '@dsh/theme-wrap':
         specifier: workspace:*
         version: link:../../packages/themes/wrap
       '@dsh/theme-xray':
         specifier: workspace:*
         version: link:../../packages/themes/xray
+      '@dsh/theme-yurt':
+        specifier: workspace:*
+        version: link:../../packages/themes/yurt
       '@dsh/theme-zest':
         specifier: workspace:*
         version: link:../../packages/themes/zest
@@ -2368,7 +3136,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/absinthe:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/abyss:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/accordion:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2381,6 +3161,12 @@ importers:
         version: link:../../core
 
   packages/themes/aero:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/aerobics:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2410,7 +3196,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/alebrije:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/alley:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/allsorts:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2422,13 +3220,37 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/alpine:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/amphora:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/anaglyph:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/anatomy:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/ankara:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/anodize:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2464,6 +3286,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/backgammon:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/bakery:
     dependencies:
       '@dsh/core':
@@ -2494,7 +3322,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/barnstorm:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/batik:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/bayou:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2530,6 +3370,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/bib:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/bigtop:
     dependencies:
       '@dsh/core':
@@ -2542,7 +3388,25 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/birthday:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/biscuit:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/blinds:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/blockprint:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2560,7 +3424,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/boardwalk:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/boba:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/bodega:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2573,6 +3449,12 @@ importers:
         version: link:../../core
 
   packages/themes/bonsai:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/boombox:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2644,13 +3526,31 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/candyfloss:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/capsule:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/carbon:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/cargo:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/carousel:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2680,6 +3580,18 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/cel:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/celadon:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/cell:
     dependencies:
       '@dsh/core':
@@ -2687,6 +3599,18 @@ importers:
         version: link:../../core
 
   packages/themes/cellar:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/cereal:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/charcoal:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2705,6 +3629,12 @@ importers:
         version: link:../../core
 
   packages/themes/clarity:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/claw:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2776,6 +3706,18 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/court:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/craftsman:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/crate:
     dependencies:
       '@dsh/core':
@@ -2812,6 +3754,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/cuneiform:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/cutout:
     dependencies:
       '@dsh/core':
@@ -2837,6 +3785,12 @@ importers:
         version: link:../../core
 
   packages/themes/dancheong:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/dandelion:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2884,7 +3838,25 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/dew:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/dial:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/diesel:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/dig:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2908,6 +3880,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/dollhouse:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/domino:
     dependencies:
       '@dsh/core':
@@ -2926,6 +3904,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/drivein:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/dugout:
     dependencies:
       '@dsh/core':
@@ -2939,6 +3923,12 @@ importers:
         version: link:../../core
 
   packages/themes/ebru:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/eclipse:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -2980,6 +3970,18 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/fauve:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/felt:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/filament:
     dependencies:
       '@dsh/core':
@@ -3004,6 +4006,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/flamingo:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/flap:
     dependencies:
       '@dsh/core':
@@ -3023,6 +4031,18 @@ importers:
         version: link:../../core
 
   packages/themes/floppy:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/florist:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/foliage:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3070,7 +4090,25 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/galley:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/gambit:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/gamelan:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/gauge:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3106,7 +4144,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/glam:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/glasshouse:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/globe:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3130,7 +4180,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/greetings:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/grid:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/gridiron:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3172,6 +4234,18 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/havana:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/helix:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/hello:
     dependencies:
       '@dsh/core':
@@ -3190,7 +4264,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/hexsign:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/hifi:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/highlighter:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3227,6 +4313,18 @@ importers:
         version: link:../../core
 
   packages/themes/hotrod:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/hotsauce:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/houndstooth:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3280,6 +4378,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/jadeite:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/jali:
     dependencies:
       '@dsh/core':
@@ -3316,6 +4420,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/jungle:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/kaleido:
     dependencies:
       '@dsh/core':
@@ -3335,6 +4445,12 @@ importers:
         version: link:../../core
 
   packages/themes/kente:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/keycap:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3436,7 +4552,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/led:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/ledger:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/legalpad:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3460,7 +4588,25 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/lichen:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/lifeguard:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/lift:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/lighthouse:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3514,6 +4660,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/lunar:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/macrame:
     dependencies:
       '@dsh/core':
@@ -3544,7 +4696,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/marbles:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/mardi:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/marigold:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3557,6 +4721,12 @@ importers:
         version: link:../../core
 
   packages/themes/match:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/matcha:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3580,7 +4750,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/mesa:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/metro:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/microfiche:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3599,6 +4781,18 @@ importers:
         version: link:../../core
 
   packages/themes/mixtape:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/mod:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/mola:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3640,6 +4834,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/musicbox:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/nacre:
     dependencies:
       '@dsh/core':
@@ -3647,6 +4847,30 @@ importers:
         version: link:../../core
 
   packages/themes/narrowboat:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/ndebele:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/nebula:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/neoprene:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/nib:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3694,6 +4918,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/olive:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/optic:
     dependencies:
       '@dsh/core':
@@ -3707,6 +4937,12 @@ importers:
         version: link:../../core
 
   packages/themes/origami:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/orrery:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3730,6 +4966,24 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/paperdoll:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/parasol:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/parfum:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/parquet:
     dependencies:
       '@dsh/core':
@@ -3737,6 +4991,12 @@ importers:
         version: link:../../core
 
   packages/themes/passport:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/pastels:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3766,7 +5026,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/perler:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/petri:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/phono:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3796,7 +5068,19 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/pinata:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/pinball:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/pingpong:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3838,6 +5122,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/plush:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/ply:
     dependencies:
       '@dsh/core':
@@ -3868,6 +5158,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/popup:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/portolan:
     dependencies:
       '@dsh/core':
@@ -3886,7 +5182,25 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/prairie:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/press:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/prism:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/promenade:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3904,6 +5218,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/pullman:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/pulp:
     dependencies:
       '@dsh/core':
@@ -3916,7 +5236,25 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/pump:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/punch:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/putt:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/pysanky:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -3958,6 +5296,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/raku:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/ransom:
     dependencies:
       '@dsh/core':
@@ -3994,6 +5338,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/regalia:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/regatta:
     dependencies:
       '@dsh/core':
@@ -4001,6 +5351,18 @@ importers:
         version: link:../../core
 
   packages/themes/relief:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/resin:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/rink:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4019,6 +5381,12 @@ importers:
         version: link:../../core
 
   packages/themes/rococo:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/rosemaling:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4048,6 +5416,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/rumpus:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/rune:
     dependencies:
       '@dsh/core':
@@ -4072,6 +5446,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/sardine:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/sashiko:
     dependencies:
       '@dsh/core':
@@ -4085,6 +5465,12 @@ importers:
         version: link:../../core
 
   packages/themes/sauna:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/savon:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4132,6 +5518,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/secession:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/seeds:
     dependencies:
       '@dsh/core':
@@ -4151,6 +5543,18 @@ importers:
         version: link:../../core
 
   packages/themes/shadowplay:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/shaker:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/shibori:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4181,6 +5585,18 @@ importers:
         version: link:../../core
 
   packages/themes/sliderule:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/slime:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/snare:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4282,6 +5698,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/steelpan:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/stela:
     dependencies:
       '@dsh/core':
@@ -4300,6 +5722,18 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/storyboard:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/storybook:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/strata:
     dependencies:
       '@dsh/core':
@@ -4307,6 +5741,12 @@ importers:
         version: link:../../core
 
   packages/themes/streamline:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/stringart:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4324,7 +5764,25 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/sundial:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/sunflower:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/surf:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/suzani:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4349,6 +5807,18 @@ importers:
         version: link:../../core
 
   packages/themes/tailor:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/tapa:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/tapestry:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4456,6 +5926,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/timber:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/tin:
     dependencies:
       '@dsh/core':
@@ -4480,6 +5956,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/topiary:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/tortoise:
     dependencies:
       '@dsh/core':
@@ -4493,6 +5975,12 @@ importers:
         version: link:../../core
 
   packages/themes/transit:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/treehouse:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4528,6 +6016,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/tweed:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/typebar:
     dependencies:
       '@dsh/core':
@@ -4535,6 +6029,12 @@ importers:
         version: link:../../core
 
   packages/themes/ukiyo:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/valentine:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4558,6 +6058,12 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/velo:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/vend:
     dependencies:
       '@dsh/core':
@@ -4571,6 +6077,12 @@ importers:
         version: link:../../core
 
   packages/themes/vesper:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/vfd:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4630,7 +6142,25 @@ importers:
         specifier: workspace:*
         version: link:../../core
 
+  packages/themes/willow:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/windbreaker:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
   packages/themes/wire:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/wireless:
     dependencies:
       '@dsh/core':
         specifier: workspace:*
@@ -4643,6 +6173,12 @@ importers:
         version: link:../../core
 
   packages/themes/xray:
+    dependencies:
+      '@dsh/core':
+        specifier: workspace:*
+        version: link:../../core
+
+  packages/themes/yurt:
     dependencies:
       '@dsh/core':
         specifier: workspace:*

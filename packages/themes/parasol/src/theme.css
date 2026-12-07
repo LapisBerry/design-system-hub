@@ -1,0 +1,9 @@
+/* Parasol personality: oiled-paper parasols: bamboo ribs, radiating panels, painted blossoms. */
+
+[data-ds-theme="parasol"] .ds-card[data-variant="elevated"] { background: repeating-conic-gradient(from 270deg at 100% 100%, transparent 0 8deg, rgba(176, 140, 80, 0.45) 8deg 8.8deg) 100% 100% / 110px 110px no-repeat, var(--ds-color-surface); }
+[data-ds-theme="parasol"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 82% 40%, #ffd0d8 0 5px, transparent 5.5px), radial-gradient(circle at 87% 48%, #ffd0d8 0 4px, transparent 4.5px), repeating-conic-gradient(from 0deg at 100% 0, #b02a1a 0 10deg, #c43a24 10deg 20deg); color: #fffaf2; }
+[data-ds-theme="parasol"] .ds-card[data-variant="filled"] * { color: #fffaf2; }
+[data-ds-theme="parasol"] .ds-avatar { background: radial-gradient(circle, #20160e 0 10%, transparent 12%), repeating-conic-gradient(#b02a1a 0 22.5deg, #d04a30 22.5deg 45deg); color: #fff; text-shadow: 0 0 2px #20160e, 0 0 4px #20160e; font-weight: 700; }
+[data-ds-theme="parasol"] .ds-divider { border: 0; height: 6px; border-radius: 3px; background: linear-gradient(90deg, transparent 0 46px, rgba(90, 60, 20, 0.6) 46px 50px) 0 0 / 50px 6px repeat-x, #c8a868; }
+[data-ds-theme="parasol"][data-ds-mode="dark"] .ds-card[data-variant="filled"] { background: radial-gradient(circle at 82% 40%, #ff9ab0 0 5px, transparent 5.5px), repeating-conic-gradient(from 0deg at 100% 0, #6a1a10 0 10deg, #7a2416 10deg 20deg); }
+[data-ds-theme="parasol"][data-ds-mode="dark"] .ds-card[data-variant="elevated"] { background: repeating-conic-gradient(from 270deg at 100% 100%, transparent 0 8deg, rgba(200, 168, 104, 0.25) 8deg 8.8deg) 100% 100% / 110px 110px no-repeat, var(--ds-color-surface); }

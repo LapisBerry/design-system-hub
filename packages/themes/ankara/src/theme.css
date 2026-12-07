@@ -1,0 +1,8 @@
+/* Ankara personality: wax-print fabric: bold concentric motifs, crackle, saturated colour pairs. */
+
+[data-ds-theme="ankara"] .ds-card[data-variant="elevated"] { border-left: 12px solid transparent; background: linear-gradient(var(--ds-color-surface), var(--ds-color-surface)) padding-box, repeating-linear-gradient(180deg, #1c3aa8 0 10px, #e8a010 10px 14px, #c81a6a 14px 24px, #e8a010 24px 28px) border-box; }
+[data-ds-theme="ankara"] .ds-card[data-variant="filled"] { background: repeating-radial-gradient(circle at 0 0, #1c3aa8 0 6px, #e8a010 6px 10px, #1a7a4a 10px 14px, #fffbf2 14px 16px) 0 0 / 48px 48px; color: #16121e; }
+[data-ds-theme="ankara"] .ds-card[data-variant="filled"] .ds-heading, [data-ds-theme="ankara"] .ds-card[data-variant="filled"] p { background: #fffbf2; display: inline-block; padding: 0 6px; color: #16121e; }
+[data-ds-theme="ankara"] .ds-avatar { background: radial-gradient(circle, #e8a010 0 22%, #c81a6a 24% 44%, #1c3aa8 46% 66%, #1a7a4a 68%); color: #fff; text-shadow: 0 0 3px #000, 0 0 3px #000; font-weight: 700; }
+[data-ds-theme="ankara"] .ds-button[data-variant="solid"] { background: repeating-linear-gradient(33deg, transparent 0 14px, rgba(255, 255, 255, 0.12) 14px 15px), var(--_bg); }
+[data-ds-theme="ankara"] .ds-divider { border: 0; height: 10px; background: repeating-linear-gradient(90deg, #1c3aa8 0 14px, #e8a010 14px 18px, #c81a6a 18px 32px, #e8a010 32px 36px); }
